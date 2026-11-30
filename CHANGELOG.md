@@ -2,6 +2,12 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · bbogatell (Claude) · Comando /ticket: tickets dorados enteros
+**Qué:** nuevo comando de chat `/ticket [n]` que suma `n` tickets dorados enteros (por defecto 1, como mucho 100), directos al inventario. Sirve para probar la ruleta dorada sin tener que juntar las 5 piezas. Como los demás comandos de chat, solo funciona en Studio o para los admins.
+**Dónde:** `DiamondServer.Main`, comando `GiveTicket` (suma a `p.gold.tickets`, `Data.publish` e `Items.refresh`).
+**Probado:** Play en Studio: con 1 ticket, `/ticket 3` deja «Ticket Dorado» a x4 en la barra.
+**Notas:** en el juego publicado, si lo usa un admin, los tickets se guardan de verdad.
+
 ## 2026-11-30 · seguo970 (Claude) · La pieza dorada que te toca sale encima de tu cabeza
 **Qué:** cuando un fósil dorado trae una pieza de la Pala Robux o del Ticket Dorado, al acabar la animación de abrirlo sale el **icono de esa pieza encima de tu cabeza**. Crece, sube un poco y se desvanece en unos 3 s. Lo ven todos los que estén cerca.
 **Dónde:** `DiamondServer.GoldHunt`:

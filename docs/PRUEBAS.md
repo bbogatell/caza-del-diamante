@@ -1,6 +1,7 @@
 # Cómo probar
 
 ## Comandos de chat (solo en Studio o con la cuenta del dueño)
+- `/ticket [n]`: `n` tickets dorados enteros al inventario (por defecto 1).
 | Comando | Qué hace |
 |---|---|
 | `/fosil <id o nombre> [parcela]` | Te da ese fósil en las manos (p. ej. `/fosil C-III`, `/fosil amonites`). Ids: `C-I`, `C-II`, `C-III`, `C-S1` (★), `C-S2` (★★), igual con `PC`, `R`, `E`, `L`, `M`, `CO`, `S`, `ET`, `D`, `B`, `MU`. La parcela cuenta para los raros que dan bichos de Evento (por defecto 11). |
