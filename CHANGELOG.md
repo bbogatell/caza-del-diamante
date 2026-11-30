@@ -2,6 +2,13 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Truco para forzar el premio de la Ruleta Dorada (solo Studio)
+**Qué:** nuevo `Debug` `"goldWheelNext"` para elegir el próximo premio de la Ruleta Dorada: 1 = 2 Tickets, 2 = Evento, 3 = Estela y 4 = Mítico. Solo funciona en Studio. Al jugador no le cambia nada.
+**Dónde:** `DiamondServer.Main` (`goldWheelForce`, `handlers.Debug`, `SpinGoldWheel`). Está apuntado en `docs/PRUEBAS.md`.
+**Probado:** en Play en Studio, con una demo con la cámara fija en la ruleta:
+- Estela: para en el dorado y los diamantes brillan dorados.
+- 2 Tickets: para en el azul, los diamantes brillan azules y los tickets suben de 2 a 3.
+
 ## 2026-11-30 · seguo970 (Claude) · Ruleta Dorada: los diamantes parpadean del color del premio
 **Qué:** los dos diamantes de encima de las columnas de cada ruleta dorada siguen siendo blancos. Cuando la ruleta para en un premio, **parpadean del color de ese premio** durante toda la pausa (1,75 s) y luego vuelven a blanco. Lo ven todos.
 

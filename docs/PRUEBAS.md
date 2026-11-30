@@ -31,7 +31,7 @@
 ## Desde un script (`Request:InvokeServer("Debug", ...)`, solo Studio)
 `"coins", n` · `"level", n` · `"fossil", id` (a las manos) · `"fossilBase", id` · `Request:InvokeServer("PlaceFossil")` deja el que llevas · `Request:InvokeServer("DropFossil")` lo suelta en el suelo (como el botón o la G) · `"UpgradeTread", "cash"|"robux"` · `"BuyTrail"` · `"openAll"` · `"clearBase"` · `"event", true|false` · `"regen", n` · `"resetDaily"` · `"gold", n` (n fósiles dorados) · `"gold", "gana"` · `"gold", "fosil"` · `Request:InvokeServer("OpenGold")` abre uno de la mochila.
 
-- `Request:InvokeServer("Debug", "tickets", n)`: te deja con n Tickets Dorados, para probar la Ruleta Dorada de la explanada. Para girar sin la ventana: `Request:InvokeServer("SpinGoldWheel")`, que devuelve `{ok, idx}`.
+- `Request:InvokeServer("Debug", "tickets", n)`: te deja con n Tickets Dorados, para probar la Ruleta Dorada de la explanada. Para girar sin la ventana: `Request:InvokeServer("SpinGoldWheel", "GoldWheelW")` (o `"GoldWheelE"`), que devuelve `{ok, idx, t0, dur}`. Para forzar el próximo premio: `Request:InvokeServer("Debug", "goldWheelNext", i)`, donde i es 1 = 2 Tickets, 2 = Evento, 3 = Estela y 4 = Mítico.
 - La tecla **E** sube de pala en Studio (`DebugLevelKey`), salvo si sale un aviso de «pulsa E».
 - Para probar los golpes y robar fósiles: en Studio, pestaña **Prueba**, elige **2 jugadores** y dale a **Iniciar**.
 - Las parcelas del carril empiezan en z = −520; centro de la parcela N: `Config.plotCenter(n)` (z = −632 − 168·(N−1)). El terreno dorado va de z −3124 a −3540 (x ±208); el portón está en z −3120 y fuera, en la plaza, en (0, 21, −3100) (desde el 30/11).
