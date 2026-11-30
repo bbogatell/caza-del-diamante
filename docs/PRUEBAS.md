@@ -45,6 +45,8 @@
 - El `studio_id` cambia en cada sesión: primero `list_roblox_studios`.
 - No se puede editar en modo Edit mientras está en Play: para el Play primero.
 - `execute_luau` restablece la cámara: para fijar una cámara de prueba usa `BindToRenderStep`.
+- **Cámara fija tras las pruebas (30/11):** si mientras dura un `execute_luau` del cliente el juego cambia la cámara (por ejemplo, al acabar la cinemática de entrada, que la pone en `Custom`), el MCP la devuelve a `Scriptable`, y el jugador ya no puede moverla. Para que no pase, no esperes dentro de un `execute_luau` mientras dura la intro. Para arreglarlo, deja la cámara en `Custom` con `task.delay(1, ...)`, para que se aplique después de que acabe el `execute_luau`. Además, Shift+P en Studio enciende y apaga la cámara libre (`Freecam`), que también deja la cámara quieta.
+- Llevando un fósil encima, la E no abre los avisos (`ProximityPrompt`): en Studio sube de pala (`DebugLevelKey`). Suelta antes el fósil con G.
 - **Devolver la cámara al jugador:** poner `CameraType = Custom` desde `execute_luau` no sirve. Al acabar, la herramienta la deja otra vez en `Scriptable` y el jugador no puede mover la cámara. Hay que crear un `LocalScript` en `PlayerGui` que ponga `CameraType = Custom` y `CameraSubject = Humanoid` (como `ArreglarCamara` del 25/11).
 - Los clics virtuales no activan ClickDetectors ni `Tool.Activated`: usa `tool:Activate()`.
 - Para escribir en el chat: `user_keyboard_input` con Slash, espera unos 600 ms, el texto y Return (`SendAsync` se queda colgado).

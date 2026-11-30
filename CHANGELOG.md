@@ -2,6 +2,23 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Ruleta Dorada: el giro lo ven todos y solo gira uno a la vez
+**Qué:**
+- Cuando alguien gira una ruleta dorada, la **ruleta 3D gira para todos** a la vez que en su ventana, y se queda parada donde cayó.
+- **Solo una persona a la vez por ruleta.** Mientras gira, si otro pulsa E sale «⏳ *Nombre* está girando esta ruleta». Si alguien tiene la ventana abierta, ve el mismo giro y el botón dice «⏳ *Nombre* está girando».
+- La ventana ya no da vueltas sola cuando está parada: enseña la ruleta 3D tal cual.
+- Hay que estar a menos de 60 studs de la ruleta para girarla.
+- Las dos ruletas (izquierda y derecha) van por separado: pueden girar dos personas a la vez, una en cada una.
+**Dónde:**
+- `DiamondServer.Main`: `SpinGoldWheel(player, p, wheelName)` pone en el modelo `SpinFrom`, `SpinTo`, `SpinT0` (hora del servidor + 0,3 s), `SpinDur` (5,2), `SpinBy`, `SpinIdx` y `BusyUntil`.
+- `Config.goldWheelRot(wheel)` calcula la rotación en cada momento a partir de esos atributos.
+- `DiamondClient.Main`: gira `Face` y `FaceBack` (`ImageLabel.Rotation`) de las dos ruletas para todos. El aviso abre la ventana con `Menus.openGoldWheel(modelo)`.
+- `Menus.buildGoldWheel`: la ventana usa la misma rotación y enseña el premio cuando para.
+**Probado:** en Play en Studio, con 1 jugador:
+- 3 giros: la cara 3D gira (a mitad de giro va por unos 1580°), da el premio y gasta el ticket. Sin errores.
+- **No probado:** con 2 jugadores (que el otro lo vea y le salga el aviso) y la ventana girando (no se abrió con E porque el jugador llevaba un fósil encima).
+**Notas:** se descubrió por qué la cámara se quedaba fija en las pruebas. Está apuntado en `docs/PRUEBAS.md` → Trucos.
+
 ## 2026-11-30 · seguo970 (Claude) · Ruleta Dorada: más Evento, menos Mítico
 **Qué:** cambian las probabilidades de la Ruleta Dorada, y las casillas de la cara se han redimensionado para que cada una siga midiendo lo que su probabilidad:
 
