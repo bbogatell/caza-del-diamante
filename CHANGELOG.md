@@ -2,6 +2,20 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Ruletas doradas: giran despacio siempre, como la del lobby
+**Qué:**
+- Las dos ruletas doradas (3D y ventana) **giran despacio todo el rato**, a la velocidad de la ruleta del lobby (0,6 rad/s, unos 34° por segundo). Todos las ven en la misma posición, porque se cuenta con la hora del servidor.
+- Al girar con un ticket, el giro rápido se suma al lento: arranca y acaba sin saltos, para justo en el premio y sigue girando despacio.
+- La cara de atrás va siempre igual que la de delante, con la misma rotación y el mismo premio bajo el puntero.
+**Dónde:**
+- `Config.GOLD_WHEEL_IDLE` y `Config.goldWheelRot`.
+- `DiamondServer.Main.SpinGoldWheel`: calcula `SpinTo` para que el premio quede bajo el puntero al final, contando el giro lento.
+**Probado:** en Play en Studio:
+- En parado gira unos 34° por segundo.
+- 2 giros: al parar, la casilla bajo el puntero es la del premio (4 → 4 y 2 → 2), y `Face` y `FaceBack` tienen la misma rotación.
+- Capturas de frente y por detrás. Sin errores.
+**Notas:** `screen_capture` con cámara en Play deja la cámara fija: está apuntado en los trucos de `PRUEBAS.md`.
+
 ## 2026-11-30 · seguo970 (Claude) · Ruleta Dorada: el giro lo ven todos y solo gira uno a la vez
 **Qué:**
 - Cuando alguien gira una ruleta dorada, la **ruleta 3D gira para todos** a la vez que en su ventana, y se queda parada donde cayó.
