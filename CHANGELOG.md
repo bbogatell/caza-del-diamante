@@ -2,6 +2,30 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Estela exclusiva «Robux Dorado» (premio de la Ruleta Dorada)
+**Qué:** la estela que da la Ruleta Dorada ya existe:
+- Vas de pie encima de un **Robux dorado** (hexágono con hueco, imagen de ChatGPT) que flota bajo tus pies, se balancea un poco y deja una cinta dorada con chispas. Tu personaje sube 1,5 studs y no hace la animación de andar. La hitbox es la normal.
+- En **modo lento** te bajas del Robux, andas normal y vas soltando **monedas de Robux** que saltan y caen al suelo.
+- Te la da la ruleta al pararse, con el aviso «🪙 ¡Estela Robux Dorado!», y te la pone. Quien la ganó antes de hoy la recibe al entrar.
+- En la tienda de estelas sale la última, «¡EXCLUSIVA!», con el botón «🎡 RULETA DORADA» (no se puede comprar).
+
+**Dónde:**
+- `ReplicatedStorage.Config`: estela 21 con `exclusive = true` y `extras.robuxBoard`, `ROBUX_TRAIL`, `ROBUX_RIDE`, `ROBUX_COIN_IMG`; `ownsTrail` la busca en `rtrails`.
+- `DiamondServer.Training`: `robuxRide`, que pone la `HipHeight` y guarda la normal en `BaseHip`; `ribbonY`; se la da a quien ya tenía `gold.wheelTrails`.
+- `DiamondServer.Main`: la ruleta llama a `grantTrail` al pararse; nuevo request `SlowMode`.
+- `DiamondClient.HUD`: el botón de modo lento avisa al servidor para que los demás lo vean.
+- `DiamondClient.Menus`: la tarjeta de la tienda y su imagen.
+- `StarterPlayerScripts.TrailExtras`: el Robux, las monedas y la pose.
+
+**Probado:** en Play, girando la ruleta con el premio forzado:
+- se pone la estela 21 y el Robux queda justo bajo los pies;
+- en modo lento no hay Robux, la `HipHeight` vuelve a la normal y caen monedas;
+- al quitar el modo lento vuelve el Robux.
+
+No probado: 2 jugadores, móvil y la tienda abierta con el ratón.
+
+**Notas:** las imágenes y sus ids están en `tools/modelos/EstelaRobux/`. `quitar_blanco.ps1` quita el fondo blanco del Robux y el del hueco sin quitar los brillos.
+
 ## 2026-11-30 · bbogatell (Claude) · Huecos en las esquinas del terreno dorado
 **Qué:** en las esquinas del terreno dorado se podía caer al vacío:
 - **Esquinas del fondo:** el terreno no llegaba a la pared y quedaba un hueco de ~6 × 6 studs sin suelo.

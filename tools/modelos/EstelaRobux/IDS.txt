@@ -1,0 +1,2 @@
+﻿robux.png = rbxassetid://119393346389243 (Config.ROBUX_COIN_IMG; sin fondo con quitar_blanco.ps1)
+referencia.png = rbxassetid://98649965664346 (tienda de estelas, SHOP_IMG.trail[21])
