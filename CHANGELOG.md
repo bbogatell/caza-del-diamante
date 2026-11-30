@@ -2,6 +2,14 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Ruletas doradas de frente y con cara también por detrás
+**Qué:**
+- Las dos ruletas doradas ya miran de frente, hacia quien llega por el carril. Antes miraban al centro de la explanada.
+- Ahora también tienen la cara por detrás, con su puntero, el centro, las bombillas y las gemas. Así lo que toque se ve desde los dos lados.
+**Dónde:** `Map.GoldWheels.GoldWheelW/E`: se han girado y tienen piezas nuevas que acaban en `Back` (`FaceBack`, `PointerBack`, `HubBack`, `HubCapBack`, `Bulb*Back`, `Gem*Back` y `CrownGemBack`).
+**Notas:** cuando se programe el giro, hay que girar también `FaceBack`, en sentido contrario para que coincida. Por detrás, las patas del soporte tapan un poco la parte de abajo de la cara.
+**Probado:** capturas de frente y por detrás en Studio. Guardado en Roblox (Team Create, sin publicar).
+
 ## 2026-11-30 · seguo970 (Claude) · Dos ruletas doradas en la explanada (solo decorado)
 **Qué:** en la explanada, antes del terreno dorado, hay **dos ruletas doradas**, una a cada lado (x ±70) y mirando al centro. Son la ruleta del lobby en versión de lujo:
 - un 35 % más grandes;
