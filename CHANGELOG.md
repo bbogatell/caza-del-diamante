@@ -2,6 +2,15 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Ruletas doradas: piden el Ticket Dorado
+**Qué:** al acercarte a una ruleta dorada, por delante o por detrás, sale «👑 Ruleta Dorada · Usar Ticket Dorado» (tecla E).
+- **Sin ticket:** sale en rojo «Necesitas el Ticket Dorado para acceder».
+- **Con ticket:** sale en dorado «¡Tienes el Ticket Dorado! La Ruleta Dorada llega muy pronto». **El ticket no se gasta todavía,** porque aún no hay premios ni giro.
+**Dónde:**
+- `Map.GoldWheels.GoldWheelW/E`: `PromptFront` y `PromptBack`, cada uno con su `ProximityPrompt` `GoldWheelPrompt`.
+- `DiamondClient.Main`, en `PromptTriggered`: mira el atributo `GoldTickets`.
+**Probado:** en Play en Studio, pulsando E con 0 tickets (texto rojo) y con `GoldTickets` = 1 puesto a mano (texto dorado). Sin errores.
+
 ## 2026-11-30 · seguo970 (Claude) · Ruletas doradas: lo negro pasa a marrón dorado
 **Qué:** en las dos ruletas doradas, el escalón de abajo y las bases de las columnas ya no son negros. Ahora son del mismo marrón dorado que las bases de las columnas del portón del terreno dorado.
 **Dónde:** `Map.GoldWheels.GoldWheelW/E`: `Step1` y `ColumnBase` con el color de `GoldField.Gate.PillarBase` (196, 138, 52), también en sus texturas de studs.
