@@ -2,6 +2,22 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Ruleta Dorada: más Evento, menos Mítico
+**Qué:** cambian las probabilidades de la Ruleta Dorada, y las casillas de la cara se han redimensionado para que cada una siga midiendo lo que su probabilidad:
+
+| Premio | Antes | Ahora | Ángulo |
+|---|---|---|---|
+| Fósil Mítico | 70 % | **55 %** | 198° |
+| Fósil de Evento | 22 % | **37 %** | 133,2° |
+| Estela Exclusiva | 6,5 % | 6,5 % | 23,4° |
+| 2 Tickets Dorados | 1,5 % | 1,5 % | 5,4° |
+
+**Dónde:**
+- `Config.GOLD_WHEEL`: pesos y `face` = `rbxassetid://116271508092079`.
+- `Map.GoldWheels.*.Face/FaceBack`: la cara nueva.
+- La imagen es `tools/modelos/RuletaDorada/cara5_ajustada.png`, hecha a partir de `cara4.png` con `ajustar_sectores.ps1`.
+**Probado:** en Play en Studio: la ventana sale con las casillas nuevas, y `goldWheelOdds()` da 55 / 37 / 6,5 / 1,5. Guardado en Roblox (Team Create, sin publicar).
+
 ## 2026-11-30 · seguo970 (Claude) · Ruleta Dorada con 4 casillas del tamaño de su probabilidad
 **Qué:** la Ruleta Dorada (la ventana y las dos ruletas 3D de la explanada) tiene una cara nueva con **4 casillas**. Cada casilla mide lo que su probabilidad.
 
