@@ -2,6 +2,16 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Botón «🧩 Piezas» con las piezas de la Pala Robux y del ticket
+**Qué:** encima de la Tienda hay un botón dorado **«🧩 Piezas»**, igual de alto que «Modo lento». Al pulsarlo se abre a la derecha el panel **«Tus piezas doradas»**, con dos filas de 5 casillas: **Pala Robux** y **Ticket dorado**.
+- Cada pieza que tienes sale con su imagen y cuántas tienes (×N).
+- Las que faltan salen en gris.
+- El título de cada fila dice cuántas distintas tienes (p. ej. 4/5). En la del ticket sale también cuántos tickets enteros tienes, y en la de la pala, si ya la tienes.
+- Se cierra con la X o pulsando otra vez el botón. Se actualiza solo si cambian tus piezas.
+- La columna de la izquierda (Tienda, oferta y Modo lento) se ha subido un poco para que la Tienda siga en su sitio.
+**Dónde:** `DiamondClient.HUD`: `partsBtn` y `PartsPanel`. Lee los atributos `GoldParts`, `GoldTickets` y `RobuxShovel`, y las imágenes de `Config.GOLD.parts`. `Left.Position` y = 0,30 (antes 0,36).
+**Probado:** en Play en Studio con `/dorado completa` y `completaticket` (4/5 de cada uno) y 2 tickets: el panel sale con las piezas 1-4 y la 5 en gris. Sin errores. No se ha probado en móvil. Guardado en Roblox (Team Create, sin publicar).
+
 ## 2026-11-30 · seguo970 (Claude) · Truco para forzar el premio de la Ruleta Dorada (solo Studio)
 **Qué:** nuevo `Debug` `"goldWheelNext"` para elegir el próximo premio de la Ruleta Dorada: 1 = 2 Tickets, 2 = Evento, 3 = Estela y 4 = Mítico. Solo funciona en Studio. Al jugador no le cambia nada.
 **Dónde:** `DiamondServer.Main` (`goldWheelForce`, `handlers.Debug`, `SpinGoldWheel`). Está apuntado en `docs/PRUEBAS.md`.
