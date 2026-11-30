@@ -2,6 +2,28 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · bbogatell (Claude) · Los explosivos ya no dan fósiles dorados y quitan mucha más tierra
+**Qué:** la dinamita, el barril y la carga en cadena daban probabilidad de fósil dorado en cada explosión: un 18,8 %, un 39,3 % y un 11,7 % por carga. Ahora **no dan ninguna**: solo quitan tierra. El taladro dorado sigue igual (cavar con la pala más rápido, con el doble de probabilidad por segundo).
+
+Los hoyos son ×1,35 de radio, unas **2,5 veces más tierra**:
+
+| Explosivo | Radio antes | Radio ahora |
+|---|---|---|
+| Dinamita | 14 | 19 |
+| Barril | 22 | 30 |
+| Cada carga de la cadena | 9 | 12 |
+
+- Los 3 explosivos salen de `RANDOM_PRODUCTS`, porque ya no tienen nada al azar: se venden también donde Roblox restringe los objetos aleatorios.
+- Sus tarjetas en la tienda ya no tienen botón %. El taladro lo mantiene.
+
+**Dónde:**
+- `Config.GOLD.boosts`: fuera `search`, radios nuevos.
+- `Config.RANDOM_PRODUCTS`.
+- `GoldHunt`: `blast(player, pos, radius)` ya no llama a `rollFossil`; cambia también la firma de `plant`.
+- `Menus`: el botón % solo para el taladro.
+
+**Probado:** Play en Studio: 9 dinamitas, el barril y la carga en cadena; 12 explosiones con radios 19, 30 y 12. **0 fósiles dorados** (antes habrían salido unos 2–3 de media). Sin errores.
+
 ## 2026-11-30 · bbogatell (Claude) · Explosiones del terreno dorado: temblor de pantalla y estruendo
 **Qué:** cuando explota una dinamita, el barril o cada carga de la carga en cadena, todos los que están cerca oyen una explosión fuerte y la pantalla tiembla. Cuanto más grande la explosión y más cerca estás, más fuerte.
 - **Sonido:** el «boom» del juego (rbxassetid://138533090376585) en el sitio de la explosión, a volumen 3, más otra copia más grave (tono 0,62, volumen 2,2) para el bajo. Se oye hasta 400 studs.
