@@ -2,6 +2,21 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · bbogatell (Claude) · Huecos en las esquinas del terreno dorado
+**Qué:** en las esquinas del terreno dorado se podía caer al vacío:
+- **Esquinas del fondo:** el terreno no llegaba a la pared y quedaba un hueco de ~6 × 6 studs sin suelo.
+- **Esquinas de delante:** junto a la barrera había otro hueco pequeño, de ~2 × 3.
+
+**Arreglo:**
+- **Terreno:** relleno de `Salt` desde el fondo hasta la altura de alrededor (~92 detrás y 18 delante), con `FillBlock` en x ±199–212, z −3544…−3531 y x ±203–212, z −3131…−3121.
+- **Suelo de seguridad:** debajo de todo el terreno dorado hay ahora `Map.GoldField.Walls.Floor`, una pieza de basalto de 436 × 6 × 512, de y −100 a −94. Así, aunque algún día un hoyo llegue al fondo o quede otro hueco, no se cae al vacío.
+
+**Dónde:** `workspace.Terrain` (las 4 esquinas) y `Map.GoldField.Walls.Floor` (nuevo).
+**Probado:**
+- rayos hacia abajo cada 1 stud en todo el interior (x ±210, z −3542…−3047): antes 40 columnas sin suelo, ahora 0;
+- rayos horizontales hacia fuera cada 2 studs de y −100 a 127 por las 4 paredes: las paredes ya estaban cerradas;
+- Play: el personaje puesto en las 4 esquinas se queda encima (y 98/99 detrás y 24 delante).
+
 ## 2026-11-30 · bbogatell (Claude) · Los explosivos ya no dan fósiles dorados y quitan mucha más tierra
 **Qué:** la dinamita, el barril y la carga en cadena daban probabilidad de fósil dorado en cada explosión: un 18,8 %, un 39,3 % y un 11,7 % por carga. Ahora **no dan ninguna**: solo quitan tierra. El taladro dorado sigue igual (cavar con la pala más rápido, con el doble de probabilidad por segundo).
 
