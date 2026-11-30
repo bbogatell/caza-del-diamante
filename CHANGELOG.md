@@ -2,6 +2,21 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Ruleta Dorada: los diamantes parpadean del color del premio
+**Qué:** los dos diamantes de encima de las columnas de cada ruleta dorada siguen siendo blancos. Cuando la ruleta para en un premio, **parpadean del color de ese premio** durante toda la pausa (1,75 s) y luego vuelven a blanco. Lo ven todos.
+
+| Premio | Color |
+|---|---|
+| Fósil Mítico | rojo anaranjado |
+| Fósil de Evento | arcoíris (cambia de color) |
+| Estela Exclusiva | dorado |
+| 2 Tickets | azul eléctrico |
+
+**Dónde:**
+- `Config.GOLD_WHEEL.segments[i].color`.
+- `DiamondClient.Main`, en el bucle de las ruletas doradas: pone en `Diamond` (y en su `PointLight`) el color y la transparencia, que alterna cada 0,15 s.
+**Probado:** en Play en Studio: un giro que dio Mítico. Durante la pausa, los diamantes salieron (255, 80, 40) alternando la transparencia, y después volvieron a blanco. Guardado en Roblox (Team Create, sin publicar).
+
 ## 2026-11-30 · seguo970 (Claude) · Ruleta Dorada: se queda quieta en el premio antes de volver a girar
 **Qué:** al terminar un giro, la Ruleta Dorada se para justo en el premio y se queda **quieta 1,75 s** para todos (la 3D y la ventana). Luego vuelve a girar despacio, cogiendo velocidad poco a poco (en 1,2 s). Hasta que acaba la pausa, nadie más puede girarla.
 **Dónde:**
