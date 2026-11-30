@@ -2,6 +2,20 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Ruletas doradas rehechas con diseño de ChatGPT
+**Qué:** las dos ruletas doradas se han hecho de nuevo. Lo nuevo:
+- La cara es una imagen de ChatGPT: 8 sectores de gemas (morado, rubí, esmeralda y zafiro), un aro de oro con gemas y bombillas, y un **Robux dorado** en el centro.
+- Se ve igual por delante y por detrás.
+- La rueda está **entre** dos columnas de oro, sujeta por los lados, con una viga arriba, un rubí, diamantes en las columnas y el puntero colgando de la viga.
+- Tiene una base de 3 escalones (morado oscuro, oro y perla) y una alfombra roja delante.
+**Dónde:**
+- `workspace.Map.GoldWheels.GoldWheelW/E`, nuevas: `Rim`, `Face`/`FaceBack` (cara), `Pointer`/`PointerBack`, `Column`, `Arm`, `Beam` y `TitleAnchor`.
+- Cara: `rbxassetid://117566118174672`.
+- Imagen original y recortada: `tools/modelos/RuletaDorada/` (`ruleta_chatgpt.png`, `cara.png`), y el recorte con `recortar.ps1`. ChatGPT pone un fondo de cuadros falso: el script lo quita.
+- Las de antes están en `ServerStorage.CopiasSeguridad.AntesDeRuletaDoradaV2_2026-11-30`.
+**Notas:** para girarla, hay que rotar a la vez `Face.SurfaceGui.ImageLabel.Rotation` y `FaceBack`, esta en sentido contrario. Siguen sin funcionalidad.
+**Probado:** capturas de frente y por detrás en Studio. Guardado en Roblox (Team Create, sin publicar).
+
 ## 2026-11-30 · seguo970 (Claude) · Ruletas doradas de frente y con cara también por detrás
 **Qué:**
 - Las dos ruletas doradas ya miran de frente, hacia quien llega por el carril. Antes miraban al centro de la explanada.
