@@ -2,6 +2,17 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · bbogatell (Claude) · Explosiones del terreno dorado: temblor de pantalla y estruendo
+**Qué:** cuando explota una dinamita, el barril o cada carga de la carga en cadena, todos los que están cerca oyen una explosión fuerte y la pantalla tiembla. Cuanto más grande la explosión y más cerca estás, más fuerte.
+- **Sonido:** el «boom» del juego (rbxassetid://138533090376585) en el sitio de la explosión, a volumen 3, más otra copia más grave (tono 0,62, volumen 2,2) para el bajo. Se oye hasta 400 studs.
+- **Temblor:** hasta unos 2,5° pegado al barril y nada a partir de 200 studs. Respeta el ajuste de temblor de pantalla.
+
+**Dónde:**
+- `GoldHunt.blast` manda a todos el push `GoldBlast(pos, radius)`.
+- `DiamondClient.Main` lo recibe en `handlers.GoldBlast`.
+
+**Probado:** Play en Studio con una dinamita: suenan las 2 capas (3,00 a tono 1,01 y 2,20 a tono 0,63) y la cámara salta hasta 1,47° por fotograma. Sin errores.
+
 ## 2026-11-30 · bbogatell (Claude) · Sonido nuevo al girar las ruletas
 **Qué:** al girar la ruleta del lobby o la ruleta dorada sonaba fatal. El sonido «tick» (rbxassetid://117751546358455) dura 1 s, sonaba en cada casilla con un tono al azar y se amontonaban unos 50 a la vez. Ahora suena un clic corto y limpio, el `rbxasset://sounds/clickfast.wav` de Roblox (0,29 s). Va siempre al mismo tono, a volumen 0,5 y como mucho uno cada 45 ms.
 **Dónde:**
