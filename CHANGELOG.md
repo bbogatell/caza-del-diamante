@@ -1,6 +1,30 @@
-﻿# Registro de cambios
+# Registro de cambios
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
+
+## 2026-11-30 · seguo970 (Claude) · Robux Dorado: Robux 3D, surf y onda al caer
+**Qué:**
+- **Robux 3D:** el Robux de la estela ya no es una imagen. Es un modelo 3D de oro: un hexágono con el hueco cuadrado, borde de neón, una ranura y un reborde en el hueco. Es el doble de grande (13 studs) y flota más alto, a unos 4,5 studs del suelo.
+- **Surf:** el personaje va de lado, con las rodillas dobladas, las piernas abiertas (los pies sobre el oro, a los lados del hueco) y los brazos abiertos. Se balancea y se inclina en las curvas. Lo ven todos.
+- **Partículas:** las estrellas de la estela ahora son iconos de Robux dorados.
+- **Onda al caer:** al aterrizar de un salto sale una onda con forma de Robux (hexágono y cuadrado de neón dorado) que crece por el suelo.
+- **Modo lento:** las monedas que caen al andar son ahora Robux 3D pequeños.
+
+**Dónde:**
+- `ReplicatedStorage.TrailAssets.RobuxBoard` (nuevo molde).
+- `StarterPlayerScripts.TrailExtras`: el Robux, la pose, la onda y las monedas.
+- `ReplicatedStorage.Config`: `ROBUX_RIDE` 1,5 → 5, `ribbonY`, partícula `robux`.
+- `DiamondServer.Training`: preset de partícula `robux`.
+
+**Probado:** en Play:
+- el Robux sale bajo los pies, con los pies a 2,0–2,1 del centro (el hueco llega a 1,7) y 4,5 studs sobre el suelo;
+- la pose se aplica (giro del torso de 78°);
+- al saltar sale la onda (10 barras);
+- las partículas son `sparkle` y `robux`.
+
+No probado: 2 jugadores y móvil.
+
+**Notas:** el avatar de prueba usa `AnimationConstraint` en vez de `Motor6D`. La pose acepta los dos tipos.
 
 ## 2026-11-30 · bbogatell (Claude) · Máquina de Fósiles más grande
 **Qué:** la Máquina de Fósiles (Tierra → Fósiles) del lobby es 1,4 veces más grande: antes 18,9 × 23 × 21,5 studs y ahora 26,5 × 32,2 × 30,1. Sigue en el mismo sitio (centro x −66, z −444, simétrica con la ruleta) y apoyada en el suelo (y 18). No choca con nada.
