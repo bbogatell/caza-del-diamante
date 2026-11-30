@@ -2,6 +2,14 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Base de las ruletas doradas: sin alfombra, dorada y más ancha
+**Qué:** en las dos ruletas doradas:
+- Se ha quitado la alfombra roja.
+- El escalón de arriba ya no es blanco: tiene el dorado del suelo de la explanada.
+- La base es más ancha y ahora las columnas se apoyan encima, en vez de quedarse flotando.
+**Dónde:** `Map.GoldWheels.GoldWheelW/E`: `Step1/2/3` de 46, 42 y 38 de ancho (antes 36, 32 y 28). `Step3` con el color del suelo de `Lane.FieldEnd`. Se han borrado `Carpet` y `CarpetEdge`.
+**Probado:** captura en Studio. Guardado en Roblox (Team Create, sin publicar).
+
 ## 2026-11-30 · seguo970 (Claude) · Ruletas doradas rehechas con diseño de ChatGPT
 **Qué:** las dos ruletas doradas se han hecho de nuevo. Lo nuevo:
 - La cara es una imagen de ChatGPT: 8 sectores de gemas (morado, rubí, esmeralda y zafiro), un aro de oro con gemas y bombillas, y un **Robux dorado** en el centro.
