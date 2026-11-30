@@ -2,6 +2,14 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Ruletas doradas: por detrás se ven en espejo, como una rueda de verdad
+**Qué:** la cara de atrás de las ruletas doradas 3D se ve como una rueda de verdad mirada por detrás: el dibujo sale en espejo y gira al revés. Así cada casilla está en el mismo sitio por delante y por detrás (si por delante el Mítico está a la izquierda, por detrás está a la derecha), y el premio bajo el puntero es el mismo por los dos lados.
+**Dónde:**
+- `Map.GoldWheels.*.FaceBack`: imagen en espejo `rbxassetid://105646312838459` (`tools/modelos/RuletaDorada/cara5_espejo.png`).
+- `DiamondClient.Main`: `FaceBack.Rotation` = −rotación.
+**Notas:** si se cambia la cara (`Config.GOLD_WHEEL.face`), hay que hacer y subir también su espejo.
+**Probado:** capturas en Studio con la cara girada 60°: por detrás sale en espejo y la misma casilla queda arriba. Guardado en Roblox (Team Create, sin publicar).
+
 ## 2026-11-30 · seguo970 (Claude) · Ruletas doradas: giran despacio siempre, como la del lobby
 **Qué:**
 - Las dos ruletas doradas (3D y ventana) **giran despacio todo el rato**, a la velocidad de la ruleta del lobby (0,6 rad/s, unos 34° por segundo). Todos las ven en la misma posición, porque se cuenta con la hora del servidor.
