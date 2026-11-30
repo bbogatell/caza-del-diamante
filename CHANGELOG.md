@@ -2,6 +2,13 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Ruleta Dorada: el fósil va directo a tu parcela
+**Qué:** cuando en la Ruleta Dorada te toca un fósil (Mítico o de Evento), al parar la ruleta **va directo a tu base** y empieza a abrirse allí, en vez de ir a tus manos. Sale el aviso **«📦 ¡El fósil ha sido enviado a tu parcela!»**. Si la base está llena, va a tus manos como antes, con el aviso «🏠 Tu parcela está llena: el fósil va a tus manos». El cartel del premio ya no dice «¡Llévalo a tu base!».
+**Dónde:**
+- `DiamondServer.Main.SpinGoldWheel`: usa `Bases.put` cuando para la ruleta y avisa con un `Toast`. Si la base está llena, usa `Fossils.give`.
+- `Menus.buildGoldWheel`: subtítulo del cartel.
+**Probado:** en Play en Studio: un giro que dio Mítico. `BaseCount` pasó de 0 a 1 y el jugador no lo llevaba en las manos. Sin errores. No se ha probado con la base llena. Guardado en Roblox (Team Create, sin publicar).
+
 ## 2026-11-30 · seguo970 (Claude) · Ruleta Dorada: icono de la ventana y cara sin bordes cortados
 **Qué:**
 - La ventana de la Ruleta Dorada tiene un **icono nuevo arriba a la izquierda**. Es de ChatGPT, en estilo icono como el de la ruleta del lobby: ruleta inclinada, contorno grueso, puntero rojo, las 4 casillas y un Robux dorado.
