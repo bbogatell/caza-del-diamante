@@ -2,6 +2,17 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Ruleta Dorada: icono de la ventana y cara sin bordes cortados
+**Qué:**
+- La ventana de la Ruleta Dorada tiene un **icono nuevo arriba a la izquierda**. Es de ChatGPT, en estilo icono como el de la ruleta del lobby: ruleta inclinada, contorno grueso, puntero rojo, las 4 casillas y un Robux dorado.
+- La imagen de la ruleta (en la ventana y en las 3D) tenía **bordecitos a izquierda y derecha**: las gemas del aro sobresalen un poco del círculo y el recorte las cortaba en plano. Ahora se recorta sin cortarlas y solo se quita el fondo.
+**Dónde:**
+- `Config.GOLD_WHEEL.icon` = `rbxassetid://136494502585778`. La ventana lo usa en `Menus.buildGoldWheel`.
+- `Config.GOLD_WHEEL.face` = `rbxassetid://75004017206553` (`cara6.png`). Espejo para la cara de atrás: `rbxassetid://138881958607286` (`cara6_espejo.png`).
+- `tools/modelos/RuletaDorada/recortar.ps1`: ahora usa el cuadrado que contiene todo.
+- `ajustar_sectores.ps1`: con `-R1 0.244 -R2 0.803` para esta imagen.
+**Probado:** en Play en Studio: la ventana sale con el icono nuevo y la cara con las gemas de los lados enteras. Guardado en Roblox (Team Create, sin publicar).
+
 ## 2026-11-30 · seguo970 (Claude) · Ruletas doradas: por detrás se ven en espejo, como una rueda de verdad
 **Qué:** la cara de atrás de las ruletas doradas 3D se ve como una rueda de verdad mirada por detrás: el dibujo sale en espejo y gira al revés. Así cada casilla está en el mismo sitio por delante y por detrás (si por delante el Mítico está a la izquierda, por detrás está a la derecha), y el premio bajo el puntero es el mismo por los dos lados.
 **Dónde:**

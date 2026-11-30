@@ -24,11 +24,21 @@ public static class Recorte {
     bgFlat = Math.Max(bgR, Math.Max(bgG, bgB)) - Math.Min(bgR, Math.Min(bgG, bgB)) > 40;
     int minX = w, maxX = 0, minY = h, maxY = 0;
     for (int y = 0; y < h; y++) for (int x = 0; x < w; x++) { int i = y * d.Stride + x * 4; if (Colored(px[i], px[i+1], px[i+2])) { if (x < minX) minX = x; if (x > maxX) maxX = x; if (y < minY) minY = y; if (y > maxY) maxY = y; } }
-    double cx = (minX + maxX) / 2.0, cy = (minY + maxY) / 2.0, r = Math.Min(maxX - minX, maxY - minY) / 2.0 - 1;
+    // (30/11) the square that holds ALL the wheel (the gems of the rim stick out a little at the sides: before, the
+    // circle cut them flat). Outside a circle that holds everything, transparent; inside, a flat background colour is
+    // also removed (soft edge with the distance to that colour)
+    double cx = (minX + maxX) / 2.0, cy = (minY + maxY) / 2.0, r = Math.Max(maxX - minX, maxY - minY) / 2.0 + 2;
     for (int y = 0; y < h; y++) for (int x = 0; x < w; x++) {
       double dist = Math.Sqrt((x - cx) * (x - cx) + (y - cy) * (y - cy));
       int i = y * d.Stride + x * 4;
-      double a = Math.Max(0, Math.Min(1, r - dist + 0.5)); // borde suave de 1 px
+      double a = Math.Max(0, Math.Min(1, r - dist + 0.5));
+      if (bgFlat) {
+        int dd = Math.Abs(px[i + 2] - bgR) + Math.Abs(px[i + 1] - bgG) + Math.Abs(px[i] - bgB);
+        a *= Math.Max(0, Math.Min(1, (dd - 40) / 80.0));
+      } else if (!Colored(px[i], px[i + 1], px[i + 2])) {
+        // fake grey checkers: grey pixels far out (outside the inner 92 %) are background
+        if (dist > r * 0.92) a = 0;
+      }
       px[i + 3] = (byte)(px[i + 3] * a);
     }
     Marshal.Copy(px, 0, d.Scan0, px.Length); bmp.UnlockBits(d);
