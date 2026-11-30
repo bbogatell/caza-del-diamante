@@ -2,6 +2,24 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Robux Dorado: arreglo de la pala, cavar se baja del Robux, brazos más vivos
+**Qué:**
+- **Bug arreglado:** con la pala en la mano el personaje daba vueltas y se rompía la animación. La copia flotante de la pala conservaba sus `WeldConstraint`, así que la pala de verdad (y tú) quedabas soldado a la copia. Ahora la copia no lleva soldaduras ni piezas duplicadas, y la pala flota detrás como el bate.
+- **Cavar:** al cavar, el Robux desaparece y bajas al suelo al instante, con la pala en la mano. Al dejar de cavar, en menos de 1 segundo vuelves a estar encima del Robux con la pala flotando. Los demás lo ven gracias al atributo `DigAt` del personaje, que pone el servidor en cada golpe.
+- **Brazos:** suben y bajan mucho más (unos ±35°), cada uno a su ritmo, y los codos y las muñecas se mueven también.
+
+**Dónde:**
+- `StarterPlayerScripts.TrailExtras`: `floatCopy`, `hookDig`, `isDigging`, la `HipHeight` local y `surfPose`.
+- `DiamondServer.Main`: `Swing` pone `DigAt`.
+
+**Probado:** en Play, con la pala equipada:
+- quieto encima del Robux, en 1 s no se mueve ni gira (0,00 y 0,0°);
+- la copia flota detrás;
+- al cavar no hay Robux, la `HipHeight` vuelve a la normal (2,48) y no hay copia;
+- al soltar vuelven el Robux y la `HipHeight` de 7,48.
+
+No probado: 2 jugadores y móvil.
+
 ## 2026-11-30 · seguo970 (Claude) · Robux Dorado: más pequeño, surf más humano y objeto flotando
 **Qué:**
 - **Robux más pequeño:** mide 11 studs (antes 13) y el hueco 2,6 (antes 3,4). Ahora un vértice apunta hacia delante.
