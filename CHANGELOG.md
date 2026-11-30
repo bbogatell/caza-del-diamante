@@ -2,6 +2,29 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Robux Dorado: más pequeño, surf más humano y objeto flotando
+**Qué:**
+- **Robux más pequeño:** mide 11 studs (antes 13) y el hueco 2,6 (antes 3,4). Ahora un vértice apunta hacia delante.
+- **Surf más humano:** ya no es una pose fija.
+  - Las rodillas se flexionan todo el rato con dos ritmos mezclados, y más cuando te mueves.
+  - El peso pasa del pie de delante al de atrás.
+  - En las curvas el cuerpo se inclina hacia dentro y la tabla se ladea con él.
+  - La tabla sube o baja la punta con el peso.
+  - Los brazos hacen equilibrio, cada uno con su ritmo, y la cabeza mira hacia donde vas.
+- **Objeto flotando:** el objeto que llevas en la mano (pala, bate, ticket...) flota detrás de ti, por encima del hombro, como por telequinesis: te sigue con un poco de retraso, sube y baja, gira despacio y lleva un aura morada. El de la mano se oculta, solo en cada cliente.
+
+**Dónde:**
+- `ReplicatedStorage.TrailAssets.RobuxBoard` (rehecho).
+- `StarterPlayerScripts.TrailExtras`: `surfPose`, `floatCopy`, `hideTool` y `stepFloat`; la tabla usa `boardRoll` y `boardPitch`.
+
+**Probado:** en Play, con el Bate y con el Ticket Dorado en la mano:
+- los pies quedan a 1,8 del centro (el hueco llega a 1,3);
+- el objeto sale detrás y la mano queda vacía (también las imágenes y partículas del ticket).
+
+No probado: 2 jugadores, móvil, y cavar mientras vas en la tabla.
+
+**Notas:** mientras vas en la tabla, la herramienta sigue equipada (solo se ve flotando). Falta decidir qué pasa al cavar o usar el bate encima del Robux.
+
 ## 2026-11-30 · seguo970 (Claude) · Robux Dorado: Robux 3D, surf y onda al caer
 **Qué:**
 - **Robux 3D:** el Robux de la estela ya no es una imagen. Es un modelo 3D de oro: un hexágono con el hueco cuadrado, borde de neón, una ranura y un reborde en el hueco. Es el doble de grande (13 studs) y flota más alto, a unos 4,5 studs del suelo.
