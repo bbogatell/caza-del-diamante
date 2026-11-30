@@ -2,6 +2,16 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · bbogatell (Claude) · Sonido nuevo al girar las ruletas
+**Qué:** al girar la ruleta del lobby o la ruleta dorada sonaba fatal. El sonido «tick» (rbxassetid://117751546358455) dura 1 s, sonaba en cada casilla con un tono al azar y se amontonaban unos 50 a la vez. Ahora suena un clic corto y limpio, el `rbxasset://sounds/clickfast.wav` de Roblox (0,29 s). Va siempre al mismo tono, a volumen 0,5 y como mucho uno cada 45 ms.
+**Dónde:**
+- `DiamondClient.UIKit`: `UI.SOUNDS.wheelTick`.
+- `DiamondClient.Menus`: función `wheelTick()`, que usan las dos ruletas.
+- El sonido «tick» se queda en `UI.SOUNDS`, pero ya no lo usa nada.
+
+**Probado:** Play en Studio, un giro de la ruleta dorada: 14 clics nuevos, ninguno del sonido viejo y 0,048 s como mínimo entre clics. Sin errores.
+**Notas:** los 7 jugadores por servidor no se han podido poner. La API de Roblox (Open Cloud, `serverSize`) pide el permiso `universe.place:write`, que no está dado en Studio (Assistant → MCP Permissions). Ahora está en 50.
+
 ## 2026-11-30 · bbogatell (Claude) · Comando /ticket: tickets dorados enteros
 **Qué:** nuevo comando de chat `/ticket [n]` que suma `n` tickets dorados enteros (por defecto 1, como mucho 100), directos al inventario. Sirve para probar la ruleta dorada sin tener que juntar las 5 piezas. Como los demás comandos de chat, solo funciona en Studio o para los admins.
 **Dónde:** `DiamondServer.Main`, comando `GiveTicket` (suma a `p.gold.tickets`, `Data.publish` e `Items.refresh`).
