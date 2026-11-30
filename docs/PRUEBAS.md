@@ -33,7 +33,7 @@
 
 - La tecla **E** sube de pala en Studio (`DebugLevelKey`), salvo si sale un aviso de «pulsa E».
 - Para probar los golpes y robar fósiles: en Studio, pestaña **Prueba**, elige **2 jugadores** y dale a **Iniciar**.
-- Las parcelas del carril empiezan en z = −520; centro de la parcela N: `Config.plotCenter(n)` (z = −632 − 168·(N−1)). El terreno dorado va de z −3084 a −3500 (x ±208); el portón está en z −3080 y fuera, en la plaza, en (0, 21, −3060).
+- Las parcelas del carril empiezan en z = −520; centro de la parcela N: `Config.plotCenter(n)` (z = −632 − 168·(N−1)). El terreno dorado va de z −3124 a −3540 (x ±208); el portón está en z −3120 y fuera, en la plaza, en (0, 21, −3100) (desde el 30/11).
 
 ## Mejoras del terreno dorado (25/11)
 - `Request:InvokeServer("Debug", "level", 30)` y después `Request:InvokeServer("BuyRobux", "GoldDynamite3")` (o `GoldBarrel`, `GoldChain`, `GoldDrill`): en Studio la compra se simula y la herramienta sale en la barra.

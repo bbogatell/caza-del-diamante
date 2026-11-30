@@ -2,6 +2,18 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Explanada antes del terreno dorado el doble de larga
+**Qué:** todo el terreno dorado (terreno, paredes, portón y cartel) está **40 studs más atrás**. La explanada de studs entre la parcela 15 y el portón pasa de unos 36 studs a unos 76. No se ha recortado nada. Es el sitio para la futura ruleta dorada.
+**Dónde:**
+- Terreno: copiado con `CopyRegion` y pegado 40 studs más atrás (ahora va de z −3124 a −3540).
+- `Map.GoldField`: `Gate`, `PrizeSign` y `Walls.Back` movidos. `Walls.East/West` y `PlazaFill.Plaza/StairHoleFill` alargados hacia atrás. `WallStrip`, `FrontWallFloor` y `GateFloor` movidos.
+- `Map.Lane.FieldEnd`: 10 filas nuevas de `Plaza` (de studs).
+- `Config.GOLD`: `center` z −3332, `min` z −3540, `max` z −3124, `gateZ` −3120 y `outside` (0, 21, −3100).
+- Copia: `ServerStorage.CopiasSeguridad.AntesDeAlargarExplanada_2026-11-30` (con el terreno en `TerrenoDorado`).
+**Probado:** en Play en Studio. Hay capturas desde arriba de la explanada y del terreno. Los rayos dan suelo de studs en toda la explanada. Si entras sin la pala 30, te saca a (0, 21, −3100). Sin errores.
+**No probado:** la cinemática de entrada y la del ganador con la posición nueva.
+**Guardado:** en Roblox como **versión 868** (Team Create, sin publicar).
+
 ## 2026-11-25 · seguo970 (Claude) · Grieta Dimensional: bloques morado oscuro con jeroglíficos rosas
 **Qué:**
 - La parcela 13 sigue cavándose en bloques, pero ahora son de ladrillo **morado casi negro**, como el suelo y las paredes del bioma.
