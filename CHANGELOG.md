@@ -2,6 +2,20 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Dos ruletas doradas en la explanada (solo decorado)
+**Qué:** en la explanada, antes del terreno dorado, hay **dos ruletas doradas**, una a cada lado (x ±70) y mirando al centro. Son la ruleta del lobby en versión de lujo:
+- un 35 % más grandes;
+- escalones negro, oro y perla;
+- doble aro de oro con 12 gemas (rubí, zafiro, esmeralda y diamante);
+- corona encima;
+- dos columnas de oro con un diamante brillante;
+- alfombra roja con bordes de oro y destellos dorados.
+
+**Todavía no hacen nada:** no tienen el aviso para girar. La funcionalidad va después (la idea es girarla con el ticket dorado).
+**Dónde:** `workspace.Map.GoldWheels` (`GoldWheelW` y `GoldWheelE`), copiadas de `Map.Lobby.Wheel`. La cara usa la misma imagen que la del lobby, un poco teñida de dorado (habrá que cambiarla cuando se decidan los premios).
+**Probado:** capturas en Studio de cerca y desde la explanada. Las dos se ven bien.
+**Guardado:** en Roblox (Team Create, sin publicar).
+
 ## 2026-11-30 · seguo970 (Claude) · Explanada antes del terreno dorado el doble de larga
 **Qué:** todo el terreno dorado (terreno, paredes, portón y cartel) está **40 studs más atrás**. La explanada de studs entre la parcela 15 y el portón pasa de unos 36 studs a unos 76. No se ha recortado nada. Es el sitio para la futura ruleta dorada.
 **Dónde:**
