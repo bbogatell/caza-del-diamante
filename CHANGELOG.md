@@ -2,6 +2,15 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · bbogatell (Claude) · Máquina de Fósiles más grande
+**Qué:** la Máquina de Fósiles (Tierra → Fósiles) del lobby es 1,4 veces más grande: antes 18,9 × 23 × 21,5 studs y ahora 26,5 × 32,2 × 30,1. Sigue en el mismo sitio (centro x −66, z −444, simétrica con la ruleta) y apoyada en el suelo (y 18). No choca con nada.
+**Dónde:**
+- `Map.Lobby.FossilMachine` (`ScaleTo(1.4)`).
+- Su prompt `MachinePrompt` tiene alcance 20 (antes 14).
+- `Fossils.buyFromMachine` deja comprar hasta a 32 studs de la salida `Chute` (antes 25).
+
+**Probado:** captura de antes y después. En Play, delante de la máquina, `BuyFossil` da el fósil en las manos y quita la tierra. Sin errores.
+
 ## 2026-11-30 · seguo970 (Claude) · Estela exclusiva «Robux Dorado» (premio de la Ruleta Dorada)
 **Qué:** la estela que da la Ruleta Dorada ya existe:
 - Vas de pie encima de un **Robux dorado** (hexágono con hueco, imagen de ChatGPT) que flota bajo tus pies, se balancea un poco y deja una cinta dorada con chispas. Tu personaje sube 1,5 studs y no hace la animación de andar. La hitbox es la normal.
