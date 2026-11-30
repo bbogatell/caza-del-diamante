@@ -2,6 +2,12 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Arreglado: «RULETA DORADA» salía encima de la ruleta del lobby
+**Qué:** encima de la ruleta del lobby salía «👑 RULETA DORADA 👑» además de «✨ RULETA ✨». Ahora en el lobby solo sale «✨ RULETA ✨», y «RULETA DORADA» sale encima de cada ruleta dorada de la explanada, donde antes no se veía.
+**Por qué:** los carteles de las ruletas doradas se copiaron del de la ruleta del lobby y seguían con `Adornee` apuntando a `Lobby.Wheel.TitleAnchor`.
+**Dónde:** `Map.GoldWheels.*.TitleAnchor.Title.Adornee` = su propio `TitleAnchor`.
+**Probado:** capturas en Studio del lobby y de la explanada. Guardado en Roblox (Team Create, sin publicar).
+
 ## 2026-11-30 · seguo970 (Claude) · Botón «🧩 Piezas» con las piezas de la Pala Robux y del ticket
 **Qué:** encima de la Tienda hay un botón dorado **«🧩 Piezas»**, igual de alto que «Modo lento». Al pulsarlo se abre a la derecha el panel **«Tus piezas doradas»**, con dos filas de 5 casillas: **Pala Robux** y **Ticket dorado**.
 - Cada pieza que tienes sale con su imagen y cuántas tienes (×N).
