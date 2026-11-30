@@ -7,13 +7,21 @@ Add-Type -AssemblyName System.Drawing
 Add-Type -ReferencedAssemblies System.Drawing -TypeDefinition @"
 using System; using System.Drawing; using System.Drawing.Imaging; using System.Runtime.InteropServices;
 public static class Recorte {
-  static bool Colored(byte b, byte g, byte r) { int mx = Math.Max(r, Math.Max(g, b)), mn = Math.Min(r, Math.Min(g, b)); return mx - mn > 40; }
+  // background = the colour of the corner: if it is grey (fake checkers) anything with colour is the wheel; if it
+  // is a flat colour, anything far enough from that colour is the wheel
+  static int bgR, bgG, bgB; static bool bgFlat;
+  static bool Colored(byte b, byte g, byte r) {
+    if (bgFlat) return Math.Abs(r - bgR) + Math.Abs(g - bgG) + Math.Abs(b - bgB) > 90;
+    int mx = Math.Max(r, Math.Max(g, b)), mn = Math.Min(r, Math.Min(g, b)); return mx - mn > 40;
+  }
   public static string Run(string inPath, string outPath, int size) {
     var src = new Bitmap(inPath); int w = src.Width, h = src.Height;
     var bmp = new Bitmap(w, h, PixelFormat.Format32bppArgb);
     using (var g = Graphics.FromImage(bmp)) g.DrawImage(src, 0, 0, w, h);
     var d = bmp.LockBits(new Rectangle(0, 0, w, h), ImageLockMode.ReadWrite, PixelFormat.Format32bppArgb);
     var px = new byte[d.Stride * h]; Marshal.Copy(d.Scan0, px, 0, px.Length);
+    int ci = 4 * d.Stride + 4 * 4; bgB = px[ci]; bgG = px[ci + 1]; bgR = px[ci + 2];
+    bgFlat = Math.Max(bgR, Math.Max(bgG, bgB)) - Math.Min(bgR, Math.Min(bgG, bgB)) > 40;
     int minX = w, maxX = 0, minY = h, maxY = 0;
     for (int y = 0; y < h; y++) for (int x = 0; x < w; x++) { int i = y * d.Stride + x * 4; if (Colored(px[i], px[i+1], px[i+2])) { if (x < minX) minX = x; if (x > maxX) maxX = x; if (y < minY) minY = y; if (y > maxY) maxY = y; } }
     double cx = (minX + maxX) / 2.0, cy = (minY + maxY) / 2.0, r = Math.Min(maxX - minX, maxY - minY) / 2.0 - 1;

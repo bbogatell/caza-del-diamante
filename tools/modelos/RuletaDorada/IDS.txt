@@ -1,1 +1,2 @@
 ﻿cara.png (cara de la ruleta dorada, ChatGPT, recortada con recortar.ps1) = rbxassetid://117566118174672
+cara4_ajustada.png (4 sectores proporcionales: 2 Tickets 5,4 / Evento 79,2 / Estela 23,4 / Mitico 252; ChatGPT ruleta4_chatgpt.png, recortada con recortar.ps1 y ajustada con ajustar_sectores.ps1 -From -5,5,110,129,355 -To -2.7,2.7,81.9,105.3,357.3) = rbxassetid://84703288772334

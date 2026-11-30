@@ -2,6 +2,25 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Ruleta Dorada con 4 casillas del tamaño de su probabilidad
+**Qué:** la Ruleta Dorada (la ventana y las dos ruletas 3D de la explanada) tiene una cara nueva con **4 casillas**. Cada casilla mide lo que su probabilidad.
+
+| Casilla | Color | Probabilidad | Ángulo |
+|---|---|---|---|
+| 2 Tickets Dorados | azul eléctrico | 1,5 % | 5,4° (arriba) |
+| Fósil de Evento | arcoíris (como en la ruleta del lobby) | 22 % | 79,2° |
+| Estela Exclusiva | dorado | 6,5 % | 23,4° |
+| Fósil Mítico | rojo anaranjado (color Mítico, 255, 80, 40) | 70 % | 252° |
+
+En las casillas estrechas (Estela y Tickets), el icono va pequeño, cerca del aro, y el nombre va a lo largo del radio.
+**Dónde:**
+- `Config.GOLD_WHEEL`: 4 casillas, en este orden, y `face` = `rbxassetid://84703288772334`. Nueva función `Config.goldWheelAngles()`.
+- `Menus.buildGoldWheel`: usa esos ángulos.
+- `Map.GoldWheels.*.Face/FaceBack`: la cara nueva.
+- La imagen viene de ChatGPT (`tools/modelos/RuletaDorada/ruleta4_chatgpt.png`), pero ChatGPT no respeta los ángulos. Por eso se ajustó con `ajustar_sectores.ps1`, que deforma solo el anillo de las casillas (no toca el aro ni el centro) para que midan exacto. Resultado: `cara4_ajustada.png`.
+- Si cambian los pesos, hay que rehacer la imagen con ese script.
+**Probado:** en Play en Studio. La ventana sale con las 4 casillas, y los iconos y nombres caen en su color. Guardado en Roblox (Team Create, sin publicar).
+
 ## 2026-11-30 · seguo970 (Claude) · Ruleta Dorada: sin Legendario y probabilidades nuevas
 **Qué:** en la Ruleta Dorada ya no sale el Fósil Legendario. Ahora los premios son:
 
