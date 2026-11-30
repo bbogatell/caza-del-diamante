@@ -2,6 +2,14 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · La pieza dorada que te toca sale encima de tu cabeza
+**Qué:** cuando un fósil dorado trae una pieza de la Pala Robux o del Ticket Dorado, al acabar la animación de abrirlo sale el **icono de esa pieza encima de tu cabeza**. Crece, sube un poco y se desvanece en unos 3 s. Lo ven todos los que estén cerca.
+**Dónde:** `DiamondServer.GoldHunt`:
+- `partOverHead`: `BillboardGui` `GoldPartPop` en la cabeza, con la imagen de `Config.GOLD.parts[kind].images[i]`.
+- La pieza se guarda en `partShown` y sale en `GoldHunt.shown`.
+**Notas:** con `AlwaysOnTop = true` el `BillboardGui` no se dibujaba en el personaje; por eso va con `false`.
+**Probado:** en Play en Studio, con pala 30, `Debug gold "pala"` y `gold 1`: al abrir el fósil con E, sale la pieza de la Pala Robux encima de la cabeza. Antes se probó también con una pieza del ticket. Guardado en Roblox (Team Create, sin publicar).
+
 ## 2026-11-30 · seguo970 (Claude) · Arreglado: «RULETA DORADA» salía encima de la ruleta del lobby
 **Qué:** encima de la ruleta del lobby salía «👑 RULETA DORADA 👑» además de «✨ RULETA ✨». Ahora en el lobby solo sale «✨ RULETA ✨», y «RULETA DORADA» sale encima de cada ruleta dorada de la explanada, donde antes no se veía.
 **Por qué:** los carteles de las ruletas doradas se copiaron del de la ruleta del lobby y seguían con `Adornee` apuntando a `Lobby.Wheel.TitleAnchor`.
