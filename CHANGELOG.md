@@ -2,6 +2,19 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Ruleta Dorada: sin Legendario y probabilidades nuevas
+**Qué:** en la Ruleta Dorada ya no sale el Fósil Legendario. Ahora los premios son:
+
+| Premio | Probabilidad | Casillas |
+|---|---|---|
+| Fósil Mítico | 70 % | 4 |
+| Fósil de Evento | 22 % | 2 |
+| Estela Exclusiva | 6,5 % | 1 |
+| 2 Tickets Dorados | 1,5 % | 1 |
+
+**Dónde:** `ReplicatedStorage.Config.GOLD_WHEEL.segments`.
+**Probado:** en Play en Studio: la ventana sale con las 8 casillas nuevas y `goldWheelOdds()` da esos porcentajes. Guardado en Roblox (Team Create, sin publicar).
+
 ## 2026-11-30 · seguo970 (Claude) · Ruleta Dorada: ventana, premios y giro con Ticket Dorado
 **Qué:** con un Ticket Dorado, al pulsar E en una ruleta dorada se abre la ventana **«Ruleta Dorada»**. Es como la de la ruleta del lobby, pero:
 - arriba a la izquierda sale el icono de la ruleta dorada;
