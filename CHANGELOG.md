@@ -2,6 +2,14 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Ruleta Dorada: se queda quieta en el premio antes de volver a girar
+**Qué:** al terminar un giro, la Ruleta Dorada se para justo en el premio y se queda **quieta 1,75 s** para todos (la 3D y la ventana). Luego vuelve a girar despacio, cogiendo velocidad poco a poco (en 1,2 s). Hasta que acaba la pausa, nadie más puede girarla.
+**Dónde:**
+- `Config.GOLD_WHEEL_HOLD` (1,75) y `GOLD_WHEEL_RAMP` (1,2).
+- `Config.goldWheelRot(wheel, at)`: ahora acepta una hora.
+- `DiamondServer.Main.SpinGoldWheel`: para justo en el premio y `BusyUntil` = fin + pausa.
+**Probado:** en Play en Studio: después de un giro, la rotación es igual a +0, +0,8 y +1,7 s, y luego vuelve a moverse. La casilla bajo el puntero es la del premio. Guardado en Roblox (Team Create, sin publicar).
+
 ## 2026-11-30 · seguo970 (Claude) · Ruleta Dorada: el fósil va directo a tu parcela
 **Qué:** cuando en la Ruleta Dorada te toca un fósil (Mítico o de Evento), al parar la ruleta **va directo a tu base** y empieza a abrirse allí, en vez de ir a tus manos. Sale el aviso **«📦 ¡El fósil ha sido enviado a tu parcela!»**. Si la base está llena, va a tus manos como antes, con el aviso «🏠 Tu parcela está llena: el fósil va a tus manos». El cartel del premio ya no dice «¡Llévalo a tu base!».
 **Dónde:**
