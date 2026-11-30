@@ -2,6 +2,38 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Ruleta Dorada: ventana, premios y giro con Ticket Dorado
+**Qué:** con un Ticket Dorado, al pulsar E en una ruleta dorada se abre la ventana **«Ruleta Dorada»**. Es como la de la ruleta del lobby, pero:
+- arriba a la izquierda sale el icono de la ruleta dorada;
+- tiene la cara de gemas;
+- no tiene botones para comprar más giros;
+- sí tiene el botón de **📊 Probabilidades**;
+- el botón dice **«GIRO CON TICKET DORADO»** y debajo pone **«Tickets: N»**.
+
+Cada giro **gasta 1 ticket**. Sin tickets, el botón sale gris y al pulsarlo sale el aviso rojo.
+
+| Premio | Probabilidad | Casillas |
+|---|---|---|
+| Fósil Legendario (L-III, Cráneo del Rey Dorado) | 60 % | 3 |
+| Fósil Mítico (M-III, Corazón de Lava) | 28 % | 2 |
+| Fósil de Evento (el del destacado) | 8 % | 1 |
+| Estela Exclusiva | 3,5 % | 1 |
+| 2 Tickets Dorados | 0,5 % | 1 |
+
+- El fósil te llega a las manos cuando para la ruleta, igual que en la del lobby.
+- **La estela exclusiva aún no existe:** se apunta en `p.gold.wheelTrails` (cuántas te han tocado) y su casilla usa de momento la imagen de la estela «Agujero Negro». Cuando seguo970 pase el diseño, hay que crearla y dársela a quien tenga `wheelTrails` > 0.
+
+**Dónde:**
+- `ReplicatedStorage.Config`: `GOLD_WHEEL` (8 casillas de 45°, `w` = peso de cada casilla) y `goldWheelOdds()`.
+- `DiamondServer.Main`: `handlers.SpinGoldWheel`, y el `Debug` `"tickets"` para pruebas.
+- `DiamondClient.Menus`: `buildGoldWheel`, `Menus.refreshGoldWheel` y `Menus.showGoldWheelOdds`.
+- `DiamondClient.Main`: con ticket, el aviso abre `Menus.open("GoldWheel")`.
+
+**Probado:** en Play en Studio:
+- Con 2 tickets (`Debug tickets 2`) sale la ventana bien, con el texto «Tickets: 2».
+- 2 giros (Legendario y Mítico): los tickets bajan a 0, el botón se pone gris y el fósil llega a las manos. Sin errores.
+- **No probado:** pulsar el botón con el ratón de verdad (los clics simulados del MCP no llegan; se giró llamando a `SpinGoldWheel`) ni ver la animación del giro.
+
 ## 2026-11-30 · seguo970 (Claude) · Ruletas doradas: piden el Ticket Dorado
 **Qué:** al acercarte a una ruleta dorada, por delante o por detrás, sale «👑 Ruleta Dorada · Usar Ticket Dorado» (tecla E).
 - **Sin ticket:** sale en rojo «Necesitas el Ticket Dorado para acceder».
