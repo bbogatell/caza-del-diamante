@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-11-30 · seguo970 (Claude) · Ruletas doradas: lo negro pasa a marrón dorado
+**Qué:** en las dos ruletas doradas, el escalón de abajo y las bases de las columnas ya no son negros. Ahora son del mismo marrón dorado que las bases de las columnas del portón del terreno dorado.
+**Dónde:** `Map.GoldWheels.GoldWheelW/E`: `Step1` y `ColumnBase` con el color de `GoldField.Gate.PillarBase` (196, 138, 52), también en sus texturas de studs.
+**Probado:** captura en Studio. Guardado en Roblox (Team Create, sin publicar).
+
 ## 2026-11-30 · seguo970 (Claude) · Base de las ruletas doradas: sin alfombra, dorada y más ancha
 **Qué:** en las dos ruletas doradas:
 - Se ha quitado la alfombra roja.
