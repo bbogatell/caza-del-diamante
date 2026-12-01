@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Comando de prueba para ponerse cualquier estela
+**Qué:** nuevo comando de prueba, solo en Studio: `Request:InvokeServer("Debug", "trail", n)`. Te da la estela n y te la pone. Con él se hizo un desfile en Play de las 21 estelas: el icono y luego una carrera de ida y vuelta vista de lado. Para el jugador no cambia nada.
+**Dónde:** `DiamondServer.Main` (`handlers.Debug`, usa `Training.grantTrail`) y `docs/PRUEBAS.md`. Guardado en la v932.
+**Probado:** en Play, el desfile entero de las 21 estelas, sin errores.
+
 ## 2026-12-01 · seguo970 (Claude) · Ruleta Dorada: separadores rectos hacia el centro
 **Qué:** las líneas que separan las casillas de la Ruleta Dorada no apuntaban al centro. La peor era la casilla dorada de la Estela: su borde con el Mítico iba de 149° (cerca del centro) a 160° (fuera), así que el pico se iba hacia un lado. Las líneas de la casilla azul del x2 también estaban torcidas. Ahora los 4 separadores son como en una ruleta de verdad:
 - franjas de ancho fijo (~12 px en el x2 y ~18 px en la Estela);
