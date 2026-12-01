@@ -2,6 +2,15 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Estela Robux Dorado: el bate te baja del Robux mientras pegas
+**Qué:** con la estela Robux Dorado, al pegar con el bate bajas al suelo al instante y pegas desde allí, como al cavar con las palas normales. Cuando acaba el golpe (~0,6 s) vuelves a estar encima del Robux, salvo que vuelvas a pegar. Los demás jugadores también lo ven.
+**Dónde:** `StarterPlayerScripts.TrailExtras`:
+- `hitUntil`, que se rellena con el `Activated` del bate (atributo `Item = "bat"`) y con el push `HitAnim` del servidor;
+- `isDigging`, que cuenta el golpe de bate como cavar.
+
+Guardado en la v918.
+**Probado:** en Play, con el bate en la mano: al pegar, la altura pasa al instante de 7,48 a 2,48 y el Robux desaparece; a los 0,62 s vuelves encima del Robux.
+
 ## 2026-12-01 · bbogatell (Claude) · Precios reales de Roblox, ficha del juego completa, cuestionario y traducción
 **Qué:**
 - **Precios:** el que se cobra es el del Creator Dashboard. Ahora el servidor lee al arrancar el precio real de los 72 productos y del pase (`MarketplaceService:GetProductInfo`). Lo publica en el atributo `RobuxPrices` de `ReplicatedStorage` (JSON) y la tienda de todos lo usa. Los precios de `Config.PRODUCTS` quedan solo de respaldo, mientras no llegan los reales. **Para cambiar un precio basta con el Dashboard.**
