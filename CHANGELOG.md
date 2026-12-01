@@ -2,6 +2,28 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Probabilidad de fósil: parcela × pala, el mismo ritmo en todo el juego
+**Qué:** antes la probabilidad de fósil solo dependía de la pala y bajaba con cada pala: de un 10 % con la pala 1 a un 0,4 % con la 30. Mejorar de pala hacía encontrar unas 12 veces menos fósiles por segundo. Ahora la probabilidad por palada es **base de la parcela × multiplicador de la pala**:
+- **La base de la parcela baja** de la 1 a la 15: 4,5 %, 3,7 %, 3,1 %… hasta 0,25 %.
+- **Cada pala sube** la probabilidad ×1,08 respecto a la anterior: la pala 30 tiene ×9,3 la de la pala 1.
+- Las bases están calculadas para que, en cada parcela y con la pala que pide (contando también su velocidad de cavar), salga **1 fósil cada ~20 s cavando**, igual en la parcela 1 que en la 15.
+- Mejorar de pala dentro de la parcela da algo más: la siguiente pala da 1 cada ~18 s. Como mucho cuentan 4 palas por encima de la que pide la parcela, para que no se pueda farmear la parcela 1 con la pala 30 (allí da 1 cada ~7 s).
+- **Pala Robux:** ×2,5 la probabilidad de tu pala. Con la estela, que cava cada 0,2 s, sale 1 fósil cada 2-3 s.
+
+**Dónde:**
+- `ReplicatedStorage.Config`:
+  - `FOSSIL`: `secondsPerFossil`, `shovelGrowth`, `overCap`, `robuxMult`, `maxChance`. Se quitan `chance`, `firstChance`, `secondChance`, `lastChance`, `chanceCurve` y `robuxChance`.
+  - `Config.fossilChance(level, plot, robux)`.
+- `DiamondServer.Fossils` (`Fossils.onDig`).
+
+Guardado en la v923.
+**Probado:**
+- La tabla está calculada con `Config.fossilChance` en Studio.
+- En Play, cavando 6 s en la parcela 1: sin errores.
+- No se ha medido la tasa real en partida.
+
+**Notas:** el ritmo general se cambia con `FOSSIL.secondsPerFossil`. El campo dorado y la Máquina de Fósiles no cambian.
+
 ## 2026-12-01 · seguo970 (Claude) · Ruleta Dorada: icono nuevo de la estela y el «x2» de tickets más visible
 **Qué:**
 - La casilla «Estela» de la ventana de la Ruleta Dorada tiene un icono propio: la zapatilla encima de un Robux dorado con su estela, en el mismo estilo que los iconos de las demás estelas. Antes salía el de la estela 18 de relleno. El icono es más grande que antes.
