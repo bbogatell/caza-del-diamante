@@ -2,6 +2,43 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Estelas 1-20 mejoradas, más espectaculares cuanto más caras
+**Qué:** las 20 estelas de la tienda tienen ahora más partículas y efectos, y van subiendo poco a poco de espectacularidad. La 21, Robux Dorado, no se ha tocado. Lo nuevo:
+- **Rastros en el suelo que duran un rato:**
+  - Polvo: nubes de polvo y piedrecitas.
+  - Burbujas: pompas que suben y explotan.
+  - Jardín: brota hierba.
+  - Fuego, Dragón e Inframundo: fuego que sigue ardiendo.
+  - Ventisca: camino de hielo.
+  - Fantasmal: ectoplasma.
+  - Tóxica: charcos de ácido.
+  - Sakura: alfombra de pétalos.
+  - Estrellas Fugaces y Galaxia: polvo de estrellas.
+  - Tormenta: chispas eléctricas.
+  - Arcoíris y Supernova: camino de colores.
+  - Agujero Negro: agujeros que se tragan chispas.
+  - Divina: camino de oro.
+- **Del cielo:**
+  - estrellas fugaces o bolas de fuego que caen y explotan (Estrellas Fugaces, Galaxia, Dragón, Agujero Negro, Supernova);
+  - columnas de luz (Divina, Supernova).
+- **Otros efectos:**
+  - huellas de corazón;
+  - notas en órbita;
+  - más ondas;
+  - fantasmitas en órbita;
+  - más partículas en todas;
+  - luces;
+  - partículas nuevas `debris` (piedrecitas) y `leaf` (hojas).
+
+**Dónde:**
+- `ReplicatedStorage.Config` (`TRAINING.trails` 1-20).
+- `DiamondServer.Training`: presets `debris` y `leaf`; el fuego es más grande y naranja.
+- `StarterPlayerScripts.TrailExtras`: `PATH`, `meteor`, `lightBeam`, `STEP.dust`, `STEP.heart`.
+
+Guardado en la v934.
+**Copia para volver atrás:** `ServerStorage.CopiasSeguridad.AntesDeEstelasMejoradas_2026-12-01`, con `Config`, `S_Training`, `C_TrailExtras` y `TrailAssets`.
+**Probado:** en Play, con capturas de Fuego, Ventisca, Dragón, Divina y Supernova y el desfile de las 21. Sin errores en la consola. No se ha probado el rendimiento con varios jugadores ni en el móvil.
+
 ## 2026-12-01 · seguo970 (Claude) · Comando de prueba para ponerse cualquier estela
 **Qué:** nuevo comando de prueba, solo en Studio: `Request:InvokeServer("Debug", "trail", n)`. Te da la estela n y te la pone. Con él se hizo un desfile en Play de las 21 estelas: el icono y luego una carrera de ida y vuelta vista de lado. Para el jugador no cambia nada.
 **Dónde:** `DiamondServer.Main` (`handlers.Debug`, usa `Training.grantTrail`) y `docs/PRUEBAS.md`. Guardado en la v932.
