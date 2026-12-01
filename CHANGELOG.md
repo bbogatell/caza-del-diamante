@@ -2,6 +2,28 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · bbogatell (Claude) · Ventana de Piezas dorada en el centro y ofertas solo para quien acabó el tutorial
+**Qué:**
+- **Ventana de «Piezas»:** el botón «🧩 Piezas» ya no abre un panelito al lado, sino una ventana **en el centro, como la tienda**, dorada y señorial, con el fondo oscurecido.
+  - **Marco:** de oro con corona, gemas moradas y fondo de terciopelo morado con flores de lis.
+  - **Título:** «PIEZAS DORADAS» sobre una placa de oro.
+  - **Misma distribución que antes:** la Pala Robux arriba y el Ticket dorado abajo. A la izquierda, el nombre, una barra de progreso dorada con «4/5» y una línea de estado: «Junta las 5…», «¡Ya tienes la Pala Robux!» o «Tickets: N». A la derecha, las 5 piezas, cada una en una casilla de oro con su número en una gema y «xN» si la tienes. Las que faltan salen como una sombra oscura.
+  - **Al abrir:** se abre con un rebote, un brillo de sonido y destellos dorados alrededor.
+  - **Para cerrar:** se cierra con la gema roja (X) o tocando fuera.
+- **Ofertas:** la de los 20 s solo sale a quien **ya había terminado el tutorial** al entrar. Mientras alguien hace el tutorial (el principal o el de la máquina), no sale ninguna oferta. Tampoco con la ventana de Piezas abierta.
+
+**Dónde:**
+- `DiamondClient.HUD`: la ventana, en el ScreenGui `PartsWindow` con DisplayOrder 7. `HUD.setPartsPanel` y `HUD.partsOpen` siguen existiendo.
+- Imágenes hechas con ChatGPT: marco rbxassetid://87705578993626 (1024 × 536, la misma proporción que la ventana), casilla rbxassetid://136271451131185 y placa rbxassetid://134994928251700. Están en `tools/iconos/piezas/`.
+- `DiamondClient.Offers`: `inTutorial()`.
+- `UIKit`: `UI.text` acepta `StrokeColor`.
+
+**Probado:** Play en Studio:
+- con 4/5 piezas de cada, la ventana se ve entera y bien (captura) y se cierra con la X;
+- con el tutorial a medias no sale ninguna oferta en 35 s;
+- sin tutorial, la oferta sale en cuanto se cierra el Diario;
+- sin errores.
+
 ## 2026-12-01 · bbogatell (Claude) · Ofertas que bajan desde arriba y clic en todos los botones
 **Qué:**
 - **Ofertas emergentes:** baja desde arriba una tarjeta naranja con «🔥 ¡OFERTA!», la imagen, el nombre, una línea que explica qué hace y el precio en Robux.
