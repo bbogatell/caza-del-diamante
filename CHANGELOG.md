@@ -2,6 +2,22 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · bbogatell (Claude) · Miniatura principal e icono: T-Rex morado y contorno negro
+**Qué:** la miniatura principal («¡TÚ!» cavando, con el Robux Dorado) y el icono cuadrado cambian así:
+- el T-Rex de detrás es más sencillo: sin armadura, rayos ni aura, para que haya menos ruido visual;
+- el T-Rex es **morado**;
+- **todos los elementos llevan contorno negro**.
+
+Lo demás queda igual. Hechas con ChatGPT a partir de la versión anterior; las dos cuentas de antes ya no tenían imágenes y se hicieron con una tercera.
+
+**Dónde:** Creator Dashboard:
+- **Icono:** el nuevo.
+- **Página del juego:** la nueva va primera, seguida de «FÓSIL DIVINO» y «¡TE LO ROBAN!». Se borra la versión del T-Rex dorado.
+- **Página de inicio:** solo la nueva; se borra la anterior.
+
+Los ficheros `tools/iconos/ficha/icono_512.png` y `miniatura1_dino.png` se sustituyen por los nuevos.
+**Notas:** Roblox revisa cada imagen nueva antes de enseñarla.
+
 ## 2026-12-01 · seguo970 (Claude) · Tienda de estelas: el «VER» ahora es un escaparate (ya no se puede usar gratis)
 **Qué:** el botón «👁 VER» ya no te pone la estela 10 s, porque se podía usar gratis. Ahora abre un **escaparate que solo ves tú**:
 - en un escenario verde en el cielo, una copia de tu avatar corre de lado a lado con la estela puesta (cinta, partículas, rastros, alas, la moneda de la Robux Dorado, etc.);
