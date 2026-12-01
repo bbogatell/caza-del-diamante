@@ -5,7 +5,7 @@
 ## 2026-12-01 · seguo970 (Claude) · Ruleta Dorada: icono nuevo de la estela y el «x2» de tickets más visible
 **Qué:**
 - La casilla «Estela» de la ventana de la Ruleta Dorada tiene un icono propio: la zapatilla encima de un Robux dorado con su estela, en el mismo estilo que los iconos de las demás estelas. Antes salía el de la estela 18 de relleno. El icono es más grande que antes.
-- La casilla de «2 Tickets» es muy estrecha y casi no se veía. Ahora el ticket es grande y va tumbado a lo largo del radio, con una insignia azul redonda que dice «x2» debajo.
+- La casilla de «2 Tickets» es muy estrecha y casi no se veía. Ahora el ticket va tumbado a lo largo del radio, más cerca del centro, con una insignia azul redonda que dice «x2» debajo. La parte de fuera (la más ancha) de la casilla azul queda a la vista, para que se vea dónde cae el premio (ajustado en la v922).
 - Las ruletas 3D del mapa no cambian: su cara es una sola imagen.
 
 **Dónde:** `DiamondClient.Menus` (`goldWheelPieces` y la colocación de las casillas en `buildGoldWheel`). Imagen subida `rbxassetid://109995262177401`, hecha con ChatGPT; el original está en `tools/iconos/estelas/estela21_robux_dorado.png`. Guardado en la v921.
