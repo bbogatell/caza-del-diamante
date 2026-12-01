@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Pala Robux: más probabilidad de fósil que la pala 30
+**Qué:** cavando con la Pala Robux en la mano, cada palada que saca tierra tiene un **1 %** de dar un fósil. Es 2,5 veces el de la pala 30, que tiene un 0,4 %. Si tu nivel ya da más (las primeras palas, p. ej. la 1 con un 10 %), se usa el de tu nivel. Va sumado a que, con la estela, la Pala Robux cava mucho más rápido: el resultado son unos 5 intentos por segundo.
+**Dónde:** `ReplicatedStorage.Config` (`FOSSIL.robuxChance = 0.01`) y `DiamondServer.Fossils` (`Fossils.onDig`). Guardado en la v919.
+**Probado:** en Play, en la parcela 1, cavando 3 s con la Pala Robux: 481 de tierra y ningún error. No se ha medido la tasa real de fósiles (haría falta cavar mucho rato).
+
 ## 2026-12-01 · seguo970 (Claude) · Estela Robux Dorado: el bate te baja del Robux mientras pegas
 **Qué:** con la estela Robux Dorado, al pegar con el bate bajas al suelo al instante y pegas desde allí, como al cavar con las palas normales. Cuando acaba el golpe (~0,6 s) vuelves a estar encima del Robux, salvo que vuelvas a pegar. Los demás jugadores también lo ven.
 **Dónde:** `StarterPlayerScripts.TrailExtras`:
