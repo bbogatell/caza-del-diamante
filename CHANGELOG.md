@@ -2,6 +2,21 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · bbogatell (Claude) · Piezas en amarillo sobre gris con studs; el taladro ya no sube la probabilidad
+**Qué:**
+- **Ventana de Piezas:** las dos tarjetas (Pala Robux y Ticket dorado) son ahora amarillas. El fondo de la ventana es gris oscuro con studs, como el de la tienda; antes era blanco y azul claro.
+- **Taladro dorado:** ya **no** sube la probabilidad de fósil dorado. Antes contaba el doble de tiempo de cavar. Sigue cavando el doble de rápido y con hoyos ×1,4, pero la probabilidad va por tiempo cavando, así que cavar más rápido no da más fósiles.
+- **Taladro en la tienda:** ya no tiene botón % y sale de `RANDOM_PRODUCTS`, como los explosivos.
+
+**Dónde:**
+- `DiamondClient.Menus`: `buildParts` (colores y fondo con `studs`) y la tarjeta de la tienda (sin botón %).
+- `Config.GOLD.boosts.drill`: fuera `search`.
+- `Config.RANDOM_PRODUCTS`: fuera `GoldDrill`.
+- `GoldHunt.dig`: sin multiplicador.
+
+**Probado:** Play en Studio: captura de la ventana con las tarjetas amarillas y el fondo con studs. Sin errores.
+**Notas:** la descripción del producto en Roblox ya no hablaba de probabilidad, así que no hay que cambiarla.
+
 ## 2026-12-01 · bbogatell (Claude) · Ventana de Piezas con el estilo de la tienda y el Diario
 **Qué:** por petición del dueño se quita la ventana dorada «señorial» de esta mañana. La ventana de «Piezas» ahora se hace con lo mismo que la tienda y el Diario:
 - **Ventana:** la misma (`UI.storeWindow`): título grande «Piezas», subtítulo «-Junta las 5 de cada una-», el ticket dorado de icono en la esquina y la X roja.
