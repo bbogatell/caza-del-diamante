@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Parcela 1: quitados helechos metidos en la pared
+**Qué:** en la parcela 1 (la de hierba) había 4 helechos flotando a media altura dentro de la pared izquierda (oeste). Los he borrado.
+**Dónde:** `Workspace.Map.Lane.Plot01.Decor` (4 modelos `Fern` con X≈-105 e Y≈38-41). Guardado en la v909.
+**Probado:** comprobado con captura en Edit que la pared queda limpia. Los helechos del suelo no se han tocado.
+
 ## 2026-11-30 · seguo970 (Claude) · Robux Dorado: arreglo de la pala, cavar se baja del Robux, brazos más vivos
 **Qué:**
 - **Bug arreglado:** con la pala en la mano el personaje daba vueltas y se rompía la animación. La copia flotante de la pala conservaba sus `WeldConstraint`, así que la pala de verdad (y tú) quedabas soldado a la copia. Ahora la copia no lleva soldaduras ni piezas duplicadas, y la pala flota detrás como el bate.
