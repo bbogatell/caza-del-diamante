@@ -2,6 +2,34 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · bbogatell (Claude) · Ofertas que bajan desde arriba y clic en todos los botones
+**Qué:**
+- **Ofertas emergentes:** baja desde arriba una tarjeta naranja con «🔥 ¡OFERTA!», la imagen, el nombre, una línea que explica qué hace y el precio en Robux.
+  - **Comprar:** tocando la tarjeta o el precio sale la compra real de Roblox. La X la cierra.
+  - **Si no se toca:** se esconde sola a los 8 s. Una barra blanca enseña el tiempo que queda.
+  - **Cuándo sale:** la primera, a los **20 s de entrar** al juego; después, una cada 3–4 minutos.
+  - **Cuándo no sale:** con una ventana abierta, durante la intro, al abrir un fósil dorado o en la cinemática del ganador. Espera y lo intenta otra vez.
+  - **Con el tutorial en pantalla:** se pone justo debajo de su tarjeta y la sigue si se mueve.
+  - **Qué ofrece, según el jugador:**
+    - la siguiente velocidad (x2, x4…), si no está al máximo; es la que sale primero;
+    - un pack de velocidad;
+    - el pack de monedas más barato que le llegue para la siguiente pala;
+    - con la pala 30, el taladro dorado y las dinamitas;
+    - un giro de ruleta.
+
+    No repite la anterior. Donde Roblox no deja vender cosas al azar, no ofrece las que lo son. Enseña el precio real.
+- **Clic en todos los botones de la interfaz,** también los que se creen más adelante. Si un botón ya tenía su clic, solo suena una vez. Un botón con el atributo `NoClickSound` no suena.
+
+**Dónde:**
+- Nuevo `DiamondClient.Offers`, en el ScreenGui `Offers` con DisplayOrder 6. Ajustes al principio del módulo: `FIRST` 20, `GAP_MIN`/`GAP_MAX` 180/240 y `SHOW` 8. Para probar: `Offers.debugShow()`.
+- `DiamondClient.Main`: arranca las ofertas y engancha el clic a todos los `GuiButton` del PlayerGui.
+- `UIKit`: `UI.sound("click")` ignora un segundo clic en menos de 0,08 s.
+
+**Probado:** Play en Studio:
+- la oferta «¡x2 VELOCIDAD! 3 R$» sale unos 20 s después de entrar, debajo de la tarjeta del tutorial y sin taparla;
+- abrir y cerrar la tienda suena un clic cada vez, no dos;
+- sin errores.
+
 ## 2026-12-01 · bbogatell (Claude) · Miniatura principal e icono: T-Rex morado y contorno negro
 **Qué:** la miniatura principal («¡TÚ!» cavando, con el Robux Dorado) y el icono cuadrado cambian así:
 - el T-Rex de detrás es más sencillo: sin armadura, rayos ni aura, para que haya menos ruido visual;
