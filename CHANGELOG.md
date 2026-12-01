@@ -2,6 +2,22 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Pala Robux + estela: ritmo de fósiles propio, ~8 veces lo normal
+**Qué:** con la Pala Robux y la estela Robux Dorado a la vez, la probabilidad de fósil ya no depende de tu nivel de pala ni del tope de 4 palas. Tiene su propio ritmo fijo, igual para un novato que para un pro:
+- parcela 1: 1 fósil cada **1,5 s**;
+- parcela 2: cada **2 s**;
+- parcela 3: cada **2,5 s**;
+- de la 4 a la 15: cada **3 s**.
+
+Es unas 8 veces lo normal. Sigue cavando cada 0,2 s y con radio 17,4. La Pala Robux sin la estela se queda en ×2,5 la probabilidad de tu pala.
+**Dónde:**
+- `ReplicatedStorage.Config`: `FOSSIL.comboSeconds` y `FOSSIL.comboSecondsDefault`; `Config.fossilChance(level, plot, robux, combo)`.
+- `DiamondServer.Fossils` (`Fossils.onDig`, que usa `Config.robuxCombo`).
+
+Guardado en la v926.
+**Probado:** en Play, cavando 10 s en el mismo sitio de la parcela 1: salieron 3 fósiles, 515 de tierra y ningún error. Salen menos que la teoría porque las paladas que ya no sacan tierra no cuentan; moviéndose salen más.
+**Notas:** en el carril caben como mucho 12 fósiles sueltos (`FOSSIL.maxLoose`); si salen más rápido de lo que se recogen, los más viejos desaparecen.
+
 ## 2026-12-01 · seguo970 (Claude) · Fósiles: rampa al principio (parcelas 1-3 dan más)
 **Qué:** para enganchar a los jugadores nuevos, las primeras parcelas dan fósiles más rápido con su pala justa:
 - parcela 1: 1 cada **~10 s** (9 % por palada);
