@@ -2,6 +2,21 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Fósiles: rampa al principio (parcelas 1-3 dan más)
+**Qué:** para enganchar a los jugadores nuevos, las primeras parcelas dan fósiles más rápido con su pala justa:
+- parcela 1: 1 cada **~10 s** (9 % por palada);
+- parcela 2: 1 cada **~15 s**;
+- parcela 3: 1 cada **~20 s**;
+- de la 4 a la 15: cada **25 s**, como antes.
+
+Así no hay un bajón de golpe al pasar de parcela.
+**Dónde:** `ReplicatedStorage.Config`: `FOSSIL.plotSeconds = {[1] = 10, [2] = 15, [3] = 20}`, que usa `Config.fossilChance`. Guardado en la v925.
+**Probado:** tabla calculada con `Config.fossilChance` en Studio. No se ha probado en partida.
+**Notas:**
+- En la parcela 1, la pala 30 da 1 fósil cada ~3,4 s.
+- En la parcela 1, la Pala Robux con la estela da 1 fósil cada ~0,9 s.
+- Son fósiles de poco valor, pero si se farmea, se puede poner un tope solo para la parcela 1.
+
 ## 2026-12-01 · seguo970 (Claude) · Fósiles: 1 cada ~25 s (antes 20)
 **Qué:** con la pala que pide cada parcela, ahora sale 1 fósil cada **~25 s** cavando (antes cada ~20 s). Las bases de las parcelas se recalculan solas. Con la pala justa, la probabilidad por palada va del 3,6 % en la parcela 1 al 1,75 % en la 15. Ejemplos:
 - La pala siguiente da 1 cada ~22,7 s.
