@@ -2,10 +2,10 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
-## 2026-12-01 · seguo970 (Claude) · Pala Robux: la sierra para enseguida al soltar el clic
-**Qué:** con la Pala Robux y la estela Robux Dorado, al soltar el clic la sierra y la pose de cavar se quedaban unos 1,5 s. Ahora se quitan unos 0,3 s después de soltar. Los demás jugadores lo ven parar a los ~0,4 s de tu último golpe. Con las otras palas no cambia nada.
-**Dónde:** `StarterPlayerScripts.TrailExtras` (`isDigging(pl, char, fast)`, `myReleasedAt`). Guardado en la v916.
-**Probado:** en Play, en el campo dorado, activando la pala por código (`tool:Activate()` / `tool:Deactivate()`): la sierra se apagó 0,32 s después de soltar.
+## 2026-12-01 · seguo970 (Claude) · Pala Robux: la sierra para al momento al soltar el clic
+**Qué:** con la Pala Robux y la estela Robux Dorado, al soltar el clic la sierra y la pose de cavar se quedaban unos 1,5 s. Ahora se acaba **en el mismo instante** en que sueltas: la sierra para, la pala montada se deshace y vuelves de golpe encima del Robux. Los demás jugadores lo ven parar a los ~0,3 s de tu último golpe. Con las otras palas no cambia nada.
+**Dónde:** `StarterPlayerScripts.TrailExtras` (`isDigging(pl, char, fast)`, `st.levK` a 0 de golpe, `st.wasLev` para bajar la altura al instante). Guardado en la v917 (antes hubo un paso intermedio de 0,3 s, en la v916).
+**Probado:** en Play, en el campo dorado, activando la pala por código (`tool:Activate()` / `tool:Deactivate()`): la sierra se apagó 0,017 s después de soltar (un fotograma).
 **Notas:** en Studio, el «soltar» del ratón simulado por el MCP no llega al juego (la pala sigue cavando). Para probar, usa `tool:Deactivate()`.
 
 ## 2026-12-01 · seguo970 (Claude) · Pala Robux + estela Robux Dorado: cava mucho más rápido y más grande; sierra más rápida
