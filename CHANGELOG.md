@@ -1,7 +1,9 @@
-﻿# Registro de cambios
+﻿
+# Registro de cambios
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+<<<<<<< HEAD
 ## 2026-12-01 · bbogatell (Claude) · Productos de Robux creados, 7 jugadores por servidor y nombre nuevo
 **Qué:**
 - **72 productos de desarrollador y el pase «x2 Monedas»** creados en el Creator Dashboard. Cada uno lleva:
@@ -33,6 +35,15 @@
 - Las cintas usan todas el mismo icono de «mejorar cinta», hasta que haya una imagen para cada una.
 - Los «Abrir fósil ya» usan la imagen del fósil Raro.
 - Falta poner la descripción del juego: hay una propuesta pendiente de aprobar.
+=======
+## 2026-12-01 · seguo970 (Claude) · Pala Robux + estela Robux Dorado: cava mucho más rápido y más grande; sierra más rápida
+**Qué:**
+- Con la Pala Robux en la mano y la estela Robux Dorado puesta, cavas como una pala «por encima de la 30». El hoyo tiene radio 17,4 (la pala 30 tiene 8,85) y hay una palada cada 0,196 s (la pala 30, cada 0,42 s). Sale por regla de 3: de la pala 1 a la 30 el radio se multiplica por 1,97 y la espera se divide entre 2,14, y aquí se aplica ese mismo salto otra vez sobre la 30. Sin la estela, la Pala Robux sigue cavando como la pala de tu nivel.
+- El Robux-sierra gira más rápido (55 en vez de 32 rad/s) y lleva un disco dorado transparente de desenfoque, para que se note la velocidad (si solo gira más deprisa, el hexágono parece quieto o que va hacia atrás).
+**Dónde:** `ReplicatedStorage.Config` (`ROBUX_COMBO`, `Config.robuxCombo(char)`), `DiamondServer.Main` (Swing), `DiamondClient.Main` (doSwing) y `StarterPlayerScripts.TrailExtras` (`st.blur`, velocidad del giro). Guardado en la v914.
+**Probado:** en Play, en la parcela 1, manteniendo el clic 2 s: palada cada 0,2 s, un hoyo enorme y 185 de tierra. Sin errores en la consola. No se ha probado si un hoyo tan grande da problemas de rendimiento con varios jugadores.
+**Notas:** los números están en `Config.ROBUX_COMBO`, por si hay que bajarlos.
+>>>>>>> 94d4ee6 (Pala Robux + estela: cava mas rapido y mas grande; sierra mas rapida)
 
 ## 2026-12-01 · seguo970 (Claude) · Pala Robux: de pie sobre la pala al cavar, brazos cruzados, sin chocar con el Robux
 **Qué:**
