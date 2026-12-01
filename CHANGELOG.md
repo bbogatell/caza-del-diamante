@@ -2,6 +2,15 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Fósiles: 1 cada ~25 s (antes 20)
+**Qué:** con la pala que pide cada parcela, ahora sale 1 fósil cada **~25 s** cavando (antes cada ~20 s). Las bases de las parcelas se recalculan solas. Con la pala justa, la probabilidad por palada va del 3,6 % en la parcela 1 al 1,75 % en la 15. Ejemplos:
+- La pala siguiente da 1 cada ~22,7 s.
+- La pala 30 en la parcela 1 (con el tope de 4 palas) da 1 cada ~8,6 s.
+- La Pala Robux con la estela da 1 cada 2-4 s.
+
+**Dónde:** `ReplicatedStorage.Config` (`FOSSIL.secondsPerFossil = 25`). Guardado en la v924.
+**Probado:** tabla calculada con `Config.fossilChance` en Studio. No se ha probado en partida.
+
 ## 2026-12-01 · seguo970 (Claude) · Probabilidad de fósil: parcela × pala, el mismo ritmo en todo el juego
 **Qué:** antes la probabilidad de fósil solo dependía de la pala y bajaba con cada pala: de un 10 % con la pala 1 a un 0,4 % con la 30. Mejorar de pala hacía encontrar unas 12 veces menos fósiles por segundo. Ahora la probabilidad por palada es **base de la parcela × multiplicador de la pala**:
 - **La base de la parcela baja** de la 1 a la 15: 4,5 %, 3,7 %, 3,1 %… hasta 0,25 %.
