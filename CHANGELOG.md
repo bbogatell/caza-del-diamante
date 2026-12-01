@@ -2,6 +2,21 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Tienda de estelas: botón «👁 VER» para probar una estela antes de comprarla
+**Qué:** cada carta de la tienda de estelas tiene un botón azul **«👁 VER»**. Al pulsarlo:
+- se cierra la tienda;
+- te pone esa estela **10 segundos**, aunque no la tengas; también funciona con la Robux Dorado y con las de Robux;
+- sale un aviso «¡Corre para ver la estela!» y un letrero con el nombre y la cuenta atrás.
+
+Al acabar vuelve tu estela. Las estelas son solo decorativas, así que no se regala nada. Pulsar «VER» en otra estela cambia a esa.
+**Dónde:**
+- `DiamondServer.Training` (`Training.previewTrail`, `preview`, `PREVIEW_SECS = 10`; `trailFx` usa la vista previa si hay una).
+- `DiamondServer.Main` (`handlers.PreviewTrail`).
+- `DiamondClient.Menus` (`previewTrail` y el botón `Preview` de cada carta).
+
+Guardado en la v939.
+**Probado:** en Play, pulsando el botón en Huellas Brillantes y en Polvo: se pone la estela, sale la cuenta atrás y a los 10 s se quita. No se ha probado en el móvil.
+
 ## 2026-12-01 · seguo970 (Claude) · Huellas Brillantes: dorada, como su icono
 **Qué:** la estela «Huellas Brillantes» era azul y su icono de la tienda es dorado. Ahora la cinta, las huellas, los destellos y la luz son dorados.
 **Dónde:** `ReplicatedStorage.Config` (estela 2: `colors` y `steps.color`). Guardado en la v938.
