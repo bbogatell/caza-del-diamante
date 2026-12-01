@@ -2,6 +2,38 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · bbogatell (Claude) · Precios reales de Roblox, ficha del juego completa, cuestionario y traducción
+**Qué:**
+- **Precios:** el que se cobra es el del Creator Dashboard. Ahora el servidor lee al arrancar el precio real de los 72 productos y del pase (`MarketplaceService:GetProductInfo`). Lo publica en el atributo `RobuxPrices` de `ReplicatedStorage` (JSON) y la tienda de todos lo usa. Los precios de `Config.PRODUCTS` quedan solo de respaldo, mientras no llegan los reales. **Para cambiar un precio basta con el Dashboard.**
+- **Descripción del juego** puesta (la propuesta del 01/12).
+- **Género:** Simulación → Simulador incremental. Solo se puede cambiar cada 3 meses.
+- **Icono nuevo**, hecho con ChatGPT: el Robux Dorado brillando sobre monedas, un personaje con pala y un fósil dorado.
+- **Miniaturas:**
+  - 2 nuevas en la página del juego: el terreno dorado con dinamita y taladro, y otra llevando un fósil a la base con bichos.
+  - La primera también en la página de inicio.
+  - La vieja del diamante sigue en la lista: borrarla es para siempre y no se ha hecho.
+- **Cuestionario de madurez** enviado. Roblox lo clasifica **Leve**, con «violencia repetida/leve» y «objetos aleatorios de pago (API de política seguida)».
+- **Resultados de la IARC (pendientes de que se asignen):**
+
+  | Zona | Clasificación |
+  |---|---|
+  | Europa (PEGI) | 7 |
+  | América (ESRB) | 10+ |
+  | Alemania (USK) | 12 |
+  | Brasil | 18 con objetos aleatorios de pago / 14 sin ellos |
+  | Resto del mundo | 7+ |
+
+  - **Respuestas:** violencia fantástica, poco realista, sin sangre y vista de lejos (el bate y las explosiones); compras digitales con elementos aleatorios; chat de Roblox con bloquear, denunciar, moderación y solo amigos. Todo lo demás, No.
+- **Traducción:** el español ya era el idioma de origen y la traducción automática estaba activa en todos los idiomas, junto con la captura automática de texto y el uso del texto traducido en el juego. El texto se captura cuando la gente juega en servidores reales; con eso el juego se traduce solo.
+
+**Dónde:**
+- `Config.applyRobuxPrices` y el atributo `RobuxPrices` en `Config`.
+- `DiamondServer.Main`: tarea que lee los precios, antes de `ProcessReceipt`.
+- Creator Dashboard: Detalles del juego, Clasificación de contenido, Localización y el lugar (icono, miniaturas).
+- Imágenes en `tools/iconos/ficha/`.
+
+**Probado:** Play en Studio: se leen los 73 precios (en unos 33 s) y el cliente los aplica (por ejemplo, Spin1 49). Sin errores.
+
 ## 2026-12-01 · seguo970 (Claude) · Pala Robux: la sierra para al momento al soltar el clic
 **Qué:** con la Pala Robux y la estela Robux Dorado, al soltar el clic la sierra y la pose de cavar se quedaban unos 1,5 s. Ahora se acaba **en el mismo instante** en que sueltas: la sierra para, la pala montada se deshace y vuelves de golpe encima del Robux. Los demás jugadores lo ven parar a los ~0,3 s de tu último golpe. Con las otras palas no cambia nada.
 **Dónde:** `StarterPlayerScripts.TrailExtras` (`isDigging(pl, char, fast)`, `st.levK` a 0 de golpe, `st.wasLev` para bajar la altura al instante). Guardado en la v917 (antes hubo un paso intermedio de 0,3 s, en la v916).
