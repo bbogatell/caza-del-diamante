@@ -2,6 +2,12 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Pala Robux: la sierra para enseguida al soltar el clic
+**Qué:** con la Pala Robux y la estela Robux Dorado, al soltar el clic la sierra y la pose de cavar se quedaban unos 1,5 s. Ahora se quitan unos 0,3 s después de soltar. Los demás jugadores lo ven parar a los ~0,4 s de tu último golpe. Con las otras palas no cambia nada.
+**Dónde:** `StarterPlayerScripts.TrailExtras` (`isDigging(pl, char, fast)`, `myReleasedAt`). Guardado en la v916.
+**Probado:** en Play, en el campo dorado, activando la pala por código (`tool:Activate()` / `tool:Deactivate()`): la sierra se apagó 0,32 s después de soltar.
+**Notas:** en Studio, el «soltar» del ratón simulado por el MCP no llega al juego (la pala sigue cavando). Para probar, usa `tool:Deactivate()`.
+
 ## 2026-12-01 · seguo970 (Claude) · Pala Robux + estela Robux Dorado: cava mucho más rápido y más grande; sierra más rápida
 **Qué:**
 - Con la Pala Robux en la mano y la estela Robux Dorado puesta, cavas como una pala «por encima de la 30». El hoyo tiene radio 17,4 (la pala 30 tiene 8,85) y hay una palada cada 0,196 s (la pala 30, cada 0,42 s). Sale por regla de 3: de la pala 1 a la 30 el radio se multiplica por 1,97 y la espera se divide entre 2,14, y aquí se aplica ese mismo salto otra vez sobre la 30. Sin la estela, la Pala Robux sigue cavando como la pala de tu nivel.

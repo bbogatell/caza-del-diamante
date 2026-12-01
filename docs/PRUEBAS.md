@@ -45,6 +45,7 @@
 ## Trucos (para Claude con el MCP de Roblox Studio)
 - El `studio_id` cambia en cada sesión: primero `list_roblox_studios`.
 - No se puede editar en modo Edit mientras está en Play: para el Play primero.
+- `user_mouse_input` con `mouseButtonUp` no dispara `Tool.Deactivated`, y la pala sigue cavando sola. Para probar mantener y soltar el clic, usa `tool:Activate()` y `tool:Deactivate()` en el cliente. Para cavar de verdad, un `mouseButtonDown` apuntando al suelo sí funciona.
 - `execute_luau` restablece la cámara: para fijar una cámara de prueba usa `BindToRenderStep`.
 - **Cámara fija tras las pruebas (30/11):** si mientras dura un `execute_luau` del cliente el juego cambia la cámara (por ejemplo, al acabar la cinemática de entrada, que la pone en `Custom`), el MCP la devuelve a `Scriptable`, y el jugador ya no puede moverla. Para que no pase, no esperes dentro de un `execute_luau` mientras dura la intro. Para arreglarlo, deja la cámara en `Custom` con `task.delay(1, ...)`, para que se aplique después de que acabe el `execute_luau`. **`screen_capture` con `camera_position` en Play también deja la cámara en `Scriptable`**: después, vuelve a ponerla en `Custom` (con `task.delay`). Además, Shift+P en Studio enciende y apaga la cámara libre (`Freecam`), que también deja la cámara quieta.
 - Llevando un fósil encima, la E no abre los avisos (`ProximityPrompt`): en Studio sube de pala (`DebugLevelKey`). Suelta antes el fósil con G.
