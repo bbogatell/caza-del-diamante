@@ -2,6 +2,14 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Robux Dorado + Pala Robux: pala que se monta y desmonta, y cavar levitando
+**Qué:**
+- Con la estela Robux Dorado y la Pala Robux en la mano, la pala ya no flota detrás. Sus piezas (mango, Robux pequeño, Robux grande y los 3 mini Robux) vuelan a tu alrededor dando vueltas. Cada pocos segundos se juntan, se forma la pala (con un destello) y orbita a tu alrededor; luego se separa y las piezas vuelven a volar sueltas. Así en bucle (unos 6,5 s por vuelta).
+- Si cavas con ella, saltas del Robux al instante y levitas recto, con las piernas juntas y los brazos cruzados. El Robux no desaparece: se inclina delante de ti hacia el suelo y gira muy rápido como una sierra, soltando chispas doradas y tierra. Mientras tanto, las piezas de la pala giran mucho más rápido. Al dejar de cavar vuelves a surfear.
+- Con cualquier otra pala sigue igual que antes: te bajas del Robux para cavar.
+**Dónde:** `StarterPlayerScripts.TrailExtras` (`SHOVEL_GROUPS`, `SCATTER`, `setupAssemble`, `stepAssemble`, `levPose`, `st.lev`, chispas `st.sparks`). Guardado en la v910.
+**Probado:** en Play, con un jugador: el montaje y desmontaje, la levitación, la sierra y la vuelta al surf. Sin errores en la consola. No se ha probado con 2 jugadores ni en el móvil.
+
 ## 2026-12-01 · seguo970 (Claude) · Parcela 1: quitados helechos metidos en la pared
 **Qué:** en la parcela 1 (la de hierba) había 4 helechos flotando a media altura dentro de la pared izquierda (oeste). Los he borrado.
 **Dónde:** `Workspace.Map.Lane.Plot01.Decor` (4 modelos `Fern` con X≈-105 e Y≈38-41). Guardado en la v909.
