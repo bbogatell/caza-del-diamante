@@ -2,6 +2,22 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · bbogatell (Claude) · Ventana de Piezas con el estilo de la tienda y el Diario
+**Qué:** por petición del dueño se quita la ventana dorada «señorial» de esta mañana. La ventana de «Piezas» ahora se hace con lo mismo que la tienda y el Diario:
+- **Ventana:** la misma (`UI.storeWindow`): título grande «Piezas», subtítulo «-Junta las 5 de cada una-», el ticket dorado de icono en la esquina y la X roja.
+- **Dos tarjetas a rayas, como los días del Diario:** la de la Pala Robux en naranja/dorado y la del Ticket dorado en morado. Cada una lleva su título con «N/5» y su estado: «¡Ya tienes la pala!», «¡Completa!» o «Tickets: N».
+- **Las 5 piezas:** en tarjetitas blancas, con el número en un círculo del color de la tarjeta y «xN» en verde. Las que faltan salen como una sombra gris.
+- **Un poco más épico:** al abrirla, las piezas que tienes dan un saltito una detrás de otra, y salen destellos dorados por la ventana mientras está abierta.
+- **Funciona como las demás ventanas:** se cierra con la X o tocando fuera, oscurece el fondo y cuenta como ventana abierta, así que no salen ofertas encima.
+
+**Dónde:**
+- `DiamondClient.Menus`: `buildParts`, `Menus.refreshParts` y la ventana `windows.Parts`.
+- `DiamondClient.Main`: el botón `HUD.partsBtn` abre `Menus.open("Parts")`.
+- `DiamondClient.HUD`: fuera la ventana dorada (`PartsWindow`).
+- Las imágenes doradas de `tools/iconos/piezas/` ya no se usan.
+
+**Probado:** Play en Studio con 4/5 piezas de cada: la ventana se ve entera, con las piezas dentro de sus tarjetas, y sin errores (captura).
+
 ## 2026-12-01 · bbogatell (Claude) · Ventana de Piezas dorada en el centro y ofertas solo para quien acabó el tutorial
 **Qué:**
 - **Ventana de «Piezas»:** el botón «🧩 Piezas» ya no abre un panelito al lado, sino una ventana **en el centro, como la tienda**, dorada y señorial, con el fondo oscurecido.
