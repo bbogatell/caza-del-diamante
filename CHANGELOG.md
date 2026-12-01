@@ -2,6 +2,19 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Ruleta Dorada: el disco de dentro también redondo
+**Qué:** tras el arreglo anterior, el contorno era redondo pero el disco de colores seguía algo torcido. No era una elipse: su borde iba de 392 a 417 px de radio. Ahora va de 404 a 408 px, un círculo a la vista. La corrección se hizo grado a grado y solo en la dirección del radio, así que las casillas siguen en los mismos ángulos.
+**Dónde:**
+- `ReplicatedStorage.Config` (`GOLD_WHEEL.face`).
+- `Workspace.Map.GoldWheels.*`: `Face` y `FaceBack`.
+- Imágenes `rbxassetid://102964113578106` (cara) y `rbxassetid://115256125712058` (espejo).
+- Scripts nuevos en `tools/modelos/RuletaDorada/`:
+  - `perfil_borde.ps1`: mide el radio del borde en cada grado;
+  - `redondear_borde.ps1`: hace la corrección.
+
+Guardado en la v928.
+**Probado:** medición antes y después con el script, y captura de la ruleta 3D en Edit.
+
 ## 2026-12-01 · seguo970 (Claude) · Ruleta Dorada: la cara ahora es redonda
 **Qué:** la imagen de la cara de la Ruleta Dorada estaba deformada: el disco de colores era un 6 % más ancho que alto y el aro un 2 %. Ahora es un círculo perfecto, en las dos ruletas 3D (las dos caras) y en la ventana. Las casillas siguen en los mismos ángulos (la del x2 de tickets, la Estela, etc.) y el centro no se ha tocado.
 **Dónde:**
