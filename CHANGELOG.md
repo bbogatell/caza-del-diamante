@@ -1,6 +1,14 @@
-# Registro de cambios
+﻿# Registro de cambios
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
+
+## 2026-12-01 · seguo970 (Claude) · Pala Robux: de pie sobre la pala al cavar, brazos cruzados, sin chocar con el Robux
+**Qué:**
+- Al cavar con la Pala Robux ya no levitas solo: las piezas se juntan bajo tus pies y vas de pie encima de la pala montada, que flota (pomo delante, hoja detrás). El Robux sigue girando delante como una sierra, ahora un poco más lejos.
+- Los brazos ahora se cruzan de verdad sobre el pecho (antes parecía que rezaba).
+- La pala montada ya no se mete dentro del Robux grande. Orbita más lejos y más alta, con la hoja inclinada hacia fuera. Además, las piezas van a su sitio siguiendo el círculo, no en línea recta por el centro.
+**Dónde:** `StarterPlayerScripts.TrailExtras` (`stepAssemble`: `st.levK` y la interpolación polar; `levPose`; `SCATTER.big`). Guardado en la v912.
+**Probado:** en Play: la pose de brazos cruzados, de pie sobre la pala montada y la sierra delante. Medí la distancia: ninguna pieza entra en el Robux durante unos 14 s de bucle. No se ha probado con 2 jugadores ni en el móvil.
 
 ## 2026-12-01 · seguo970 (Claude) · Robux Dorado + Pala Robux: pala que se monta y desmonta, y cavar levitando
 **Qué:**
