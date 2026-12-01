@@ -2,6 +2,23 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Estelas baratas (1-6) pulidas
+**Qué:** las estelas más baratas usan ya los sprites nuevos y tienen más efectos. Siguen por debajo de las caras.
+1. **Polvo:** nubes de polvo de dibujos y más piedrecitas.
+2. **Huellas Brillantes:** un destello y una lucecita en cada huella.
+3. **Burbujas:** pompas de dibujos que suben, además de las de cristal.
+4. **Corazones:** sale un corazón de cada pisada.
+5. **Jardín:** brotan flores de colores y hojas, además de la hierba.
+6. **Melodía:** notas de colores que saltan del suelo (rastro nuevo `notes`), con alguna onda.
+
+**Dónde:**
+- `StarterPlayerScripts.TrailExtras`: `PATH.dust`, `PATH.bubbles`, `PATH.grass`, `PATH.notes`, `STEP.glow`, `STEP.heart`.
+- `ReplicatedStorage.Config` (estelas 1-6).
+
+Guardado en la v937.
+**Probado:** en Play, una por una, sin errores.
+**Notas:** el sprite de humo (`rbxassetid://104266780298521`) aún lo estaba procesando Roblox durante la prueba, así que el polvo de la estela 1 se veía flojo. Cuando termine de procesarse se verá bien.
+
 ## 2026-12-01 · seguo970 (Claude) · Estelas: sprites y cintas pintadas propias (ChatGPT)
 **Qué:** las estelas tenían partículas genéricas de Roblox y una cinta de color plano. Ahora:
 - **16 sprites propios de partículas**, hechos con ChatGPT: llama, brasa, copo, cristal de hielo, pétalo, hoja, nota, corazón, estrella, destello, calavera, fantasma, burbuja, rayo, pluma y humo. Los usan todas las estelas que tienen esas partículas.
