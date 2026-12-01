@@ -2,6 +2,15 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Ruleta Dorada: icono nuevo de la estela y el «x2» de tickets más visible
+**Qué:**
+- La casilla «Estela» de la ventana de la Ruleta Dorada tiene un icono propio: la zapatilla encima de un Robux dorado con su estela, en el mismo estilo que los iconos de las demás estelas. Antes salía el de la estela 18 de relleno. El icono es más grande que antes.
+- La casilla de «2 Tickets» es muy estrecha y casi no se veía. Ahora el ticket es grande y va tumbado a lo largo del radio, con una insignia azul redonda que dice «x2» debajo.
+- Las ruletas 3D del mapa no cambian: su cara es una sola imagen.
+
+**Dónde:** `DiamondClient.Menus` (`goldWheelPieces` y la colocación de las casillas en `buildGoldWheel`). Imagen subida `rbxassetid://109995262177401`, hecha con ChatGPT; el original está en `tools/iconos/estelas/estela21_robux_dorado.png`. Guardado en la v921.
+**Probado:** en Play, abriendo la ventana y girando la cara a mano para ver las casillas. No se ha probado en el móvil.
+
 ## 2026-12-01 · bbogatell (Claude) · Miniaturas e icono nuevos, más explicativos
 **Qué:** se rehacen las miniaturas y el icono al estilo de las miniaturas de Roblox que más funcionan: fondo simple, el personaje típico (pelo naranja), flecha roja, «¡TÚ!», «!!» rojos y texto grande con contorno. Hechas con ChatGPT, con miniaturas de otros juegos como referencia de estilo, sin copiar sus personajes.
 - **Icono (cuadrado):** el personaje cavando en las monedas, el Robux Dorado saliendo del suelo y un T-Rex gigante dorado con rayos detrás. Sin texto.
