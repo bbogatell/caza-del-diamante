@@ -1,0 +1,27 @@
+﻿Sprites de particulas (ChatGPT, hoja1.png recortada con recortar_hoja.ps1), 01/12/2026:
+llama = rbxassetid://95482317109059
+brasa = rbxassetid://77993235685020
+copo = rbxassetid://83974852311691
+hielo = rbxassetid://107620389768838
+petalo = rbxassetid://131521165378652
+hoja = rbxassetid://110703523306324
+nota = rbxassetid://129396648279258
+corazon = rbxassetid://136326696708562
+estrella = rbxassetid://74455975342527
+destello = rbxassetid://134520073429101
+calavera = rbxassetid://84266711430496
+fantasma = rbxassetid://79837769273730
+burbuja = rbxassetid://101223647607650
+rayo = rbxassetid://118494199028811
+pluma = rbxassetid://77898300034389
+humo = rbxassetid://104266780298521
+
+Texturas de cinta (ChatGPT, hoja_cintas.png cortada en 8 franjas), 01/12/2026:
+cinta_fuego = rbxassetid://116576795155397
+cinta_hielo = rbxassetid://135082432402797
+cinta_arcoiris = rbxassetid://127948369403321
+cinta_rayos = rbxassetid://128957390690172
+cinta_galaxia = rbxassetid://123593442285450
+cinta_sakura = rbxassetid://122907732846720
+cinta_fantasma = rbxassetid://100767824462657
+cinta_divina = rbxassetid://115458326294290

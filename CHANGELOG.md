@@ -2,6 +2,32 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Estelas: sprites y cintas pintadas propias (ChatGPT)
+**Qué:** las estelas tenían partículas genéricas de Roblox y una cinta de color plano. Ahora:
+- **16 sprites propios de partículas**, hechos con ChatGPT: llama, brasa, copo, cristal de hielo, pétalo, hoja, nota, corazón, estrella, destello, calavera, fantasma, burbuja, rayo, pluma y humo. Los usan todas las estelas que tienen esas partículas.
+- **8 cintas pintadas**: fuego, hielo, arcoíris, electricidad, galaxia, sakura, fantasma y luz divina. Las llevan las estelas de la 4 a la 20, con tintes (p. ej., Inframundo usa la de fuego en rojo y Tóxica la de fantasma en verde). La cinta es opaca y sin brillo añadido, para que se vea de día. Las estelas 1, 2, 3 y 5 siguen sin cinta pintada, para que haya progresión. Las cintas son más anchas cuanto más cara es la estela (de 1,5 a 4,2).
+- **Rastros con sprites que brotan del suelo:**
+  - Fuego, Dragón e Inframundo: llamas de verdad.
+  - Ventisca: cristales de hielo.
+  - Sakura: flores.
+  - Estrellas Fugaces y Galaxia: estrellas.
+  - Arcoíris y Supernova: estrellas de colores.
+  - Divina: destellos dorados.
+  - Fantasmal: fantasmas que salen del ectoplasma, más grandes.
+  - Tormenta: rayos más gruesos, con núcleo blanco y chispas al caer.
+- El juego **precarga** todos los sprites y cintas al entrar, para que nadie vea una cinta blanca la primera vez.
+- La 21, Robux Dorado, no se ha tocado.
+
+**Dónde:**
+- `DiamondServer.Training`: `SPRITE`, `OWN_COLOURS`, preset `ice`, `def.tex` y `def.tint` en la cinta.
+- `ReplicatedStorage.Config` (`tex`, `tint`, `w`, `life` de las estelas 4-20).
+- `StarterPlayerScripts.TrailExtras`: `SPRITES`, `standSprites`, la precarga y el rayo.
+- Imágenes en `tools/modelos/Estelas/`: `hoja1.png`, `hoja_cintas.png`, `sprites/`, `cintas/` e `IDS.txt` (con los asset ids). Script `recortar_hoja.ps1`.
+
+Guardado en la v936.
+**Copia para volver atrás:** la de antes de toda la mejora sigue en `ServerStorage.CopiasSeguridad.AntesDeEstelasMejoradas_2026-12-01`.
+**Probado:** en Play, una por una (Fuego, Ventisca, Tormenta, Galaxia, Arcoíris, Corazones, Fantasmal) y el desfile de las 21, sin errores. No se ha probado el rendimiento con varios jugadores ni en el móvil.
+
 ## 2026-12-01 · seguo970 (Claude) · Estelas 1-20 mejoradas, más espectaculares cuanto más caras
 **Qué:** las 20 estelas de la tienda tienen ahora más partículas y efectos, y van subiendo poco a poco de espectacularidad. La 21, Robux Dorado, no se ha tocado. Lo nuevo:
 - **Rastros en el suelo que duran un rato:**
