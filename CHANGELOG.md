@@ -2,6 +2,38 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · bbogatell (Claude) · Productos de Robux creados, 7 jugadores por servidor y nombre nuevo
+**Qué:**
+- **72 productos de desarrollador y el pase «x2 Monedas»** creados en el Creator Dashboard. Cada uno lleva:
+  - su **icono**, que es la imagen de la tienda del juego;
+  - el **precio** de `Config.PRODUCTS`;
+  - una **descripción en español**. Los aleatorios dicen que las probabilidades se ven en el juego.
+- Las estelas se llaman «Estela X» en Roblox. «Agujero Negro» salió tapado («#####») por el filtro de texto de Roblox, así que el producto se llama **«Estela Agujero Cósmico»**; dentro del juego sigue igual.
+- Los ids están en `Config.ROBUX_IDS`, al final de `Config`, que los copia en `PRODUCTS` y `PASSES`. Ya no queda ninguno a 0.
+- **Servidor de 7 jugadores** (antes 50).
+- **Nombre del juego:** «🪙ENCUENTRA EL ROBUX DORADO🪙» (antes «💎ENCUENTRA EL DIAMANTE💎»).
+
+**Dónde:**
+- Creator Dashboard: Monetización → Productos del desarrollador y Pases.
+- Ajustes del place: nombre y `serverSize`.
+- `ReplicatedStorage.Config`: `ROBUX_IDS`.
+- Iconos en `tools/iconos/robux/<assetId>.png`.
+
+**Cómo se hizo:**
+- **Productos y pase:** con la API de Roblox, desde la pestaña del Creator Dashboard abierta con la sesión del dueño.
+- **Nombre y servidor:** con Open Cloud desde Studio.
+
+**Probado:**
+- La lista de la API devuelve los 72 productos, cada uno con su icono.
+- En Play, `BuyRobux Spin1` abre la ventana de compra real de Roblox (no se compró nada).
+- El pase sale «Ya lo tienes», porque el creador lo tiene siempre.
+
+**Notas:**
+- Un precio se cambia en los dos sitios: Dashboard y `Config`. Se cobra el del Dashboard.
+- Las cintas usan todas el mismo icono de «mejorar cinta», hasta que haya una imagen para cada una.
+- Los «Abrir fósil ya» usan la imagen del fósil Raro.
+- Falta poner la descripción del juego: hay una propuesta pendiente de aprobar.
+
 ## 2026-12-01 · seguo970 (Claude) · Pala Robux: de pie sobre la pala al cavar, brazos cruzados, sin chocar con el Robux
 **Qué:**
 - Al cavar con la Pala Robux ya no levitas solo: las piezas se juntan bajo tus pies y vas de pie encima de la pala montada, que flota (pomo delante, hoja detrás). El Robux sigue girando delante como una sierra, ahora un poco más lejos.

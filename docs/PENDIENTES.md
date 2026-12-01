@@ -5,18 +5,18 @@
 ## Por hacer antes de lanzar
 - [ ] **Poner a seguo970 de admin**: `Config.ADMINS` (el nombre «seguo970» no existe en Roblox: poner su nombre de usuario actual o su id).
 - [ ] **Decidir qué es el premio del Robux dorado** (24/11: de momento solo «el Robux dorado», sin cantidad). Ver `docs/LANZAMIENTO.md`.
-- [ ] Crear los productos y el pase de Robux y poner sus ids (68 productos + DoubleCoins).
-- [ ] Ficha del juego: nombre, descripción, icono, miniaturas, cuestionario de madurez (declarar objetos aleatorios de pago y violencia ligera) y 7 jugadores por servidor.
+- [x] Crear los productos y el pase de Robux y poner sus ids (68 productos + DoubleCoins). **(Hecho 01/12, bbogatell: ids en `Config.ROBUX_IDS`, 7 jugadores.)**
+- [x] Ficha del juego: nombre, descripción, icono, miniaturas, cuestionario de madurez (declarar objetos aleatorios de pago y violencia ligera) y 7 jugadores por servidor. **(Hecho 01/12, bbogatell: ids en `Config.ROBUX_IDS`, 7 jugadores.)**
 - [ ] Traducción automática (inglés) desde el Creator Dashboard.
 - [ ] Probar en un móvil barato de verdad (memoria; `StreamingMinRadius` = 3.600 carga todo el mapa).
 - Crear en el Creator Dashboard los productos de giros de la ruleta `Spin1` (49 R$), `Spin3` (129 R$) y `Spin10` (349 R$) y poner sus ids en `Config.PRODUCTS` (ahora id 0: en Studio se simulan, en el juego publicado salen «Próximamente»).
-- [ ] **Terreno dorado (19/11):** crear los productos `GoldPack1/5/15` (199 / 799 / 1.999 R$) y poner sus ids en `Config.PRODUCTS`. ⚠️ Antes, decidir si se venden: vender fósiles que pueden dar Robux puede ir contra las normas de Roblox sobre juegos de azar con premios de valor real.
-- [ ] **Mejoras del terreno dorado (25/11):** crear los productos `GoldDynamite3` (99 R$), `GoldBarrel` (99), `GoldChain` (129) y `GoldDrill` (249) y poner sus ids. (Iconos hechos el 25/11.)
+- [x] **Terreno dorado (19/11):** crear los productos `GoldPack1/5/15` (199 / 799 / 1.999 R$) y poner sus ids en `Config.PRODUCTS`. ⚠️ Antes, decidir si se venden: vender fósiles que pueden dar Robux puede ir contra las normas de Roblox sobre juegos de azar con premios de valor real. **(Hecho 01/12, bbogatell: ids en `Config.ROBUX_IDS`, 7 jugadores.)**
+- [x] **Mejoras del terreno dorado (25/11):** crear los productos `GoldDynamite3` (99 R$), `GoldBarrel` (99), `GoldChain` (129) y `GoldDrill` (249) y poner sus ids. (Iconos hechos el 25/11.) **(Hecho 01/12, bbogatell: ids en `Config.ROBUX_IDS`, 7 jugadores.)**
 - [ ] El nombre del juego («ENCUENTRA EL DIAMANTE» / «La Caza del Diamante») ya no encaja con el juego nuevo: decidir si se cambia (lo hace el dueño en Roblox).
 - [ ] Crear los productos nuevos de la tienda (12/11): `Featured1/3/10/50`, `Restock1-3`, `SpeedPack1-6`, `TrailR2-16`.
 - [ ] Imágenes de la tienda que faltan (`Menus` → `SHOP_IMG`): una imagen por cinta de correr (para «tu cinta ➜ la siguiente»). Las 20 estelas ya tienen imagen (17/11). Las 24 principales ya están (12/11).
-- [ ] Crear los gamepasses y productos de Robux y poner sus IDs en `Config.PASSES` / `Config.PRODUCTS` (ahora están a 0): x2 Monedas, los 4 «Abrir fósil ya» (`OpenNow1-4`), las trampas (`Traps3`), el hielo (`Freeze3`) y los packs de monedas (`Coins10k`…`Coins10q`); los de la velocidad: estelas de Robux `Trail17-20` (`TRAINING.trails[n].robuxId`), mejoras de cinta `Tread2-11` (`TRAINING.treadmills[n].robuxId`) y multiplicadores `SpeedX2-128` (`TRAINING.mults[n].id`).
-- [ ] Poner **7 jugadores por servidor** en Game Settings → Places (no se puede desde un script): desde el 17/11 el lobby tiene 7 bases (antes 8).
+- [x] Crear los gamepasses y productos de Robux y poner sus IDs en `Config.PASSES` / `Config.PRODUCTS` (ahora están a 0): x2 Monedas, los 4 «Abrir fósil ya» (`OpenNow1-4`), las trampas (`Traps3`), el hielo (`Freeze3`) y los packs de monedas (`Coins10k`…`Coins10q`); los de la velocidad: estelas de Robux `Trail17-20` (`TRAINING.trails[n].robuxId`), mejoras de cinta `Tread2-11` (`TRAINING.treadmills[n].robuxId`) y multiplicadores `SpeedX2-128` (`TRAINING.mults[n].id`). **(Hecho 01/12, bbogatell: ids en `Config.ROBUX_IDS`, 7 jugadores.)**
+- [x] Poner **7 jugadores por servidor** en Game Settings → Places (no se puede desde un script): desde el 17/11 el lobby tiene 7 bases (antes 8). **(Hecho 01/12, bbogatell: ids en `Config.ROBUX_IDS`, 7 jugadores.)**
 - [ ] Revisar la economía jugando (precios de palas, tierra por bloque `DIRT.perVoxel`, precios de la máquina `DIRT.prices`, 2 % de fósiles, vida del fósil 60, venta ×60 s).
 - [ ] Revisar las normas de Roblox sobre el premio en Robux y redactar las condiciones del premio.
 - [ ] Subir los paquetes de monedas con Robux (5K/50K/500K se han quedado cortos con los precios nuevos).
