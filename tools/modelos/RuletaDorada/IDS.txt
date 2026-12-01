@@ -9,3 +9,5 @@ cara7_ajustada.png (cara6 hecha redonda: el disco era un 6 % más ancho que alto
 cara7_espejo.png (espejo de cara7_ajustada, cara de atrás de las ruletas 3D) = rbxassetid://113928885994614
 cara8.png (cara7_ajustada con el borde interior del aro redondo grado a grado: redondear_borde.ps1; antes 392-417 px, después 404-408; las casillas no se mueven) = rbxassetid://102964113578106
 cara8_espejo.png (espejo de cara8, cara de atrás de las ruletas 3D) = rbxassetid://115256125712058
+cara9.png (cara8 con el aro entero redondo grado a grado: borde interior, banda de gemas y borde exterior; redondear_aro.ps1. Banda de gemas antes 442-464 px, borde exterior 501-510) = rbxassetid://88415701776220
+cara9_espejo.png (espejo de cara9, cara de atrás de las ruletas 3D) = rbxassetid://119707466283380

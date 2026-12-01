@@ -2,6 +2,24 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Ruleta Dorada: el aro entero redondo
+**Qué:** a la cara de la Ruleta Dorada le quedaban imperfecciones en el aro dorado. La banda de gemas y bombillas ondulaba 22 px de radio (de 442 a 464) y el borde exterior 9 px (de 501 a 510). Ahora el borde interior, la banda de gemas y el borde exterior son círculos. Las casillas siguen en los mismos ángulos, porque la deformación es solo en la dirección del radio.
+
+Resultado medido:
+- banda de gemas: de 448 a 459 px (lo que queda es que unas gemas son más grandes que otras);
+- borde exterior: de 504 a 506 px.
+
+**Dónde:**
+- `ReplicatedStorage.Config` (`GOLD_WHEEL.face`).
+- `Workspace.Map.GoldWheels.*`: `Face` y `FaceBack`.
+- Imágenes `rbxassetid://88415701776220` (cara) y `rbxassetid://119707466283380` (espejo).
+- Scripts nuevos en `tools/modelos/RuletaDorada/`:
+  - `redondear_aro.ps1`: mide 3 líneas por grado y las endereza;
+  - `desenrollar.ps1`: saca la cara en una tira para ver si algo ondula.
+
+Guardado en la v930.
+**Probado:** medición antes y después, la tira desenrollada y una captura de la ruleta 3D en Edit.
+
 ## 2026-12-01 · seguo970 (Claude) · Tienda de estelas: imagen nueva de «Robux Dorado»
 **Qué:** la carta «Robux Dorado» de la tienda de estelas usa el mismo icono que la casilla de la Ruleta Dorada: la zapatilla encima de un Robux dorado, con el estilo de las otras estelas. Antes era una imagen del personaje entero sobre fondo negro. El texto y la etiqueta «¡EXCLUSIVA!» no cambian.
 **Dónde:** `DiamondClient.Menus` (`SHOP_IMG.trail[21] = rbxassetid://109995262177401`). Guardado en la v929.
