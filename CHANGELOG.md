@@ -16,7 +16,7 @@ Tu personaje no lleva la estela y los demás no ven nada.
 - `DiamondClient.Menus`: `previewTrail` (escaparate), `closeShowcase`, y `Menus.open` lo cierra.
 - `StarterPlayerScripts.TrailExtras`: también dibuja los modelos de `workspace.TrailShowcase`.
 
-Copia de antes: `ServerStorage.CopiasSeguridad.AntesDeEscaparateEstelas_2026-12-01`. Guardado en la v940.
+Copia de antes: `ServerStorage.CopiasSeguridad.AntesDeEscaparateEstelas_2026-12-01`. Guardado en la v941.
 **Probado:** en Play, el escaparate con Huellas Brillantes, Fuego y Robux Dorado. La X cierra y devuelve la cámara. Tu estela comprada (Dragón) sigue funcionando con el módulo nuevo y no hay errores en la consola. No se ha probado en el móvil.
 
 ## 2026-12-01 · seguo970 (Claude) · Tienda de estelas: botón «👁 VER» para probar una estela antes de comprarla
