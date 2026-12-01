@@ -2,6 +2,23 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Tienda de estelas: el «VER» ahora es un escaparate (ya no se puede usar gratis)
+**Qué:** el botón «👁 VER» ya no te pone la estela 10 s, porque se podía usar gratis. Ahora abre un **escaparate que solo ves tú**:
+- en un escenario verde en el cielo, una copia de tu avatar corre de lado a lado con la estela puesta (cinta, partículas, rastros, alas, la moneda de la Robux Dorado, etc.);
+- la cámara lo sigue de lado;
+- abajo sale el nombre de la estela y una X que lo cierra y te devuelve a la tienda; abrir cualquier menú también lo cierra.
+
+Tu personaje no lleva la estela y los demás no ven nada.
+**Dónde:**
+- Módulo nuevo `ReplicatedStorage.TrailLook`: la cinta, las partículas y la luz de una estela, sacadas de `Training`. Lo usan el servidor y el escaparate, así que se ve exactamente lo que se compra.
+- `DiamondServer.Training`: `trailFx` usa `TrailLook`; se quitan `previewTrail` y la vista previa.
+- `DiamondServer.Main`: se quita `handlers.PreviewTrail`.
+- `DiamondClient.Menus`: `previewTrail` (escaparate), `closeShowcase`, y `Menus.open` lo cierra.
+- `StarterPlayerScripts.TrailExtras`: también dibuja los modelos de `workspace.TrailShowcase`.
+
+Copia de antes: `ServerStorage.CopiasSeguridad.AntesDeEscaparateEstelas_2026-12-01`. Guardado en la v940.
+**Probado:** en Play, el escaparate con Huellas Brillantes, Fuego y Robux Dorado. La X cierra y devuelve la cámara. Tu estela comprada (Dragón) sigue funcionando con el módulo nuevo y no hay errores en la consola. No se ha probado en el móvil.
+
 ## 2026-12-01 · seguo970 (Claude) · Tienda de estelas: botón «👁 VER» para probar una estela antes de comprarla
 **Qué:** cada carta de la tienda de estelas tiene un botón azul **«👁 VER»**. Al pulsarlo:
 - se cierra la tienda;
