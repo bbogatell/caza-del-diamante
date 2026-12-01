@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Tienda de estelas: imagen nueva de «Robux Dorado»
+**Qué:** la carta «Robux Dorado» de la tienda de estelas usa el mismo icono que la casilla de la Ruleta Dorada: la zapatilla encima de un Robux dorado, con el estilo de las otras estelas. Antes era una imagen del personaje entero sobre fondo negro. El texto y la etiqueta «¡EXCLUSIVA!» no cambian.
+**Dónde:** `DiamondClient.Menus` (`SHOP_IMG.trail[21] = rbxassetid://109995262177401`). Guardado en la v929.
+**Probado:** en Play, abriendo la tienda de estelas: la carta se ve con la imagen nueva.
+
 ## 2026-12-01 · seguo970 (Claude) · Ruleta Dorada: el disco de dentro también redondo
 **Qué:** tras el arreglo anterior, el contorno era redondo pero el disco de colores seguía algo torcido. No era una elipse: su borde iba de 392 a 417 px de radio. Ahora va de 404 a 408 px, un círculo a la vista. La corrección se hizo grado a grado y solo en la dirección del radio, así que las casillas siguen en los mismos ángulos.
 **Dónde:**
