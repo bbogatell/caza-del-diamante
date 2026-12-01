@@ -6,7 +6,7 @@
 - [ ] **Poner a seguo970 de admin**: `Config.ADMINS` (el nombre «seguo970» no existe en Roblox: poner su nombre de usuario actual o su id).
 - [ ] **Decidir qué es el premio del Robux dorado** (24/11: de momento solo «el Robux dorado», sin cantidad). Ver `docs/LANZAMIENTO.md`.
 - [x] Crear los productos y el pase de Robux y poner sus ids (68 productos + DoubleCoins). **(Hecho 01/12, bbogatell: ids en `Config.ROBUX_IDS`, 7 jugadores.)**
-- [x] Ficha del juego: nombre, descripción, icono, miniaturas, cuestionario de madurez (declarar objetos aleatorios de pago y violencia ligera) y 7 jugadores por servidor. **(Hecho 01/12, bbogatell: ids en `Config.ROBUX_IDS`, 7 jugadores.)**
+- [ ] Ficha del juego: nombre, descripción, icono, miniaturas, cuestionario de madurez (declarar objetos aleatorios de pago y violencia ligera) y 7 jugadores por servidor. **(01/12: hecho el nombre «🪙ENCUENTRA EL ROBUX DORADO🪙» y los 7 jugadores; falta descripción, icono, miniaturas y cuestionario.)**
 - [ ] Traducción automática (inglés) desde el Creator Dashboard.
 - [ ] Probar en un móvil barato de verdad (memoria; `StreamingMinRadius` = 3.600 carga todo el mapa).
 - Crear en el Creator Dashboard los productos de giros de la ruleta `Spin1` (49 R$), `Spin3` (129 R$) y `Spin10` (349 R$) y poner sus ids en `Config.PRODUCTS` (ahora id 0: en Studio se simulan, en el juego publicado salen «Próximamente»).
