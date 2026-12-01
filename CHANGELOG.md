@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Huellas Brillantes: dorada, como su icono
+**Qué:** la estela «Huellas Brillantes» era azul y su icono de la tienda es dorado. Ahora la cinta, las huellas, los destellos y la luz son dorados.
+**Dónde:** `ReplicatedStorage.Config` (estela 2: `colors` y `steps.color`). Guardado en la v938.
+**Probado:** en Play, con captura de la estela corriendo.
+
 ## 2026-12-01 · seguo970 (Claude) · Estelas baratas (1-6) pulidas
 **Qué:** las estelas más baratas usan ya los sprites nuevos y tienen más efectos. Siguen por debajo de las caras.
 1. **Polvo:** nubes de polvo de dibujos y más piedrecitas.
