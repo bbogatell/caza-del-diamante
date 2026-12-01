@@ -2,6 +2,21 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Ruleta Dorada: la cara ahora es redonda
+**Qué:** la imagen de la cara de la Ruleta Dorada estaba deformada: el disco de colores era un 6 % más ancho que alto y el aro un 2 %. Ahora es un círculo perfecto, en las dos ruletas 3D (las dos caras) y en la ventana. Las casillas siguen en los mismos ángulos (la del x2 de tickets, la Estela, etc.) y el centro no se ha tocado.
+**Dónde:**
+- `ReplicatedStorage.Config` (`GOLD_WHEEL.face`).
+- `Workspace.Map.GoldWheels.GoldWheelE/W`: el `ImageLabel` de `Face` y de `FaceBack`.
+- Imágenes nuevas: `rbxassetid://133713102388853` (cara) y `rbxassetid://113928885994614` (espejo).
+- Script nuevo `tools/modelos/RuletaDorada/redondear.ps1`: ajusta una elipse al disco y al aro y deforma la imagen para dejarlos redondos. Después se recolocaron las casillas con `ajustar_sectores.ps1`. Detalles en `IDS.txt`.
+
+Guardado en la v927.
+**Probado:**
+- `redondear.ps1` vuelve a medir la imagen nueva: ancho/alto = 1,000.
+- `medir_sectores.ps1` da los mismos ángulos que antes.
+- Captura de la ruleta 3D en Edit.
+- No he abierto la ventana en Play.
+
 ## 2026-12-01 · seguo970 (Claude) · Pala Robux + estela: ritmo de fósiles propio, ~8 veces lo normal
 **Qué:** con la Pala Robux y la estela Robux Dorado a la vez, la probabilidad de fósil ya no depende de tu nivel de pala ni del tope de 4 palas. Tiene su propio ritmo fijo, igual para un novato que para un pro:
 - parcela 1: 1 fósil cada **1,5 s**;

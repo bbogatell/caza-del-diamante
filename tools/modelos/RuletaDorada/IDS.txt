@@ -5,3 +5,5 @@ cara5_espejo.png (cara5_ajustada en espejo horizontal, para la cara de atras de 
 cara6.png (como cara5 pero recortada sin cortar las gemas de los lados; recortar.ps1 30/11 + ajustar_sectores.ps1 -R1 0.244 -R2 0.803) = rbxassetid://75004017206553
 cara6_espejo.png (espejo de cara6, cara de atras de las ruletas 3D) = rbxassetid://138881958607286
 icono.png (icono de la ventana, ChatGPT icono_chatgpt.png reducido a 512) = rbxassetid://136494502585778
+cara7_ajustada.png (cara6 hecha redonda: el disco era un 6 % más ancho que alto y el aro un 2 %; redondear.ps1 + ajustar_sectores.ps1 -From -3.2,2.2,138.4,160.8,356.8 -To -2.7,2.7,135.9,159.3,357.3 -R1 0.244 -R2 0.803) = rbxassetid://133713102388853
+cara7_espejo.png (espejo de cara7_ajustada, cara de atrás de las ruletas 3D) = rbxassetid://113928885994614
