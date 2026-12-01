@@ -2,6 +2,19 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · bbogatell (Claude) · Miniaturas e icono nuevos, más explicativos
+**Qué:** se rehacen las miniaturas y el icono al estilo de las miniaturas de Roblox que más funcionan: fondo simple, el personaje típico (pelo naranja), flecha roja, «¡TÚ!», «!!» rojos y texto grande con contorno. Hechas con ChatGPT, con miniaturas de otros juegos como referencia de estilo, sin copiar sus personajes.
+- **Icono (cuadrado):** el personaje cavando en las monedas, el Robux Dorado saliendo del suelo y un T-Rex gigante dorado con rayos detrás. Sin texto.
+- **Miniaturas, en la página del juego y en este orden:**
+  1. «¡TÚ!» cavando, con el Robux Dorado y el T-Rex dorado viniendo (sin el texto «Robux Dorado»).
+  2. «FÓSIL DIVINO +9B/s»: el personaje levanta un fósil al lado de un T-Rex morado.
+  3. «¡TE LO ROBAN!»: otro jugador te persigue con el bate.
+- **Página de inicio:** solo la 1.
+- **Borradas:** las miniaturas del 01/12 por la mañana y las viejas del juego del diamante.
+
+**Dónde:** Creator Dashboard → lugar → Ícono y Miniaturas. Las imágenes están en `tools/iconos/ficha/` (`icono_512.png` y `miniatura1_dino.png`, `miniatura2_fosil_divino.png`, `miniatura3_te_lo_roban.png`).
+**Notas:** Roblox revisa cada imagen nueva antes de enseñarla.
+
 ## 2026-12-01 · seguo970 (Claude) · Pala Robux: más probabilidad de fósil que la pala 30
 **Qué:** cavando con la Pala Robux en la mano, cada palada que saca tierra tiene un **1 %** de dar un fósil. Es 2,5 veces el de la pala 30, que tiene un 0,4 %. Si tu nivel ya da más (las primeras palas, p. ej. la 1 con un 10 %), se usa el de tu nivel. Va sumado a que, con la estela, la Pala Robux cava mucho más rápido: el resultado son unos 5 intentos por segundo.
 **Dónde:** `ReplicatedStorage.Config` (`FOSSIL.robuxChance = 0.01`) y `DiamondServer.Fossils` (`Fossils.onDig`). Guardado en la v919.
