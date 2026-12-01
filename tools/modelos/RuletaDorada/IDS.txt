@@ -11,3 +11,5 @@ cara8.png (cara7_ajustada con el borde interior del aro redondo grado a grado: r
 cara8_espejo.png (espejo de cara8, cara de atrás de las ruletas 3D) = rbxassetid://115256125712058
 cara9.png (cara8 con el aro entero redondo grado a grado: borde interior, banda de gemas y borde exterior; redondear_aro.ps1. Banda de gemas antes 442-464 px, borde exterior 501-510) = rbxassetid://88415701776220
 cara9_espejo.png (espejo de cara9, cara de atrás de las ruletas 3D) = rbxassetid://119707466283380
+cara10.png (cara9 con los separadores de la casilla x2 y de la Estela radiales, centrados en -2,7/2,7/135,9/159,3 y de ancho fijo: enderezar_separadores.ps1) = rbxassetid://70718878919220
+cara10_espejo.png (espejo de cara10, cara de atrás de las ruletas 3D) = rbxassetid://74217287209024

@@ -2,6 +2,27 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-01 · seguo970 (Claude) · Ruleta Dorada: separadores rectos hacia el centro
+**Qué:** las líneas que separan las casillas de la Ruleta Dorada no apuntaban al centro. La peor era la casilla dorada de la Estela: su borde con el Mítico iba de 149° (cerca del centro) a 160° (fuera), así que el pico se iba hacia un lado. Las líneas de la casilla azul del x2 también estaban torcidas. Ahora los 4 separadores son como en una ruleta de verdad:
+- franjas de ancho fijo (~12 px en el x2 y ~18 px en la Estela);
+- su eje pasa por el centro exacto;
+- están en los ángulos exactos de las casillas: −2,7°, 2,7°, 135,9° y 159,3°.
+
+El aro y el centro no se tocan.
+**Dónde:**
+- `ReplicatedStorage.Config` (`GOLD_WHEEL.face`).
+- `Workspace.Map.GoldWheels.*`: `Face` y `FaceBack`.
+- Imágenes `rbxassetid://70718878919220` (cara) y `rbxassetid://74217287209024` (espejo).
+- Scripts nuevos en `tools/modelos/RuletaDorada/`:
+  - `enderezar_separadores.ps1`: mide cada borde a cada radio, lo ajusta como recta y gira la imagen solo en ángulo;
+  - `medir_separadores.ps1`.
+
+Guardado en la v931.
+**Probado:**
+- El script vuelve a medir los bordes y caen en su sitio ideal (p. ej., el borde de la Estela en 162,8° a r=150 y 160,6° a r=390).
+- Comparado con líneas guía desde el centro.
+- Captura de la ruleta 3D en Edit.
+
 ## 2026-12-01 · seguo970 (Claude) · Ruleta Dorada: el aro entero redondo
 **Qué:** a la cara de la Ruleta Dorada le quedaban imperfecciones en el aro dorado. La banda de gemas y bombillas ondulaba 22 px de radio (de 442 a 464) y el borde exterior 9 px (de 501 a 510). Ahora el borde interior, la banda de gemas y el borde exterior son círculos. Las casillas siguen en los mismos ángulos, porque la deformación es solo en la dirección del radio.
 
