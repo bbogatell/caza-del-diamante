@@ -2,7 +2,7 @@
 
 > Texto para el formulario de soporte de Roblox (roblox.com/support), en inglés. Preparado el 02/12/2026.
 > **Por qué:** las Normas de la comunidad («Economía de Roblox» → «Concursos y sorteos» y «Ofertas promocionales») no permiten premios en Robux o dinero real sin la participación directa de Roblox o un acuerdo con Roblox. El enlace del formulario de acuerdos de esas normas (`about.roblox.com/request-approval`) da error 404, así que se pide por soporte.
-> **Estado:** sin enviar. Lo envía el usuario.
+> **Estado (02/12, desde la cuenta Seguo0):** enviada por el chat de soporte. **Respuesta:** el premio en Robux por azar está **prohibido** (también con fósiles gratis); el **cosmético exclusivo del juego** sí se permite sin pedir nada, si solo sirve en el juego, no tiene valor en Robux, no hace falta pagar y se explica públicamente. Para un contrato con Roblox remiten a `corp.roblox.com/request-approval`, que también da 404 (redirige a `/es/`). Se les ha pedido otro enlace o contacto y han abierto una **solicitud de asistencia**: contestarán al correo de seguo970.
 
 ## Versión corta (la que va en el formulario: máximo 750 letras)
 Hello Roblox team. We develop "La Caza del Diamante" (Place ID 114071915342478). Before launch we want approval for a prize event. The approval link in the Community Standards (about.roblox.com/request-approval) gives a 404.
