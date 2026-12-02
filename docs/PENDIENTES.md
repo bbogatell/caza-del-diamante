@@ -3,7 +3,7 @@
 > Marca con `[x]` lo terminado y pon quién lo hizo.
 
 ## Por hacer antes de lanzar
-- [ ] **Poner a seguo970 de admin**: `Config.ADMINS` (el nombre «seguo970» no existe en Roblox: poner su nombre de usuario actual o su id).
+- [ ] **Poner a seguo970 de admin** (02/12: sigue sin hacer, `ADMINS.names` tiene «seguo970» y `ids` solo 4608267120): `Config.ADMINS` (el nombre «seguo970» no existe en Roblox: poner su nombre de usuario actual o su id).
   - (02/12) El nombre de usuario real de seguo970 es **`Seguo0`** (id `4527199144`, nombre visible «SeguHola»).
 - [ ] **Decidir qué es el premio del Robux dorado** (24/11: de momento solo «el Robux dorado», sin cantidad). Ver `docs/LANZAMIENTO.md`. (02/12) Según las Normas de la comunidad, un premio en Robux o dinero real necesita permiso de Roblox; preguntado a soporte (`docs/PETICION_ROBLOX.md`): **no** se permite premio en Robux por azar; **sí** un cosmético exclusivo del juego sin valor en Robux. Hay una solicitud abierta con soporte por si hay vía de contrato.
 - [x] Crear los productos y el pase de Robux y poner sus ids (68 productos + DoubleCoins). **(Hecho 01/12, bbogatell: ids en `Config.ROBUX_IDS`, 7 jugadores.)**
@@ -35,7 +35,7 @@
 - [x] **Luz de rareza de los fósiles demasiado fuerte** (seguo970, 09/11): ahora es progresiva por rareza, de 0,10 (Común) a 0,65 (Mutante), en `Looks.fossil`.
 
 - [x] **Se podía caer al vacío desde la escalera del campo** (seguo970, 09/11): tapado con dos `StairCollider` invisibles en `Map.Field.Stairs`.
-- [ ] Borrar `ServerStorage.MapBackup_Clipping` (seguo970, 09/11) cuando se confirme que el mapa está bien tras quitar el z-fighting.
+- [x] Borrar `ServerStorage.MapBackup_Clipping` (seguo970, 09/11): ya no existe (comprobado el 02/12).
 - [x] ~~Z-fighting pendiente en `Lobby.Podium`~~: el podio ya no existe (quitado; comprobado el 02/12 que no hay ningún `Podium` en el mapa).
 
 ## Sin probar
@@ -68,4 +68,4 @@
 - [ ] **Decorado de las 15 parcelas**: piezas sencillas de `ServerStorage.LaneThemes` (dodo, esqueletos, volcán, puente de mosasaurio, templo, islas, T-Rex Galáctico…). Mejorable con modelos más detallados, sobre todo las estatuas.
 - [ ] Bases: plataforma sencilla igual para todos con valla de madera (como «Roba un huevo»); la valla no choca.
 - [ ] Objetos: modelos sencillos (bate, trampa, orbe de hielo, alfombra) y emojis en la tienda; mejorables con modelos e iconos propios.
-- [ ] Cintas de correr: modelos sencillos por nivel (colores, neón, alas, cuernos, halo); mejorables. Faltan las pociones de velocidad y los packs de velocidad de «Roba un huevo» (no pedidos).
+- [x] Cintas de correr: **rehechas el 02/12 (seguo970)** iguales que sus iconos, con efectos (`DiamondServer.TreadLook`). Faltan las pociones de velocidad y los packs de velocidad de «Roba un huevo» (no pedidos).
