@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · El Robux gigante ya no ilumina la duna de delante
+**Qué:** el Robux dorado gigante brilla él solo (bordes de neón), pero ya no echa luz, así que la duna de oro que tiene delante ya no se ve iluminada entera.
+**Dónde:** `ServerStorage.TesoroKit` (`T.vault`): sin `PointLight` en el Robux ni en su centro, y bordes `Bevel` en neón. Se reconstruyó `Map.GoldField.Tesoro`.
+**Probado:** con una foto en Edit: la duna se ve normal.
+
 ## 2026-12-02 · seguo970 (Claude) · Terreno dorado: Robux gigante en vez de la puerta, sin rayos, entrada limpia
 **Qué:**
 - La puerta acorazada se cambia por un **Robux dorado gigante**, a la misma altura, sobre un disco morado con aro de luz.
