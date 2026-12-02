@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · Quitado el cartel «Mejor fósil de la parcela»
+**Qué:** seguo970 ha pedido quitar el cartel de la entrada que mostraba el mejor fósil de cada parcela (el de la entrada de abajo). Las parcelas vuelven a tener solo el cartel de la pala.
+**Dónde:** se han borrado los 15 `Map.Lane.PlotNN.FossilSign`, su bloque en `DiamondServer.Lane.decorate` y su bloque en `ServerStorage.LaneKit`.
+**Probado:** Play en Studio: no queda ningún `FossilSign`, siguen los 15 `ShovelSign` y la consola no da errores (solo los avisos normales del DataStore).
+
 ## 2026-12-02 · seguo970 (Claude) · Cartel «Mejor fósil de la parcela» en cada parcela
 **Qué:** en la entrada de cada parcela hay un cartel nuevo a la derecha, simétrico al de la pala. Dice «🦴 MEJOR FÓSIL DE LA PARCELA», el nombre del fósil en el color de su rareza y el fósil en 3D debajo. El mejor es el de la rareza más valiosa que puede salir ahí (por el precio de la máquina, `DIRT.prices`), tipo III: P1 Cráneo de Zafiro, P2 Cráneo Épico, P3-5 Cappuccino Jurásico, P6-8 Núcleo Mecha, P9-10 Núcleo Eterno y P11-15 Corona del Primer Rey.
 **Dónde:**
