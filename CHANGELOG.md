@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · Las decoraciones animadas de las cintas siguen a la cinta si se mueve
+**Qué:** los bloques flotantes, aureolas, hologramas y círculos del suelo de las cintas siguen a su cinta aunque se mueva o se gire. Antes se quedaban donde se construyó. El jugador no ve ningún cambio; sirve para la pasarela de prueba con las cintas girando y para mover cintas en el futuro.
+**Dónde:** `StarterPlayerScripts.TreadFx`. Guarda la posición de cada pieza respecto a la `Belt` de su modelo.
+**Probado:** en Play, con una pasarela de prueba de las 11 cintas girando sobre plataformas. Se veían bien. La pasarela no se guarda.
+
 ## 2026-12-02 · seguo970 (Claude) · Arreglados los meteoritos de la cinta astral y el brillo de la angelical
 **Qué:**
 - **Cinta astral:** las estrellas fugaces ahora caen rectas sobre la cinta, con la cabeza por delante. Antes iban de lado y con la cola por delante. Salen algunas más.
