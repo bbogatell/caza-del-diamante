@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · seguo970 (Seguo0) ya es admin
+**Qué:** seguo970 tiene el panel de admin en el juego publicado. Antes estaba puesto el nombre «seguo970», que no existe en Roblox.
+**Dónde:** `ReplicatedStorage.Config` → `ADMINS.ids = {4608267120, 4527199144}` y `names = {"Seguo0"}`.
+**Probado:** comprobé que `Admin` lee esos ids. No se puede probar en Studio, donde todos son admin: se verá al publicar.
+
 ## 2026-12-02 · seguo970 (Claude) · Las decoraciones animadas de las cintas siguen a la cinta si se mueve
 **Qué:** los bloques flotantes, aureolas, hologramas y círculos del suelo de las cintas siguen a su cinta aunque se mueva o se gire. Antes se quedaban donde se construyó. El jugador no ve ningún cambio; sirve para la pasarela de prueba con las cintas girando y para mover cintas en el futuro.
 **Dónde:** `StarterPlayerScripts.TreadFx`. Guarda la posición de cada pieza respecto a la `Belt` de su modelo.

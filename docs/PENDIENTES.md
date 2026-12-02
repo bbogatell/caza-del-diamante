@@ -3,7 +3,7 @@
 > Marca con `[x]` lo terminado y pon quién lo hizo.
 
 ## Por hacer antes de lanzar
-- [ ] **Poner a seguo970 de admin** (02/12: sigue sin hacer, `ADMINS.names` tiene «seguo970» y `ids` solo 4608267120): `Config.ADMINS` (el nombre «seguo970» no existe en Roblox: poner su nombre de usuario actual o su id).
+- [x] **Poner a seguo970 de admin** (**hecho 02/12, seguo970**: id 4527199144 y nombre «Seguo0» en `Config.ADMINS`): `Config.ADMINS` (el nombre «seguo970» no existe en Roblox: poner su nombre de usuario actual o su id).
   - (02/12) El nombre de usuario real de seguo970 es **`Seguo0`** (id `4527199144`, nombre visible «SeguHola»).
 - [ ] **Decidir qué es el premio del Robux dorado** (24/11: de momento solo «el Robux dorado», sin cantidad). Ver `docs/LANZAMIENTO.md`. (02/12) Según las Normas de la comunidad, un premio en Robux o dinero real necesita permiso de Roblox; preguntado a soporte (`docs/PETICION_ROBLOX.md`): **no** se permite premio en Robux por azar; **sí** un cosmético exclusivo del juego sin valor en Robux. Hay una solicitud abierta con soporte por si hay vía de contrato.
 - [x] Crear los productos y el pase de Robux y poner sus ids (68 productos + DoubleCoins). **(Hecho 01/12, bbogatell: ids en `Config.ROBUX_IDS`, 7 jugadores.)**
