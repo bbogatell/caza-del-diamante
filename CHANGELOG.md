@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · «FOSSIL INFO» solo por delante
+**Qué:** las letras del cartel «FOSSIL INFO» ahora solo se ven por delante, por la cara que da a los jugadores que llegan. Por detrás la madera queda lisa.
+**Dónde:** `ServerStorage.LaneKit.infoSign` (quitado el texto de la cara `Front`) y los 15 `Map.Lane.PlotNN.FossilInfo.Board` (borrado el `InfoTextBack`).
+**Probado:** en Play, los 15 carteles tienen un único texto, en la cara de delante (`Back`), y no hay errores.
+
 ## 2026-12-02 · seguo970 (Claude) · Cartel «FOSSIL INFO» al otro lado del de la pala
 **Qué:** el cartel «FOSSIL INFO» está ahora donde seguo970 dejó el personaje: enfrente del cartel de la pala, al otro lado de la entrada (x = 48,5), en las 15 parcelas.
 **Dónde:** `ServerStorage.LaneKit.infoSign` (posición `x = 48.5`, `z = g.zs - 29.2`); se han rehecho los 15 `Map.Lane.PlotNN.FossilInfo`.
