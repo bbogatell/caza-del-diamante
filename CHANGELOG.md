@@ -2,6 +2,34 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · Biomas detallados en todas las parcelas, de menos a más
+**Qué:**
+- Cada parcela tiene ahora rocas por fuera de las paredes, detalles en las paredes, luces encima, un portal de entrada y una **pieza gigante** que se ve de lejos.
+- Va **de menos a más**: la 1 se queda sencilla, la 15 es la más cargada.
+- Las piezas gigantes son:
+  - 2: árbol muerto.
+  - 3: ámbar con un bicho dentro.
+  - 4: arco de piedra sobre el carril.
+  - 5: árbol y cascada.
+  - 6: colmillos de mamut.
+  - 8: barco hundido en una duna.
+  - 9: calavera con ojos verdes.
+  - 10: cristales.
+  - 11: pirámide.
+  - 12: islas flotantes con cascadas.
+  - 13: grieta dimensional en el cielo.
+  - 14: cometa y lunas.
+  - 15: corona gigante con rayos de luz.
+- Desde la 6 hay partículas en el cielo.
+
+**Dónde:**
+- Nuevo `ServerStorage.BiomaKit`: el constructor, que solo se usa en Edit, con `require(...).build(n)`.
+- Lo que construye va en `Map.Lane.PlotNN.Bioma`.
+- La 7 sigue siendo la hecha a mano.
+- Copia de seguridad: `ServerStorage.CopiasSeguridad.Biomas_antes_0212`. Tiene `Map.Lane` y `Map.Walls` de antes. Para volver atrás, basta con borrar los `Bioma`.
+
+**Probado:** revisado con fotos en Edit. Se corrigieron piezas tapadas por las paredes (ámbar, barco, calavera), la grieta de la 13 y la corona de la 15. No se ha probado en móvil (de 110 a 750 piezas por parcela).
+
 ## 2026-12-02 · seguo970 (Claude) · Bioma de prueba más trabajado en la parcela 7 (Volcán Humeante)
 **Qué:** prueba de biomas más detallados, como los avanzados de «Roba un huevo» pero con piezas nuestras.
 - **Montañas de roca** por fuera de las paredes, con vetas de lava entre los bloques.
