@@ -1,0 +1,12 @@
+Imágenes de las cintas de correr (ChatGPT, 2 hojas de 3x2 con fondo transparente, recortadas a 512x512), 02/12/2026:
+cinta_01 Cinta Básica = rbxassetid://97930200207847
+cinta_02 Cinta Sci-Fi = rbxassetid://135084886628115
+cinta_03 Cinta de Fuego = rbxassetid://137336986182679
+cinta_04 Cinta de Famoso = rbxassetid://82231240728667
+cinta_05 Cinta Dorada = rbxassetid://110299625304115
+cinta_06 Cinta Congelada = rbxassetid://127078173520615
+cinta_07 Cinta Bloque de la Suerte = rbxassetid://135888407804905
+cinta_08 Cinta Hacker = rbxassetid://95362814909671
+cinta_09 Cinta Demoníaca = rbxassetid://112939565440476
+cinta_10 Cinta Angelical = rbxassetid://80214404821610
+cinta_11 Cinta Astral = rbxassetid://100654555015438

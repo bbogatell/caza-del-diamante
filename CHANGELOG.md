@@ -2,6 +2,18 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · Imágenes de las cintas en la tienda y el tutorial ya no tapa la ventana de probabilidades
+**Qué:**
+- La tarjeta «MEJORAR CINTA DE CORRER» de la tienda ahora enseña tu cinta ▶ la siguiente, cada una con su imagen. En la última cinta sale solo la tuya. Antes salía un icono genérico.
+- La flecha entre las dos cintas ahora es «▶»: la «➜» no salía porque no existe en esa letra.
+- El aviso del tutorial baja abajo también cuando abres la ventana de probabilidades (cartel «Fossil Info», botones de %), como ya hacía con la tienda. Antes tapaba el título.
+
+**Dónde:**
+- `DiamondClient.Menus`: `SHOP_IMG.tread` con 11 imágenes, `refreshShop` (caso de la última cinta), `shop.treadArrow`, y `Menus.isOpen()`, que ahora también cuenta la ventana `Odds`.
+- Las 11 imágenes las ha hecho ChatGPT (2 hojas con fondo transparente). Están en `tools/iconos/cintas/`, con los ids en `IDS.txt`.
+
+**Probado:** en Play, durante el tutorial: la ventana «Fossil Info · Parcela 1» se ve entera, con el aviso abajo. En la tienda, la cinta Básica ▶ la Sci-Fi se ven con sus imágenes y la flecha. Sin errores. No probado: las cintas 3-11 en la tienda (las imágenes están subidas y en la tabla).
+
 ## 2026-12-02 · seguo970 (Claude) · «FOSSIL INFO» solo por delante
 **Qué:** las letras del cartel «FOSSIL INFO» ahora solo se ven por delante, por la cara que da a los jugadores que llegan. Por detrás la madera queda lisa.
 **Dónde:** `ServerStorage.LaneKit.infoSign` (quitado el texto de la cara `Front`) y los 15 `Map.Lane.PlotNN.FossilInfo.Board` (borrado el `InfoTextBack`).
