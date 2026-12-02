@@ -2,6 +2,14 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · bbogatell (Claude) · Campanita suave al salir una oferta
+**Qué:** cuando baja una oferta desde arriba suena una campana de tienda muy suave, a volumen 0,22. Sustituye al «pop» de antes.
+**Dónde:**
+- `UIKit`: `UI.SOUNDS.offerBell` = rbxassetid://124315621187555 («EI_EVENT_shop_bell_ring_04», Creator Store, gratis).
+- `DiamondClient.Offers`: `show`.
+
+**Probado:** Play en Studio: `UI.sound("offerBell")` suena. Sin errores.
+
 ## 2026-12-01 · bbogatell (Claude) · Piezas en amarillo sobre gris con studs; el taladro ya no sube la probabilidad
 **Qué:**
 - **Ventana de Piezas:** las dos tarjetas (Pala Robux y Ticket dorado) son ahora amarillas. El fondo de la ventana es gris oscuro con studs, como el de la tienda; antes era blanco y azul claro.
