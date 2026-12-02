@@ -2,6 +2,15 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · Corona de la parcela 15 rehecha y sin rayos
+**Qué:**
+- La corona gigante del final de la parcela 15 ya no echa rayos de luz.
+- Ahora tiene banda doble con **perlas** y **gemas engastadas**, 8 picos con punta de tres hojas y bola de gema, terciopelo dentro, dos arcos cruzados con orbe y joya arriba, y un fondo de oro con colgante.
+- Está más baja (y ≈ 186) para que se vea de lado al llegar, no solo desde abajo.
+
+**Dónde:** `ServerStorage.BiomaKit` (`G.crown` nuevo; la receta 15 lo mete en el modelo `Corona`). Se reconstruyó `Map.Lane.Plot15.Bioma` (unas 860 piezas).
+**Probado:** con fotos en Edit desde la parcela 15.
+
 ## 2026-12-02 · seguo970 (Claude) · El Robux gigante ya no ilumina la duna de delante
 **Qué:** el Robux dorado gigante brilla él solo (bordes de neón), pero ya no echa luz, así que la duna de oro que tiene delante ya no se ve iluminada entera.
 **Dónde:** `ServerStorage.TesoroKit` (`T.vault`): sin `PointLight` en el Robux ni en su centro, y bordes `Bevel` en neón. Se reconstruyó `Map.GoldField.Tesoro`.
