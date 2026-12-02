@@ -2,6 +2,14 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · bbogatell (Claude) · Música de violín en el lobby y pájaros más fuertes
+**Qué:**
+- La música del lobby ahora es de violín: «Parasol» (APM, violín solo, tranquila, rbxassetid://9042436630). Antes era «Little Moment Of Calm».
+- Los pájaros de las parcelas suenan un 40 % más fuerte: volumen 0,49 (antes 0,35).
+
+**Dónde:** `DiamondClient.Main`: `MUSIC.lobby` y `BIRDS_VOL`.
+**Probado:** Play en Studio: en el lobby suena la música nueva y en la parcela suenan los pájaros a 0,49. Sin errores.
+
 ## 2026-12-02 · bbogatell (Claude) · Fondo nuevo del banner del evento en la tienda
 **Qué:** el banner «FÓSIL DE EVENTO» de la tienda tiene un fondo nuevo, hecho con ChatGPT tomando como referencia el de otro juego. Es morado y magenta, con rayos de luz, cristales azules, una corona dorada con gemas arriba y fósiles dorados en las esquinas. Encima siguen igual los bichos con sus probabilidades, el contador y los botones.
 **Dónde:** `DiamondClient.Menus`, imagen `EventBg` (rbxassetid://114673208331038) dentro del banner. El archivo está en `tools/iconos/tienda/evento_fondo.png`.
