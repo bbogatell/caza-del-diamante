@@ -27,7 +27,7 @@
 
 ## Bugs / a medias
 - [ ] **Ruletas doradas** (seguo970, 30/11): están puestas en la explanada (`Map.GoldWheels`), ya funcionan: gastan 1 ticket por giro y dan fósiles Legendario, Mítico o de Evento, la estela o 2 tickets. La Estela Exclusiva (Robux Dorado) ya está hecha (30/11). Si te vuelve a tocar teniéndola: giro gratis (02/12, seguo970). Falta: probarla con 2 jugadores y en móvil; una pose de surf propia (ahora usa la de quieto). Falta también probar el botón con el ratón de verdad.
-- [ ] **Piezas de los fósiles dorados** (seguo970, 25/11): ya salen y se guardan (Pala Robux 1/200, ticket 1/150, `Config.GOLD.parts`). Al juntar las 5 de la **Pala Robux** ya se consigue la pala, con su animación (25/11). Al juntar las 5 del **ticket** ya sale la animación y te suma un ticket (`p.gold.tickets`), y desde el 25/11 se queda en el inventario (barra de herramientas), pero **falta decidir para qué sirve** (lo dirá seguo970). La colección ya se ve con el botón «🧩 Piezas» del HUD (30/11). La Pala Robux cava como la de tu nivel: ¿debería ser más fuerte?
+- [ ] **Piezas de los fósiles dorados** (seguo970, 25/11): ya salen y se guardan (Pala Robux 1/200, ticket 1/150, `Config.GOLD.parts`). Al juntar las 5 de la **Pala Robux** ya se consigue la pala, con su animación (25/11). Al juntar las 5 del **ticket** ya sale la animación y te suma un ticket (`p.gold.tickets`), y desde el 25/11 se queda en el inventario (barra de herramientas). **Sirve para girar la Ruleta Dorada** (1 ticket por giro). La colección ya se ve con el botón «🧩 Piezas» del HUD (30/11). La Pala Robux cava como la de tu nivel: ¿debería ser más fuerte?
 - [ ] `ServerStorage.CopiasSeguridad` **no existía** el 25/11, aunque los documentos hablan de copias que había dentro (p. ej. `CazaDiamante_quitada_2026-11-19`, `FinaleInfierno_desactivado`). Esas copias parece que se han perdido. Se ha vuelto a crear la carpeta.
 - [ ] **Animación nueva de cavar** (seguo970, 21/10): puesta desde el `.blend` y vista cavando por seguo970 (se ve bien). Falta verla con otro jugador; en los fotogramas 8-9 el codo izquierdo se dobla del todo (viene así de Blender).
 - [ ] **Pala 29 nueva** (seguo970, 21/10): puesta, texturizada y animada. Falta verla en la tienda, en móvil y en la mano de otro jugador. La capa ya se mueve como tela (huesos `ShovelBone`).
@@ -36,11 +36,11 @@
 
 - [x] **Se podía caer al vacío desde la escalera del campo** (seguo970, 09/11): tapado con dos `StairCollider` invisibles en `Map.Field.Stairs`.
 - [ ] Borrar `ServerStorage.MapBackup_Clipping` (seguo970, 09/11) cuando se confirme que el mapa está bien tras quitar el z-fighting.
-- [ ] Z-fighting pendiente en `Lobby.Podium` (15 caras, bbogatell): corregirlo en `PodiumBuilder`.
+- [x] ~~Z-fighting pendiente en `Lobby.Podium`~~: el podio ya no existe (quitado; comprobado el 02/12 que no hay ningún `Podium` en el mapa).
 
 ## Sin probar
 - [ ] Cinemática de entrada (bbogatell, 10/11) en móvil: el botón «Saltar» y que no tape nada al acabar.
-- [ ] **Podio de los más ricos** (bbogatell, 09/11): verlo con 2-3 jugadores y con el ranking global real (`DiamondHunt_Coins_v1`, solo funciona publicado).
+- [x] ~~Podio de los más ricos~~: quitado del lobby (comprobado el 02/12).
 - [ ] Fósiles de estrella sueltos: que desaparezcan a los 300 s (`FOSSIL.looseLifeStar`).
 - [ ] **Pala 28 (Pala Galáctica)** (seguo970, 21/10): seguo970 la ha visto en Play y se ve bien. Falta mirarla en la tienda, en móvil y en la mano de otro jugador. Del prompt quedan sin hacer el «aparecer» de anillos y halo al sacarla y la flotación de ±0,05 (casi no se vería).
 - [ ] Pala 30 importada (`Models.Palas.L30`, animada): rendimiento en móvil y verla en la mano de otro jugador. En la tienda se ve pálida sobre su tarjeta.
