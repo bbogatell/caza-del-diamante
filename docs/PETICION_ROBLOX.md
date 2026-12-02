@@ -13,8 +13,8 @@ Hello Roblox team,
 We are two developers of the experience "La Caza del Diamante" (Place ID 114071915342478). We would like to ask for approval, or for the correct process, before running a prize event. Your Community Standards (Contests & Sweepstakes and Promotional Offers) say that contests with Robux or other real-value prizes need Roblox's direct involvement or a contractual agreement. The request link in the Community Standards (about.roblox.com/request-approval) returns a 404 error, so we are writing here.
 
 What we would like to do:
-- Players dig in the game and can find rare "golden fossils". One golden fossil per event contains the grand prize.
-- We would like the grand prize to be Robux (for example 10,000 Robux), paid by us to the winner.
+- Players dig in the game and can find rare "golden fossils". Only one golden fossil in the whole game contains the grand prize.
+- We would like the grand prize to be Robux (one single prize of 10,000 Robux; there is only one prize, not more than one), paid by us to the winner.
 - Golden fossils can be found for free by playing. We also sell some boosts for Robux, and we show the odds for every paid random item.
 
 Our questions:
