@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · Fuera el arco gigante de la parcela 4
+**Qué:** se quita el arco de piedra gigante que cruzaba por encima de la parcela 4 (Cañón de Arena Roja). Se quedan las mesetas y las runas.
+**Dónde:** se borró `Map.Lane.Plot04.Bioma.Gigante`. En `ServerStorage.BiomaKit`, la receta de la 4 ya no lo construye.
+**Probado:** solo se ha comprobado que el modelo ya no existe.
+
 ## 2026-12-02 · seguo970 (Claude) · Fuera los portales de entrada de las parcelas
 **Qué:** se quitan los portales (dos pilares y una viga) de la entrada de cada parcela, porque no gustaban.
 **Dónde:** se borró `Map.Lane.PlotNN.Bioma.Portal` en las 13 parcelas que lo tenían, también la 7. En `ServerStorage.BiomaKit`, `K.gate` ya no hace nada, así que si se vuelve a construir no salen.
