@@ -2,6 +2,17 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · Bioma de prueba más trabajado en la parcela 7 (Volcán Humeante)
+**Qué:** prueba de biomas más detallados, como los avanzados de «Roba un huevo» pero con piezas nuestras.
+- **Montañas de roca** por fuera de las paredes, con vetas de lava entre los bloques.
+- **Grietas de lava** en zigzag que suben por las paredes.
+- **Volcán gigante** al oeste (240 de alto), con ríos de lava, fuego, humo y chispas en el cráter.
+- **Portal de obsidiana** a la entrada, con runas de lava, pinchos y braseros, y braseros encima de las paredes.
+
+**Dónde:** nuevo modelo `Workspace.Map.Lane.Plot07.Bioma` (hijos `Rocas`, `GrietasPared`, `Volcan`, `Portal`, `Braseros`), hecho en Edit. Todo está anclado y sin colisión, y `CanQuery` = false, así que no molesta al cavar. Para quitarlo, basta con borrar `Bioma`.
+**Probado:** en Play, con fotos desde dentro de la parcela: se ve bien con la niebla de la parcela. No se ha probado en móvil (son unas 450 piezas).
+**Notas:** si gusta, se hace lo mismo en las otras parcelas, cada una con su pieza gigante.
+
 ## 2026-12-02 · seguo970 (Claude) · Más fósiles dorados y piezas más fáciles en el terreno dorado
 **Qué:**
 - Los fósiles dorados salen más a menudo: uno cada 90 s de cavar de media (antes cada 120 s).
