@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · Cartel «FOSSIL INFO» al otro lado del de la pala
+**Qué:** el cartel «FOSSIL INFO» está ahora donde seguo970 dejó el personaje: enfrente del cartel de la pala, al otro lado de la entrada (x = 48,5), en las 15 parcelas.
+**Dónde:** `ServerStorage.LaneKit.infoSign` (posición `x = 48.5`, `z = g.zs - 29.2`); se han rehecho los 15 `Map.Lane.PlotNN.FossilInfo`.
+**Probado:** Play en Studio, en la parcela 2: el cartel está en su sitio y al pulsar E se abre «Fossil Info · Parcela 2». Sin errores.
+
 ## 2026-12-02 · seguo970 (Claude) · Cartel «FOSSIL INFO» con las probabilidades de cada parcela
 **Qué:** a la derecha de la entrada de cada parcela hay un cartelito de madera clavado en el suelo que pone «🦴 FOSSIL INFO». Si te acercas y pulsas E («Ver probabilidades»), se abre la misma ventana de probabilidades que usa la tienda. Muestra el % de cada rareza de esa parcela y, debajo, el % de cada fósil (I, II y III).
 **Dónde:**
