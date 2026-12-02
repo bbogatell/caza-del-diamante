@@ -2,6 +2,21 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · El terreno dorado, convertido en almacén de tesoros
+**Qué:** el terreno dorado es ahora el bioma más espectacular, por encima de la parcela 15:
+- **Paredes:** columnas de oro con estandartes rojos y morados y antorchas.
+- **Encima de los muros:** cofres abiertos que brillan, lingotes, monedas, y montañas de oro por fuera.
+- **Fondo:** una **puerta de cámara acorazada** gigante con corona.
+- **Por arriba:** dos vigas con 6 lámparas de araña.
+- **Aire:** polvo de oro cayendo y rayos de luz.
+
+**Dónde:**
+- Nuevo `ServerStorage.TesoroKit` (solo en Edit, `require(...).build()`), que construye `Map.GoldField.Tesoro` (unas 1.700 piezas).
+- Nada toca el suelo que se cava: todo está anclado, sin colisión y con `CanQuery` = false.
+- Copia de seguridad: `ServerStorage.CopiasSeguridad.TerrenoDorado_antes_0212`. Para volver atrás, basta con borrar `Tesoro`.
+
+**Probado:** con fotos en Edit desde la entrada. La parte de abajo de la puerta queda detrás de las dunas de oro del terreno. No se ha probado en móvil.
+
 ## 2026-12-02 · seguo970 (Claude) · Fuera la grieta gigante del cielo (parcela 13)
 **Qué:** se quita la grieta dimensional gigante del cielo de la Grieta Dimensional, con sus rocas flotantes y chispas. Se quedan los cristales del lado derecho.
 **Dónde:** se borraron 48 piezas de `Map.Lane.Plot13.Bioma.Gigante`. En `ServerStorage.BiomaKit`, la receta de la 13 ya no llama a `G.rift`.
