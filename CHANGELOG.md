@@ -2,6 +2,23 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · Efectos grandes en las cintas demoníaca, angelical y astral
+**Qué:** las 3 últimas cintas tienen efectos con imágenes nuevas, y cada una impresiona más que la anterior:
+- **Demoníaca:** círculo de runas rojas que gira en el suelo, fuego morado nuevo en los lados y en las esquinas, calaveras fantasma que suben y rayos rojos sobre los cuernos.
+- **Angelical:** círculo sagrado dorado que gira en el suelo, una columna de luz que baja sobre la cinta, plumas brillantes que caen y destellos dorados en las alas y la aureola.
+- **Astral:** galaxia que gira en el suelo, otra galaxia gigante girando detrás de la consola, nubes de nebulosa, estrellas fugaces y destellos de luz en los planetas.
+
+**Dónde:**
+- `ServerScriptService.DiamondServer.TreadLook`: tabla `FX`, nueva función `glowDisc` y tabla `EXTRA` (se ejecuta después de `DECO`).
+- `emitter` acepta las opciones nuevas `orient`, `locked`, `fixedRot` y `bright`.
+- Imágenes de ChatGPT en `tools/iconos/cintas/modelo/efectos`. Los `*_transp` son las versiones con fondo transparente para los círculos.
+
+**Probado:** en Play, en una pasarela de prueba con las 11 cintas (no se guarda). Se ven la demoníaca y la astral; en la angelical, la columna de luz.
+
+**Notas:**
+- Algunas imágenes recién subidas Roblox aún las estaba procesando, así que tardan un poco en verse.
+- Los sprites con fondo negro tienen que llevar `LightEmission = 1`; si no, se ve el cuadrado negro.
+
 ## 2026-12-02 · seguo970 (Claude) · Cintas de correr nuevas, iguales que sus iconos
 **Qué:** las 11 cintas tienen un modelo nuevo hecho para parecerse a su imagen de la tienda. Todas tienen laterales con tapas, postes gruesos, manillares, una pantalla con dibujo y una banda con textura propia que se mueve. Cada una lleva además su decoración:
 - **Sci-Fi:** holograma flotante.

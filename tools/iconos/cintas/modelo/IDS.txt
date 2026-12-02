@@ -26,3 +26,9 @@ demonic = rbxassetid://82764026386493
 angelic = rbxassetid://135988159690604
 astral = rbxassetid://95970035581285
 code (paneles flotantes de la hacker) = rbxassetid://132845429331329
+
+Efectos de las 3 últimas cintas (efectos_cintas.png, 4x3, fondo negro; recortados a 512x512 en efectos/):
+fuego_morado = rbxassetid://102132857044676 · calavera = rbxassetid://93215076984739 · rayo_rojo = rbxassetid://95321725181465
+pluma_luz = rbxassetid://77044787769051 · haz_luz = rbxassetid://99347476306573 · destello_oro = rbxassetid://88876983215684
+nebulosa = rbxassetid://117806882368690 · cometa (girado, cabeza arriba) = rbxassetid://108357692656555 · flare_azul = rbxassetid://123388621805468
+Círculos del suelo con fondo transparente: runas_suelo_transp = rbxassetid://92612746400015 · circulo_sagrado_transp = rbxassetid://70873409763331 · galaxia_transp = rbxassetid://111875977211967
