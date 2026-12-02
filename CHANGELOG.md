@@ -2,6 +2,16 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · Más fósiles dorados y piezas más fáciles en el terreno dorado
+**Qué:**
+- Los fósiles dorados salen más a menudo: uno cada 90 s de cavar de media (antes cada 120 s).
+- Las piezas salen bastante más. Juntar un ticket pasa de unas 57 h cavando a unas 11 h, y la Pala Robux de unas 76 h a unas 23 h.
+- El Robux dorado sigue igual de difícil (1/140.000).
+
+**Dónde:** `ReplicatedStorage.Config` → `GOLD.foundEvery` (120 → 90), `GOLD.parts.ticket.chance` (1/150 → 1/40) y `GOLD.parts.shovel.chance` (1/200 → 1/80). Solo se ha corregido un comentario en `GoldHunt`.
+**Probado:** solo he comprobado que `GoldHunt` lee estos valores de Config. No se ha probado cavando.
+**Notas:** las horas son una estimación: las 5 piezas salen al azar y se repiten, así que hacen falta unas 11 piezas para tenerlas todas.
+
 ## 2026-12-02 · seguo970 (Claude) · seguo970 (Seguo0) ya es admin
 **Qué:** seguo970 tiene el panel de admin en el juego publicado. Antes estaba puesto el nombre «seguo970», que no existe en Roblox.
 **Dónde:** `ReplicatedStorage.Config` → `ADMINS.ids = {4608267120, 4527199144}` y `names = {"Seguo0"}`.
