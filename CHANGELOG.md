@@ -2,6 +2,20 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · Terreno dorado: Robux gigante en vez de la puerta, sin rayos, entrada limpia
+**Qué:**
+- La puerta acorazada se cambia por un **Robux dorado gigante**, a la misma altura, sobre un disco morado con aro de luz.
+- Detrás del Robux, la pared del fondo sube **en pico, como una montaña**, con bordes de oro y una gema en la cima.
+- Se quitan los **rayos de luz** del terreno dorado.
+- La parcela 15 ya no se mete en la entrada del terreno dorado: ni las rocas moradas a los lados, ni el cristal suelto de la izquierda.
+
+**Dónde:**
+- `ServerStorage.TesoroKit` (`T.vault` y `T.air`) y `Map.GoldField.Tesoro` reconstruido. El Robux es una copia escalada de `ReplicatedStorage.Assets.GoldRobux`.
+- En `ServerStorage.BiomaKit`, las rocas ya no pasan del final de su parcela y se descartan los cristales gigantes que se salen. Se reconstruyó `Map.Lane.Plot15.Bioma`.
+
+**Probado:** con fotos en Edit del fondo y de la entrada, y comprobado por código que nada de la 15 pasa de z −3036.
+**Notas:** los rayos de luz de la corona de la parcela 15 siguen ahí, porque son de la 15.
+
 ## 2026-12-02 · seguo970 (Claude) · El terreno dorado, convertido en almacén de tesoros
 **Qué:** el terreno dorado es ahora el bioma más espectacular, por encima de la parcela 15:
 - **Paredes:** columnas de oro con estandartes rojos y morados y antorchas.
