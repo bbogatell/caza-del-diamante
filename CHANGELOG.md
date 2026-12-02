@@ -2,6 +2,17 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · Cartel «FOSSIL INFO» con las probabilidades de cada parcela
+**Qué:** a la derecha de la entrada de cada parcela hay un cartelito de madera clavado en el suelo que pone «🦴 FOSSIL INFO». Si te acercas y pulsas E («Ver probabilidades»), se abre la misma ventana de probabilidades que usa la tienda. Muestra el % de cada rareza de esa parcela y, debajo, el % de cada fósil (I, II y III).
+**Dónde:**
+- `Map.Lane.PlotNN.FossilInfo`, uno en cada una de las 15 parcelas (`Board` con el `FossilInfoPrompt`).
+- `ServerStorage.LaneKit.infoSign`, que también se llama desde `K.arch`.
+- `ReplicatedStorage.Config.plotFossilOdds(n)`: sigue la misma lógica que `Fossils.roll`.
+- `DiamondClient.Menus.showPlotOdds` y `DiamondClient.Main` (PromptTriggered).
+
+**Probado:** en Play en Studio, junto al cartel de la parcela 1: con E se abre la ventana con Común 75 %, Poco común 22 % y Raro 3 %, y sus fósiles. He comprobado en Edit que las probabilidades suman el 100 % en las parcelas 1 y 15. La consola no da errores.
+**Notas:** el aviso del tutorial («Ve a la Parcela 1») tapa el título de la ventana, igual que pasa con otras ventanas.
+
 ## 2026-12-02 · seguo970 (Claude) · Quitado el cartel «Mejor fósil de la parcela»
 **Qué:** seguo970 ha pedido quitar el cartel de la entrada que mostraba el mejor fósil de cada parcela (el de la entrada de abajo). Las parcelas vuelven a tener solo el cartel de la pala.
 **Dónde:** se han borrado los 15 `Map.Lane.PlotNN.FossilSign`, su bloque en `DiamondServer.Lane.decorate` y su bloque en `ServerStorage.LaneKit`.
