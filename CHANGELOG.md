@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · Fuera el bloque en diagonal de la pirámide (parcela 11)
+**Qué:** se quita la «escalera» de la pirámide del Templo Perdido. Era un bloque enorme en diagonal que asomaba por encima de la pared izquierda y no se entendía.
+**Dónde:** se borró `Map.Lane.Plot11.Bioma.Gigante.Escalera`. En `ServerStorage.BiomaKit`, `G.pyramid` ya no la construye.
+**Probado:** con una foto en Edit: la pirámide se ve limpia por encima de la pared.
+
 ## 2026-12-02 · seguo970 (Claude) · Fuera el arco gigante de la parcela 4
 **Qué:** se quita el arco de piedra gigante que cruzaba por encima de la parcela 4 (Cañón de Arena Roja). Se quedan las mesetas y las runas.
 **Dónde:** se borró `Map.Lane.Plot04.Bioma.Gigante`. En `ServerStorage.BiomaKit`, la receta de la 4 ya no lo construye.
