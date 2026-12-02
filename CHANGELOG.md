@@ -2,6 +2,17 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · Arreglados los meteoritos de la cinta astral y el brillo de la angelical
+**Qué:**
+- **Cinta astral:** las estrellas fugaces ahora caen rectas sobre la cinta, con la cabeza por delante. Antes iban de lado y con la cola por delante. Salen algunas más.
+- **Cinta angelical:** brilla bastante menos (círculo del suelo, columna de luz, destellos y luz) y la cinta ya se ve bien. Tampoco sale el cuadrado oscuro detrás de la columna de luz.
+
+**Dónde:** `ServerScriptService.DiamondServer.TreadLook` (`EXTRA.astral`, `EXTRA.angelic`, `DECO.angelic`).
+**Probado:** en Play, en la pasarela de prueba: los meteoritos caen bien y la angelical se ve.
+**Notas:**
+- Con `Orientation = VelocityParallel`, el lado derecho de la imagen apunta hacia donde se mueve la partícula: por eso el cometa va con `Rotation` 270.
+- Los sprites con fondo negro necesitan `LightEmission = 1`; con menos se ve el cuadrado negro.
+
 ## 2026-12-02 · seguo970 (Claude) · Efectos grandes en las cintas demoníaca, angelical y astral
 **Qué:** las 3 últimas cintas tienen efectos con imágenes nuevas, y cada una impresiona más que la anterior:
 - **Demoníaca:** círculo de runas rojas que gira en el suelo, fuego morado nuevo en los lados y en las esquinas, calaveras fantasma que suben y rayos rojos sobre los cuernos.
