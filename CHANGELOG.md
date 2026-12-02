@@ -2,6 +2,15 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · Cartel «Mejor fósil de la parcela» en cada parcela
+**Qué:** en la entrada de cada parcela hay un cartel nuevo a la derecha, simétrico al de la pala. Dice «🦴 MEJOR FÓSIL DE LA PARCELA», el nombre del fósil en el color de su rareza y el fósil en 3D debajo. El mejor es el de la rareza más valiosa que puede salir ahí (por el precio de la máquina, `DIRT.prices`), tipo III: P1 Cráneo de Zafiro, P2 Cráneo Épico, P3-5 Cappuccino Jurásico, P6-8 Núcleo Mecha, P9-10 Núcleo Eterno y P11-15 Corona del Primer Rey.
+**Dónde:**
+- `Workspace.Map.Lane.PlotNN.FossilSign` (15, copia de `ShovelSign` movida a x = +38): `Board.FossilText`, `FossilSpot`.
+- `DiamondServer.Lane.decorate`: texto y `FossilModel` (de `Looks.fossil`, sin su etiqueta flotante).
+- `ServerStorage.LaneKit`: crea también el `FossilSign` al rehacer una parcela.
+
+**Probado:** Play en Studio: los 15 carteles tienen texto y fósil; capturas de la parcela 1 con los dos carteles. Sin errores. No probado en móvil.
+
 ## 2026-12-02 · bbogatell (Claude) · Cosmético 3D «Robux Dorado»
 
 **Qué:** modelo 3D de un Robux Dorado épico para subir a Roblox: moneda hexagonal dorada con borde biselado, símbolo hexagonal + gema cuadrada en las dos caras, tachuelas, corona de 12 rayos, dos anillos orbitales con mini gemas y 8 destellos de 4 puntas. Una sola malla de 3356 triángulos (límite UGC 4000) con texturas PBR (color, metal, rugosidad, emisión). Además, paquete de partículas para usarlo dentro del juego (destellos, halo, chispas que suben, estrellas grandes, polvo de oro, luz dorada y script de giro/flotación).
