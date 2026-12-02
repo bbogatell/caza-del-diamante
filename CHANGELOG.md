@@ -9,6 +9,14 @@
 **Probado:** renders de vista previa en Blender (frente, 3/4, lado). Las partículas se han creado en Studio (no se ha importado aún la malla).
 **Notas:** los accesorios UGC del Marketplace no admiten ParticleEmitter: las partículas sólo valen para la versión dentro del juego. Copiar el logo oficial de Robux en un UGC puede ser rechazado por moderación; este diseño es estilizado.
 
+## 2026-12-02 · seguo970 (Claude) · Ruleta Dorada: si sale la Estela y ya la tienes, giro gratis
+**Qué:** si en la Ruleta Dorada te toca la Estela Exclusiva y ya la tenías, sale el cartel «🔄 ¡REPETIDA! GIRO GRATIS», te devuelve el ticket y la ruleta vuelve a girar sola. Si cierras la ventana antes, el ticket se queda para luego. En «Probabilidades» se explica.
+**Dónde:**
+- `DiamondServer.Main.SpinGoldWheel`: si el premio es la estela y `Config.ownsTrail(p.training, Config.ROBUX_TRAIL)`, devuelve el ticket al parar y responde `again = true`.
+- `DiamondClient.Menus` (`buildGoldWheel`): `celebrate(idx, again)` y giro automático (`spin`) cuando la ruleta queda libre; texto de `showGoldWheelOdds`.
+
+**Probado:** Play en Studio con la estela 21 puesta, 1 ticket y `goldWheelNext` 3: sale Estela, vuelve el ticket y gira sola (salió Mítico). Sin errores. No probado con 2 jugadores.
+
 ## 2026-12-02 · bbogatell (Claude) · Música de violín en el lobby y pájaros más fuertes
 **Qué:**
 - La música del lobby ahora es de violín: «Parasol» (APM, violín solo, tranquila, rbxassetid://9042436630). Antes era «Little Moment Of Calm».
