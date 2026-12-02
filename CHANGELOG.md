@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · Fuera la grieta gigante del cielo (parcela 13)
+**Qué:** se quita la grieta dimensional gigante del cielo de la Grieta Dimensional, con sus rocas flotantes y chispas. Se quedan los cristales del lado derecho.
+**Dónde:** se borraron 48 piezas de `Map.Lane.Plot13.Bioma.Gigante`. En `ServerStorage.BiomaKit`, la receta de la 13 ya no llama a `G.rift`.
+**Probado:** solo se ha comprobado por código lo que queda: los 9 cristales y su luz.
+
 ## 2026-12-02 · seguo970 (Claude) · Islas de la parcela 12 dentro de su parcela
 **Qué:** las islas flotantes grandes de Islas del Cielo se metían en la parcela 11 (Templo Perdido) por los dos lados. Ahora se quedan dentro de la 12.
 **Dónde:** en `ServerStorage.BiomaKit`, `G.islands` limita la posición en z de cada isla a su parcela. Se reconstruyó `Map.Lane.Plot12.Bioma`.
