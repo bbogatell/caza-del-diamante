@@ -4,10 +4,22 @@
 > **Por qué:** las Normas de la comunidad («Economía de Roblox» → «Concursos y sorteos» y «Ofertas promocionales») no permiten premios en Robux o dinero real sin la participación directa de Roblox o un acuerdo con Roblox. El enlace del formulario de acuerdos de esas normas (`about.roblox.com/request-approval`) da error 404, así que se pide por soporte.
 > **Estado:** sin enviar. Lo envía el usuario.
 
-## Asunto
+## Versión corta (la que va en el formulario: máximo 750 letras)
+Hello Roblox team. We develop "La Caza del Diamante" (Place ID 114071915342478). Before launch we want approval for a prize event. The approval link in the Community Standards (about.roblox.com/request-approval) gives a 404.
+Plan: players dig for rare golden fossils (free by playing; we also sell some boosts and show odds for all paid random items). Only one fossil in the whole game holds the grand prize: one single prize of 10,000 Robux (only one prize, not more than one), paid by us.
+1. Is this allowed with Roblox approval? How do we request it?
+2. If not, is it allowed if golden fossils are only free (no Robux purchases at all)?
+3. If neither, we will give an exclusive in-game cosmetic with no Robux value. Is that fine?
+Thanks!
+
+Formulario: categoría «Concursos y eventos» → «Consultas generales», dispositivo PC.
+
+## Versión larga (por si piden más detalle)
+
+### Asunto
 Request for approval: Robux prize for an in-experience event
 
-## Mensaje
+### Mensaje
 Hello Roblox team,
 
 We are two developers of the experience "La Caza del Diamante" (Place ID 114071915342478). We would like to ask for approval, or for the correct process, before running a prize event. Your Community Standards (Contests & Sweepstakes and Promotional Offers) say that contests with Robux or other real-value prizes need Roblox's direct involvement or a contractual agreement. The request link in the Community Standards (about.roblox.com/request-approval) returns a 404 error, so we are writing here.
