@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · Islas de la parcela 12 dentro de su parcela
+**Qué:** las islas flotantes grandes de Islas del Cielo se metían en la parcela 11 (Templo Perdido) por los dos lados. Ahora se quedan dentro de la 12.
+**Dónde:** en `ServerStorage.BiomaKit`, `G.islands` limita la posición en z de cada isla a su parcela. Se reconstruyó `Map.Lane.Plot12.Bioma`.
+**Probado:** comprobado por código que todo el gigante de la 12 queda entre z −2376 y −2529 (la parcela va de −2368 a −2536).
+
 ## 2026-12-02 · seguo970 (Claude) · Fuera el bloque en diagonal de la pirámide (parcela 11)
 **Qué:** se quita la «escalera» de la pirámide del Templo Perdido. Era un bloque enorme en diagonal que asomaba por encima de la pared izquierda y no se entendía.
 **Dónde:** se borró `Map.Lane.Plot11.Bioma.Gigante.Escalera`. En `ServerStorage.BiomaKit`, `G.pyramid` ya no la construye.
