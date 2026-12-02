@@ -2,6 +2,13 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · bbogatell (Claude) · Cosmético 3D «Robux Dorado»
+
+**Qué:** modelo 3D de un Robux Dorado épico para subir a Roblox: moneda hexagonal dorada con borde biselado, símbolo hexagonal + gema cuadrada en las dos caras, tachuelas, corona de 12 rayos, dos anillos orbitales con mini gemas y 8 destellos de 4 puntas. Una sola malla de 3356 triángulos (límite UGC 4000) con texturas PBR (color, metal, rugosidad, emisión). Además, paquete de partículas para usarlo dentro del juego (destellos, halo, chispas que suben, estrellas grandes, polvo de oro, luz dorada y script de giro/flotación).
+**Dónde:** `tools/modelos/RobuxDorado/` (`build_robux.py` lo regenera con `blender --background --factory-startup --python build_robux.py`; salida `RobuxDorado.fbx`, `.glb`, `.blend`, `RobuxDorado_*.png`, `preview_*.png`). En Studio: `ServerStorage.RobuxDorado_Particulas` (no afecta al juego; tiene un `LEEME`).
+**Probado:** renders de vista previa en Blender (frente, 3/4, lado). Las partículas se han creado en Studio (no se ha importado aún la malla).
+**Notas:** los accesorios UGC del Marketplace no admiten ParticleEmitter: las partículas sólo valen para la versión dentro del juego. Copiar el logo oficial de Robux en un UGC puede ser rechazado por moderación; este diseño es estilizado.
+
 ## 2026-12-02 · bbogatell (Claude) · Música de violín en el lobby y pájaros más fuertes
 **Qué:**
 - La música del lobby ahora es de violín: «Parasol» (APM, violín solo, tranquila, rbxassetid://9042436630). Antes era «Little Moment Of Calm».
