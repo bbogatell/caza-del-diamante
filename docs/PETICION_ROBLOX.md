@@ -1,0 +1,27 @@
+# Petición a Roblox: premio en Robux
+
+> Texto para el formulario de soporte de Roblox (roblox.com/support), en inglés. Preparado el 02/12/2026.
+> **Por qué:** las Normas de la comunidad («Economía de Roblox» → «Concursos y sorteos» y «Ofertas promocionales») no permiten premios en Robux o dinero real sin la participación directa de Roblox o un acuerdo con Roblox. El enlace del formulario de acuerdos de esas normas (`about.roblox.com/request-approval`) da error 404, así que se pide por soporte.
+> **Estado:** sin enviar. Lo envía el usuario.
+
+## Asunto
+Request for approval: Robux prize for an in-experience event
+
+## Mensaje
+Hello Roblox team,
+
+We are two developers of the experience "La Caza del Diamante" (Place ID 114071915342478). We would like to ask for approval, or for the correct process, before running a prize event. Your Community Standards (Contests & Sweepstakes and Promotional Offers) say that contests with Robux or other real-value prizes need Roblox's direct involvement or a contractual agreement. The request link in the Community Standards (about.roblox.com/request-approval) returns a 404 error, so we are writing here.
+
+What we would like to do:
+- Players dig in the game and can find rare "golden fossils". One golden fossil per event contains the grand prize.
+- We would like the grand prize to be Robux (for example 10,000 Robux), paid by us to the winner.
+- Golden fossils can be found for free by playing. We also sell some boosts for Robux, and we show the odds for every paid random item.
+
+Our questions:
+1. Is this allowed with Roblox's approval, and how do we request it?
+2. If it is not allowed, would it be allowed if golden fossils could only be obtained for free (no Robux purchases related to them at all)?
+3. If neither is allowed, we will make the prize an exclusive in-game cosmetic with no Robux value. Please confirm that this is fine.
+
+We want to follow the rules before launching, so we have not announced anything yet.
+
+Thank you very much.

@@ -4,7 +4,8 @@
 
 ## Por hacer antes de lanzar
 - [ ] **Poner a seguo970 de admin**: `Config.ADMINS` (el nombre «seguo970» no existe en Roblox: poner su nombre de usuario actual o su id).
-- [ ] **Decidir qué es el premio del Robux dorado** (24/11: de momento solo «el Robux dorado», sin cantidad). Ver `docs/LANZAMIENTO.md`.
+  - (02/12) El nombre de usuario real de seguo970 es **`Seguo0`** (id `4527199144`, nombre visible «SeguHola»).
+- [ ] **Decidir qué es el premio del Robux dorado** (24/11: de momento solo «el Robux dorado», sin cantidad). Ver `docs/LANZAMIENTO.md`. (02/12) Según las Normas de la comunidad, un premio en Robux o dinero real necesita permiso de Roblox; preparada la petición a soporte en `docs/PETICION_ROBLOX.md` (pendiente de enviar). Si no lo permiten: cosmético exclusivo del juego sin valor en Robux.
 - [x] Crear los productos y el pase de Robux y poner sus ids (68 productos + DoubleCoins). **(Hecho 01/12, bbogatell: ids en `Config.ROBUX_IDS`, 7 jugadores.)**
 - [x] Ficha del juego: nombre, descripción, icono, miniaturas, cuestionario de madurez (declarar objetos aleatorios de pago y violencia ligera) y 7 jugadores por servidor. **(Hecho 01/12, bbogatell: nombre, descripción, género, icono, miniaturas, cuestionario y 7 jugadores. Queda: borrar la miniatura vieja del diamante si se quiere.)**
 - [x] Traducción automática (inglés) desde el Creator Dashboard. **(01/12: activada en todos los idiomas, con captura automática; se completa sola a medida que se juega.)**
