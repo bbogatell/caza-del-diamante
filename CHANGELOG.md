@@ -2,6 +2,30 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · bbogatell (Claude) · Música del lobby, pájaros en las parcelas, tienda reordenada, zapatillas en «x2 Velocidad» y evento sin fin
+**Qué:**
+- **Música tranquila en el lobby:** «Little Moment Of Calm» (APM, rbxassetid://1836754180) a volumen 0,22.
+- **Pájaros en las parcelas del carril:** «Morning Birds 2» (Pro Sound Effects, rbxassetid://9112831327, en bucle) a volumen 0,35.
+- **Cambio de zona:** la música y los pájaros entran y salen con un fundido de 1,5 s. En el terreno dorado no suena nada. Se callan en las cinemáticas y respetan los ajustes (música y efectos).
+- **Tienda:**
+  - Fuera las tarjetas de giros de ruleta; los giros se compran solo en la ruleta.
+  - Las mejoras del terreno dorado (dinamita, barril, carga y taladro) van ahora abajo del todo, en «Objetos», con las trampas y el hielo.
+- **Botón «x2 Velocidad» del HUD:** las zapatillas de la tienda en vez del ⚡.
+- **Evento de la tienda:** el contador empieza otra vez (quedan 3 días) y desde ahora se reinicia solo cada 3 días, así que nunca pone «¡Terminado!».
+
+**Dónde:**
+- `DiamondClient.Main`: `MUSIC.lobby`, `BIRDS`, `zone()`, `fade()` y `updateMusic`.
+- `DiamondClient.Menus`: secciones «objetos» y «dorados».
+- `DiamondClient.HUD`: el botón Promo.
+- `Config.SHOP.featured`: `anchor` (02/12 09:00 UTC) y `period` (3 días). `endsAt` se calcula con una metatabla; la usan el servidor (`BuyRobux`) y la tienda.
+
+**Probado:** Play en Studio:
+- en el lobby suena la música y no los pájaros;
+- en la parcela (z −700) suenan los pájaros y no la música;
+- la tienda ya no tiene giros y las mejoras salen debajo de «3 Trampas / 3 Hielos»;
+- captura del botón con las zapatillas;
+- sin errores.
+
 ## 2026-12-02 · bbogatell (Claude) · Campanita suave al salir una oferta
 **Qué:** cuando baja una oferta desde arriba suena una campana de tienda muy suave, a volumen 0,22. Sustituye al «pop» de antes.
 **Dónde:**
