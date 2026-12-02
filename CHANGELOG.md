@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · bbogatell (Claude) · Fondo nuevo del banner del evento en la tienda
+**Qué:** el banner «FÓSIL DE EVENTO» de la tienda tiene un fondo nuevo, hecho con ChatGPT tomando como referencia el de otro juego. Es morado y magenta, con rayos de luz, cristales azules, una corona dorada con gemas arriba y fósiles dorados en las esquinas. Encima siguen igual los bichos con sus probabilidades, el contador y los botones.
+**Dónde:** `DiamondClient.Menus`, imagen `EventBg` (rbxassetid://114673208331038) dentro del banner. El archivo está en `tools/iconos/tienda/evento_fondo.png`.
+**Probado:** Play en Studio, captura de la tienda: el fondo se ve bien y el contador pone 2d 23h. Sin errores.
+
 ## 2026-12-02 · bbogatell (Claude) · Música del lobby, pájaros en las parcelas, tienda reordenada, zapatillas en «x2 Velocidad» y evento sin fin
 **Qué:**
 - **Música tranquila en el lobby:** «Little Moment Of Calm» (APM, rbxassetid://1836754180) a volumen 0,22.
