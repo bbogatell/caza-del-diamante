@@ -2,6 +2,32 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-02 · seguo970 (Claude) · Cintas de correr nuevas, iguales que sus iconos
+**Qué:** las 11 cintas tienen un modelo nuevo hecho para parecerse a su imagen de la tienda. Todas tienen laterales con tapas, postes gruesos, manillares, una pantalla con dibujo y una banda con textura propia que se mueve. Cada una lleva además su decoración:
+- **Sci-Fi:** holograma flotante.
+- **Fuego:** llamas y brasas.
+- **Famoso:** cuerdas rojas con postes dorados, focos y estrellas.
+- **Dorada:** joyas y corona.
+- **Congelada:** cristales, carámbanos y nieve.
+- **Suerte:** bloques «?» que flotan y giran.
+- **Hacker:** pantallas de código flotando.
+- **Demoníaca:** cuernos, pinchos, cadenas y fuego morado.
+- **Angelical:** alas, aureola, nubes y plumas.
+- **Astral:** planetas en órbita.
+
+**Dónde:**
+- `ServerScriptService.DiamondServer.TreadLook`: módulo nuevo; `Training.buildModel` ahora solo lo llama y se quitaron sus tablas viejas.
+- `StarterPlayerScripts.TreadFx`: la banda avanza según el tamaño de su textura y se animan las piezas con la etiqueta `TreadAnim`.
+- Copias de antes: `ServerStorage.CopiasSeguridad.Training_antesCintas_0212` y `TreadFx_antesCintas_0212`.
+- Imágenes (ChatGPT): `tools/iconos/cintas/modelo` (ids en `IDS.txt`).
+
+**Probado:**
+- En Edit se construyeron las 11 cintas y se compararon con sus iconos.
+- En Play, cinta astral: el personaje corre, la banda se mueve, los planetas giran y no tocan el cartel de mejora, y no hay errores.
+- Las demás cintas no se probaron en Play, solo se miraron en Edit.
+
+**Notas:** al principio algunas pantallas o bandas pueden salir negras: Roblox aún estaba procesando las imágenes recién subidas.
+
 ## 2026-12-02 · seguo970 (Claude) · Imágenes de las cintas en la tienda y el tutorial ya no tapa la ventana de probabilidades
 **Qué:**
 - La tarjeta «MEJORAR CINTA DE CORRER» de la tienda ahora enseña tu cinta ▶ la siguiente, cada una con su imagen. En la última cinta sale solo la tuya. Antes salía un icono genérico.

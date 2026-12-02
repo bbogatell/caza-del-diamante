@@ -1,0 +1,28 @@
+Imágenes de los MODELOS de las cintas (ChatGPT, 02/12/2026). Las usa ServerScriptService.DiamondServer.TreadLook.
+Texturas de la banda (hoja_texturas_cintas.png, 4x3, recortadas con ..\cortar_rejilla.ps1 a 512x512 en texturas/):
+banda_basica = rbxassetid://82232877084373
+banda_scifi = rbxassetid://80451067020562
+banda_fuego = rbxassetid://116796246917536
+banda_famoso = rbxassetid://70937724457892
+banda_dorada = rbxassetid://117001637173017
+banda_hielo = rbxassetid://72242697478790
+banda_suerte = rbxassetid://139050157709895
+banda_hacker = rbxassetid://131469159266577
+banda_demonio = rbxassetid://82435883101453
+banda_angel = rbxassetid://134246588831913
+banda_astral = rbxassetid://107510103719817
+cara_suerte (bloque de la suerte) = rbxassetid://108237369223861
+
+Pantallas de la consola (pantallas_b.png, 3x4, recortadas a 512x256 en pantallas/; pantallas_a.png es otra versión cuadrada sin usar):
+basic = rbxassetid://96015331819028
+scifi = rbxassetid://117091327731997
+flame = rbxassetid://111732953114258
+celebrity = rbxassetid://122664640713129
+golden = rbxassetid://122808433990868
+freeze = rbxassetid://118091143110064
+lucky = rbxassetid://75423278224632
+hacker = rbxassetid://105423997546113
+demonic = rbxassetid://82764026386493
+angelic = rbxassetid://135988159690604
+astral = rbxassetid://95970035581285
+code (paneles flotantes de la hacker) = rbxassetid://132845429331329
