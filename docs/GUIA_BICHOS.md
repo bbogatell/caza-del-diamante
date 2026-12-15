@@ -6,6 +6,8 @@ Reglas del repo: haz `git pull` antes de empezar, añade una entrada al principi
 
 ---
 
+> **Importante (15/12):** el juego usa la versión fundida (`Models.BichosFusion`). Al acabar o cambiar un bicho, fúndelo otra vez con `ServerStorage.CreatureFuser` (ver `docs/ARQUITECTURA.md`) o no se verá el cambio.
+
 ## 0. Antes de empezar
 
 - **Studio:** llama a `list_roblox_studios` (el `studio_id` cambia en cada sesión). Todo se hace en el sitio «💎ENCUENTRA EL DIAMANTE💎».

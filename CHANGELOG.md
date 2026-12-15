@@ -1,7 +1,23 @@
-﻿# Registro de cambios
+# Registro de cambios
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-15 · seguo970 (Claude) · Los bichos ya no petan el juego
+**Qué:**
+- Los 198 bichos están «fundidos»: se ven igual y se mueven igual, pero cada uno son unas 30 piezas en vez de cientos (algunos tenían más de 3.000).
+- Las palas de la tienda solo se animan cuando se ven (antes las 30 se animaban siempre, con la tienda cerrada).
+
+**Dónde:** nuevo `ServerStorage.CreatureFuser` → `ServerStorage.Models.BichosFusion` (y `BichosLodFusion`). 49 `MaterialVariant` «Studs…» en `MaterialService` (la misma textura de studs). `DiamondServer.Looks` (`finalModel`, `applyStuds`, `creatureLod` pone ya el bicho completo fundido), `ReplicatedStorage.CreatureRigs` (brillo de las piezas fundidas, parpadeo), `StarterPlayerScripts.ShovelFx` (`live`). Los originales de `Models.Bichos` y `BichosLod` siguen intactos.
+**Probado:** en Play con `/llenar 12` (84 bichos), antes → después:
+- Instancias en el cliente: 274.847 → 119.100. Piezas con física: 51.931 → 16.312.
+- Milisegundos por imagen: PrepareBound 12,7 → 6,7; Prepare 5 → 1,7; PreRender 7,6 → 5; `CreatureAnim` 4,1 → 1,35. (El «antes» es de una sola imagen y con otra cámara: sirve de orientación.)
+- Huesos de animación comparados en los 198, original contra fundido: 0 diferencias y 0 errores. Fotos lado a lado de una decena, iguales.
+- **No probado:** FPS reales con Studio en primer plano (desde las herramientas Studio va frenado), móvil y servidor publicado.
+
+**Notas:**
+- Si se edita un bicho en `Models.Bichos`, hay que **volver a fundirlo** o no se verá el cambio (ver `docs/ARQUITECTURA.md`).
+- La primera vez que aparece un bicho tarda un poco en dibujarse (12 gigantes nuevos: unos 9 s con Studio frenado a ~15 FPS). Luego las copias salen al instante.
+- Copia de los scripts de antes: `ServerStorage.CopiasSeguridad.AntesDeFundirBichos_2026-12-15`. Para volver atrás sin tocar código: renombrar `BichosFusion` y `BichosLodFusion`.
 ## 2026-12-02 · seguo970 (Claude) · Corona de la parcela 15 rehecha y sin rayos
 **Qué:**
 - La corona gigante del final de la parcela 15 ya no echa rayos de luz.
