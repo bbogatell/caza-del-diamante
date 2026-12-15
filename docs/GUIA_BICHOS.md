@@ -157,7 +157,7 @@ Para cosas que el Generic no hace (tentáculos articulados, piezas que orbitan, 
 - En `animate`, mete en la lista de `BulkMoveTo` **solo los huesos** (y las piezas que se queden ancladas a propósito, como los ojos).
 - Los cálculos van a escala 1 y relativos a la Root: multiplica las posiciones por `model:GetScale()` (helper `scaled(cf, s)`) antes de mover.
 
-**Distancia y cámara:** `CreatureAnim` solo anima los bichos que están a menos de **120 studs** de la cámara (`MAX_DIST`) **y** dentro de la pantalla (con margen). Entre 60 y 120 studs (`HALF_DIST`) se animan **un frame de cada dos**, cada bicho en un frame distinto para repartir el trabajo. Los demás se quedan quietos en su última pose hasta que vuelven a verse.
+**Distancia y cámara:** `CreatureAnim` anima todos los bichos que están dentro de la pantalla (con margen), **a cualquier distancia**: no se quedan quietos nunca a la vista. A más de 120 studs (`HALF_DIST`) van **un frame de cada dos** y a más de 300 (`THIRD_DIST`) uno de cada tres, cada bicho en un frame distinto para repartir el trabajo. Los que no se ven esperan en su última pose.
 
 **Si el rig vuelve a arrancar** con un modelo que ya tenía huesos, `init` primero borra los huesos viejos y vuelve a anclar las piezas (`resetBones`). Así no quedan piezas soldadas a dos huesos, que hunde los FPS.
 

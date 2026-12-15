@@ -10,6 +10,7 @@
 - [x] Ficha del juego: nombre, descripción, icono, miniaturas, cuestionario de madurez (declarar objetos aleatorios de pago y violencia ligera) y 7 jugadores por servidor. **(Hecho 01/12, bbogatell: nombre, descripción, género, icono, miniaturas, cuestionario y 7 jugadores. Queda: borrar la miniatura vieja del diamante si se quiere.)**
 - [x] Traducción automática (inglés) desde el Creator Dashboard. **(01/12: activada en todos los idiomas, con captura automática; se completa sola a medida que se juega.)**
 - [ ] (15/12, seguo970) Mirar los FPS reales con los bichos fundidos: `/llenar 12` en Studio en primer plano y en el juego publicado, y en móvil.
+- [ ] (15/12, seguo970) Hacer que los bichos desaparezcan cuando estás muy lejos (decidir la distancia con seguo970).
 - [ ] Probar en un móvil barato de verdad (memoria; `StreamingMinRadius` = 3.600 carga todo el mapa).
 - [x] Productos de giros `Spin1/3/10`: creados (01/12; comprobado el 02/12 que ningún producto ni pase tiene id 0).
 - [x] **Terreno dorado (19/11):** crear los productos `GoldPack1/5/15` (199 / 799 / 1.999 R$) y poner sus ids en `Config.PRODUCTS`. ⚠️ Antes, decidir si se venden: vender fósiles que pueden dar Robux puede ir contra las normas de Roblox sobre juegos de azar con premios de valor real. **(Hecho 01/12, bbogatell: ids en `Config.ROBUX_IDS`, 7 jugadores.)**

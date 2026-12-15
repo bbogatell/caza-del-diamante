@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-15 · seguo970 (Claude) · Los bichos no paran nunca de moverse
+**Qué:** los bichos siguen animados a cualquier distancia mientras se vean en pantalla (antes se quedaban quietos a más de 120 studs).
+**Dónde:** `StarterPlayerScripts.CreatureAnim` (quitado `MAX_DIST`; `HALF_DIST` = 120: de ahí en adelante, un frame de cada dos; `THIRD_DIST` = 300: uno de cada tres).
+**Probado:** en Play con 84 bichos de los más pesados: se mueven todos los que están en pantalla, de cerca, a 120-300 studs y a 300-505 studs (84 de 84). Sin errores en consola. FPS reales sin medir.
+**Notas:** los que quedan fuera de la pantalla esperan (no se ven). Las partículas y luces se siguen apagando a 90 studs (`CreatureLOD`). seguo970 quiere más adelante que los bichos desaparezcan si estás muy lejos.
 ## 2026-12-15 · seguo970 (Claude) · Los bichos ya no petan el juego
 **Qué:**
 - Los 198 bichos están «fundidos»: se ven igual y se mueven igual, pero cada uno son unas 30 piezas en vez de cientos (contando texturas, alguno pasaba de 3.000 objetos).
