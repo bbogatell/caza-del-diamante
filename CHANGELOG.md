@@ -4,7 +4,7 @@
 
 ## 2026-12-15 · seguo970 (Claude) · Los bichos ya no petan el juego
 **Qué:**
-- Los 198 bichos están «fundidos»: se ven igual y se mueven igual, pero cada uno son unas 30 piezas en vez de cientos (algunos tenían más de 3.000).
+- Los 198 bichos están «fundidos»: se ven igual y se mueven igual, pero cada uno son unas 30 piezas en vez de cientos (contando texturas, alguno pasaba de 3.000 objetos).
 - Las palas de la tienda solo se animan cuando se ven (antes las 30 se animaban siempre, con la tienda cerrada).
 
 **Dónde:** nuevo `ServerStorage.CreatureFuser` → `ServerStorage.Models.BichosFusion` (y `BichosLodFusion`). 49 `MaterialVariant` «Studs…» en `MaterialService` (la misma textura de studs). `DiamondServer.Looks` (`finalModel`, `applyStuds`, `creatureLod` pone ya el bicho completo fundido), `ReplicatedStorage.CreatureRigs` (brillo de las piezas fundidas, parpadeo), `StarterPlayerScripts.ShovelFx` (`live`). Los originales de `Models.Bichos` y `BichosLod` siguen intactos.
