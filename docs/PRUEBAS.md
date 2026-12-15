@@ -9,6 +9,7 @@
 | `/bicho <número>` · `/bicho <número> base` | Te da un fósil (en las manos o directamente en tu base) que al abrirse da ese bicho concreto, p. ej. `/bicho 191` = Mecha Krakenoide. Úsalo con `/abrir` para verlo al momento. |
 | `/abrir` | Abre ya todos los fósiles de tu base. |
 | `/llenar [cantidad] [id]` | Prueba de rendimiento: llena las 8 bases del lobby con esa cantidad de bichos cada una (por defecto 12), alternando los bichos ya hechos a mano, o solo el bicho `id` (p. ej. `/llenar 20 191`). Solo se ven: no se guarda nada ni cambia los datos de nadie. `/llenar 0` los quita. |
+| `/pasarela [número]` · `/pasarela fuera` | Pasarela flotante con los 198 bichos en orden (del que menos gana al que más), para ver auras y bordes. Con número te deja delante de ese puesto, p. ej. `/pasarela 150`. Solo carga los que tienes cerca. `fuera` la quita. |
 | `/evento empezar [minutos]` · `/evento terminar` | Empieza o acaba un evento de fósil raro (uno por servidor, con haz de luz). |
 | `/regenerar <1-15>` | Regenera esa parcela del carril (aviso y te saca del hoyo). |
 | `/pala <1-30>` | Te da esa pala. |

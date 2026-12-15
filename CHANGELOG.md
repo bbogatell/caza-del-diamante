@@ -2,6 +2,24 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-15 · seguo970 (Claude) · Borde negro en todos los bichos
+**Qué:** los 198 bichos llevan el mismo borde negro fino que antes solo tenían 35 (otros 4 lo tenían de color: ahora también negro).
+**Dónde:** nuevo `StarterPlayerScripts.CreatureOutline` (pone un `Highlight` a los más cercanos: 120, o 20 con `PerfMode`). `DiamondServer.Looks.creatureLod` quita los `Highlight` que traían los modelos.
+**Probado:** en Play con 84 bichos: 84 de 84 con borde. Gasto de los bordes en ese caso extremo: unos 3,5 ms por imagen y 1.600 dibujados más (una sola medida, Studio frenado). Sin probar en móvil.
+**Notas:** Roblox enseña 255 `Highlight` a la vez como mucho. Si va justo, bajar `NORMAL`/`PERF`.
+
+## 2026-12-15 · seguo970 (Claude) · Auras de menos a más y pasarela de bichos
+**Qué:**
+- Cada bicho tiene aura según lo que gana: el primero nada, y al subir se van sumando capas (motas, gas, cosas que caen, círculo en el suelo, halo, runas, cometas, rayos de luz, columna, relámpagos, galaxia…). El último las tiene todas.
+- 14 estilos según el bicho (fuego, hielo, veneno, agua, rayo, vacío…); los reyes sueltan coronas.
+- `/pasarela` lleva a una pasarela flotante con los 198 en orden, numerados.
+
+**Dónde:** nuevos `ReplicatedStorage.CreatureAura`, `StarterPlayerScripts.CreatureAuras` y `DiamondServer.Pasarela`; comando en `DiamondServer.Main`; tope de partículas en `CreatureLOD`. Imágenes en `tools/efectos`.
+**Probado:** en Play, mirados tramos del principio, del 40, 95, 140, 157 y del 181 al 198. Con 84 bichos de los más pesados: unas 640 partículas vivas, y las auras cuestan cerca de 1 ms de procesador y 0,4 ms de gráfica (una sola medida, Studio frenado). **No probado:** FPS reales, móvil, ni cada bicho uno a uno.
+**Notas:**
+- Son imágenes planas y pocas partículas grandes, no montones de partículas.
+- Si hay muchos gigantes juntos, solo el mejor del grupo enseña el aura entera; si no, se veía todo blanco.
+- La pasarela solo pone los bichos cercanos: con los 198 a la vez Roblox tarda minutos en dibujarlos.
 ## 2026-12-15 · seguo970 (Claude) · Los bichos no paran nunca de moverse
 **Qué:** los bichos siguen animados a cualquier distancia mientras se vean en pantalla (antes se quedaban quietos a más de 120 studs).
 **Dónde:** `StarterPlayerScripts.CreatureAnim` (quitado `MAX_DIST`; `HALF_DIST` = 120: de ahí en adelante, un frame de cada dos; `THIRD_DIST` = 300: uno de cada tres).
