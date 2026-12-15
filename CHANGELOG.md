@@ -2,6 +2,11 @@
 
 > El más nuevo arriba. Formato en [`CLAUDE.md`](CLAUDE.md).
 
+## 2026-12-15 · seguo970 (Claude) · Quitado el símbolo con estrella de las auras
+**Qué:** ningún bicho lleva ya el círculo con estrella que giraba debajo, ni el que flotaba sobre la cabeza de los mejores.
+**Dónde:** `ReplicatedStorage.CreatureAura` (quitada la capa `rune`).
+**Probado:** creadas las auras de los 198: 0 con el símbolo, 0 errores. Visto en Play en la pasarela (puesto 157).
+**Notas:** a seguo970 no le gustan los símbolos tipo ritual: no volver a ponerlos. La imagen `rune` sigue en `tools/efectos`, sin usar.
 ## 2026-12-15 · seguo970 (Claude) · Borde negro en todos los bichos
 **Qué:** los 198 bichos llevan el mismo borde negro fino que antes solo tenían 35 (otros 4 lo tenían de color: ahora también negro).
 **Dónde:** nuevo `StarterPlayerScripts.CreatureOutline` (pone un `Highlight` a los más cercanos: 120, o 20 con `PerfMode`). `DiamondServer.Looks.creatureLod` quita los `Highlight` que traían los modelos.
